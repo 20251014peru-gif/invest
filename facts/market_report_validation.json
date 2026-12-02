@@ -1,7 +1,7 @@
 {
   "schema": "market_report_validation/1",
-  "started_at": "2026-12-02T01:38:36+00:00",
-  "completed_at": "2026-12-02T01:38:39+00:00",
+  "started_at": "2026-12-02T18:18:23+00:00",
+  "completed_at": "2026-12-02T18:18:26+00:00",
   "status": "partial",
   "counts": {
     "registered": 23,
@@ -9,7 +9,7 @@
     "blocked": 6,
     "error": 0
   },
-  "run_url": "https://github.com/20251014peru-gif/invest/actions/runs/46788749666",
+  "run_url": "https://github.com/20251014peru-gif/invest/actions/runs/46938101652",
   "checks": [
     "exact_series_code",
     "exact_ecos_name_unit",
@@ -23,15 +23,14 @@
   "morning_edition": {
     "schema": "report_clock/1",
     "policy_version": "2026-10-01.2",
-    "cutoff": "2026-12-02T08:20:00+09:00",
-    "checked_at": "2026-12-02T01:38:39+00:00",
+    "cutoff": "2026-12-03T08:20:00+09:00",
+    "checked_at": "2026-12-02T18:18:26+00:00",
     "frozen_path": null,
-    "status": "no_pre_cutoff_snapshot",
+    "status": "collecting_before_cutoff",
     "eligible_counts": {
       "data_eligible": 0,
       "comparison_eligible": 0
-    },
-    "reason": "마감 전 보존 자료 없음. 현재 값을 오늘 아침 수치로 소급하지 않음."
+    }
   },
   "quality_counts": {
     "window_calendar_conflicts": 0,
@@ -51,9 +50,9 @@
     {
       "id": "US_COMP_CLOSE",
       "connection_status": "connected",
-      "observation_date": "2026-11-30",
-      "retrieved_at": "2026-12-02T01:38:37+00:00",
-      "raw_sha256": "253d6dc710cd7c28933571b34bbe1b7fff1389b25d39c4d31f6f64e62c9715f0",
+      "observation_date": "2026-12-01",
+      "retrieved_at": "2026-12-02T18:18:24+00:00",
+      "raw_sha256": "49859f1d47fa17c016ce79ff0f83fa34d21cf156fecba0f1526e6e24eaf9bbac",
       "error": null,
       "warnings": [
         "official_primary_unavailable:ValueError"
@@ -75,9 +74,9 @@
     {
       "id": "US_SPX_CLOSE",
       "connection_status": "connected",
-      "observation_date": "2026-11-30",
-      "retrieved_at": "2026-12-02T01:38:36+00:00",
-      "raw_sha256": "a5aab3bae5891b0602df477db95b9afb93d3226025bd30cac1e1a3a440017481",
+      "observation_date": "2026-12-01",
+      "retrieved_at": "2026-12-02T18:18:23+00:00",
+      "raw_sha256": "191624ed0b3ae49c3a1c9e56ca02cb1f497ffa754aae09b5e17d9a76ed35e4b6",
       "error": null,
       "warnings": [],
       "next_action": null,
@@ -95,8 +94,8 @@
       "id": "US_DJI_CLOSE",
       "connection_status": "connected",
       "observation_date": "2026-12-01",
-      "retrieved_at": "2026-12-02T01:38:36+00:00",
-      "raw_sha256": "d0b469f14e8504aedeaa34dbcc40cb81e5652994e484cb41476d6d28199a8dde",
+      "retrieved_at": "2026-12-02T18:18:23+00:00",
+      "raw_sha256": "e3239f249db0a78b688c672e874778e16412e4ac947aaf967177e820ec2ac916",
       "error": null,
       "warnings": [],
       "next_action": null,
@@ -113,9 +112,9 @@
     {
       "id": "US_SOX_CLOSE",
       "connection_status": "connected",
-      "observation_date": "2026-11-30",
-      "retrieved_at": "2026-12-02T01:38:36+00:00",
-      "raw_sha256": "da3f32f1ba4d9ed388b40832919ba6a8e1d0fc02280eb4c762e89ed6fad16635",
+      "observation_date": "2026-12-01",
+      "retrieved_at": "2026-12-02T18:18:23+00:00",
+      "raw_sha256": "1715f0bf616b8b2a11fbaea89f320b9563bf16225de64b0925274bf186c1c40e",
       "error": null,
       "warnings": [
         "official_primary_unavailable:ValueError"
@@ -137,9 +136,9 @@
     {
       "id": "KR_KOSPI_CLOSE",
       "connection_status": "connected",
-      "observation_date": "2026-12-01",
-      "retrieved_at": "2026-12-02T01:38:37+00:00",
-      "raw_sha256": "4da32e9bf26a3d46876640f33b04beeb04a17fb90804f8f21572b59b5b9bc6ff",
+      "observation_date": "2026-12-02",
+      "retrieved_at": "2026-12-02T18:18:24+00:00",
+      "raw_sha256": "efe9c4fbb23e32a1138f49ef20bc80807929f145c7ee7ff3f837d92d603c8096",
       "error": null,
       "warnings": [],
       "next_action": null,
@@ -156,9 +155,9 @@
     {
       "id": "KR_KOSDAQ_CLOSE",
       "connection_status": "connected",
-      "observation_date": "2026-12-01",
-      "retrieved_at": "2026-12-02T01:38:37+00:00",
-      "raw_sha256": "1564229d82ff366d97cda9f5fc4b1b637eebb953128da148754c54df4f85af61",
+      "observation_date": "2026-12-02",
+      "retrieved_at": "2026-12-02T18:18:24+00:00",
+      "raw_sha256": "64da411cee0be640216f700c47291059e89d14527a3b7d8b91e6086ecefc7f1b",
       "error": null,
       "warnings": [],
       "next_action": null,
@@ -175,9 +174,9 @@
     {
       "id": "FX_USDKRW_DAY1530",
       "connection_status": "connected",
-      "observation_date": "2026-12-01",
-      "retrieved_at": "2026-12-02T01:38:37+00:00",
-      "raw_sha256": "0d6bac83c870d9b7d741b72bbb6554d828ebecb8a48e5db2789c8d3bd26f1328",
+      "observation_date": "2026-12-02",
+      "retrieved_at": "2026-12-02T18:18:24+00:00",
+      "raw_sha256": "229391a5f06edb121d67734e05ddae87ee4862da9401568ff485a82f7b9ab014",
       "error": null,
       "warnings": [],
       "next_action": null,
@@ -214,8 +213,8 @@
       "id": "US_CMT_2Y",
       "connection_status": "connected",
       "observation_date": "2026-11-30",
-      "retrieved_at": "2026-12-02T01:38:37+00:00",
-      "raw_sha256": "bf2b09aa82c7c722c4c019c256286a55619597294506f77d61671f9795a473f3",
+      "retrieved_at": "2026-12-02T18:18:24+00:00",
+      "raw_sha256": "0237557c4f69a36dbd83be10a04850596b62514ae2901d130e0b11d14e6b0bec",
       "error": null,
       "warnings": [
         "official_primary_unavailable:HTTP 404"
@@ -238,8 +237,8 @@
       "id": "US_CMT_10Y",
       "connection_status": "connected",
       "observation_date": "2026-11-30",
-      "retrieved_at": "2026-12-02T01:38:37+00:00",
-      "raw_sha256": "5bac3aaac8f5680fbe7278e0da9acd371b3f33619b0be5892279b4455c6c02ef",
+      "retrieved_at": "2026-12-02T18:18:24+00:00",
+      "raw_sha256": "4e761688200d24a4a35125f8e0d892e787e0b608f599cf58d6bd6cd6e5ed3c42",
       "error": null,
       "warnings": [
         "official_primary_unavailable:HTTP 404"
@@ -262,8 +261,8 @@
       "id": "US_CMT_30Y",
       "connection_status": "connected",
       "observation_date": "2026-11-30",
-      "retrieved_at": "2026-12-02T01:38:38+00:00",
-      "raw_sha256": "d7a060644ef7a8fcd05283adaeb149732ce977a58a94dccd0e3c4042fa27d849",
+      "retrieved_at": "2026-12-02T18:18:24+00:00",
+      "raw_sha256": "b53ca09debc7a22aee4e8c86406b4731cfdd0310914c09b1815bb3575c426008",
       "error": null,
       "warnings": [
         "official_primary_unavailable:HTTP 404"
@@ -285,9 +284,9 @@
     {
       "id": "KR_KTB3_FINAL",
       "connection_status": "connected",
-      "observation_date": "2026-12-01",
-      "retrieved_at": "2026-12-02T01:38:38+00:00",
-      "raw_sha256": "43b88a1a443b98d4731a7d53d464b80a1f2c1d4ac4ee2d7b3fdc452e9eea0a8a",
+      "observation_date": "2026-12-02",
+      "retrieved_at": "2026-12-02T18:18:25+00:00",
+      "raw_sha256": "e14a224d2a527190ca0200fc2fde7e3a36447bc73fed0293fc804fe57fe4b5e4",
       "error": null,
       "warnings": [],
       "next_action": null,
@@ -304,9 +303,9 @@
     {
       "id": "KR_KTB10_FINAL",
       "connection_status": "connected",
-      "observation_date": "2026-12-01",
-      "retrieved_at": "2026-12-02T01:38:38+00:00",
-      "raw_sha256": "4224a324bcafb0dc3cd13e15e5599b034f107cf9dbd96518427e29db079e1fbf",
+      "observation_date": "2026-12-02",
+      "retrieved_at": "2026-12-02T18:18:25+00:00",
+      "raw_sha256": "3d57e290a404fa6cdd6bd0fbe4f8c6a26b78dee001d8c464d613a38f87706357",
       "error": null,
       "warnings": [],
       "next_action": null,
@@ -323,9 +322,9 @@
     {
       "id": "CREDIT_HY_OAS",
       "connection_status": "connected",
-      "observation_date": "2026-11-30",
-      "retrieved_at": "2026-12-02T01:38:38+00:00",
-      "raw_sha256": "4f86cf37cf8a64142be411e17d9e24a7c534625f5d66f8f23abecf91d7719d8a",
+      "observation_date": "2026-12-01",
+      "retrieved_at": "2026-12-02T18:18:24+00:00",
+      "raw_sha256": "7b62cd00d881121216cf7f7af361b55ae04e6f67a69ff5d2b060aa0c9391ef2b",
       "error": null,
       "warnings": [],
       "next_action": null,
@@ -342,9 +341,9 @@
     {
       "id": "CREDIT_IG_OAS",
       "connection_status": "connected",
-      "observation_date": "2026-11-30",
-      "retrieved_at": "2026-12-02T01:38:38+00:00",
-      "raw_sha256": "a70c36e193ae26e78357d639e70e236cee3c13a3e1369f8efc9bcdaf6c15ed2f",
+      "observation_date": "2026-12-01",
+      "retrieved_at": "2026-12-02T18:18:25+00:00",
+      "raw_sha256": "4c8f8a8c940187b0bdf86d52280dbd605e2e8ee46868e66ff87ac54cbbdcd174",
       "error": null,
       "warnings": [],
       "next_action": null,
@@ -361,9 +360,9 @@
     {
       "id": "CREDIT_CCC_OAS",
       "connection_status": "connected",
-      "observation_date": "2026-11-30",
-      "retrieved_at": "2026-12-02T01:38:38+00:00",
-      "raw_sha256": "4111f532d282a7c4683913c2244fedefd1399ca08a92bd083aeaa24402614dac",
+      "observation_date": "2026-12-01",
+      "retrieved_at": "2026-12-02T18:18:25+00:00",
+      "raw_sha256": "dabe4097671830f5c02fc08f437bd9b04fc4474d22dd9e0c28955c1c03444f8f",
       "error": null,
       "warnings": [],
       "next_action": null,
@@ -380,9 +379,9 @@
     {
       "id": "FUND_SOFR",
       "connection_status": "connected",
-      "observation_date": "2026-11-30",
-      "retrieved_at": "2026-12-02T01:38:38+00:00",
-      "raw_sha256": "bb612f6940205014266f241db79c4e750c91d151b1dea554c75e9a8a873c20bd",
+      "observation_date": "2026-12-01",
+      "retrieved_at": "2026-12-02T18:18:25+00:00",
+      "raw_sha256": "bec16f2b818863fe410c072e215f94f59509ff455a7a520aeb3dff8bc9ebfe08",
       "error": null,
       "warnings": [],
       "next_action": null,
@@ -399,9 +398,9 @@
     {
       "id": "FUND_EFFR",
       "connection_status": "connected",
-      "observation_date": "2026-11-30",
-      "retrieved_at": "2026-12-02T01:38:39+00:00",
-      "raw_sha256": "fad85ba3242e44207187159c354f7c8677a3e9b614a3cac50b0aff92573cd765",
+      "observation_date": "2026-12-01",
+      "retrieved_at": "2026-12-02T18:18:25+00:00",
+      "raw_sha256": "687c9cac887e0c88fa653c8c0abc0db254b8d2f651ef8d3013e502b54eb46a86",
       "error": null,
       "warnings": [],
       "next_action": null,
