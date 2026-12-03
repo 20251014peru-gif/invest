@@ -2,12 +2,12 @@
   "schema": "macro_periods/1",
   "items": {
     "fedfunds": {
-      "source_url": "https://api.stlouisfed.org/fred/series/observations?series_id=FEDFUNDS&observation_start=2014-11-15&file_type=json",
+      "source_url": "https://api.stlouisfed.org/fred/series/observations?series_id=FEDFUNDS&observation_start=2014-11-16&file_type=json",
       "symbol": "FEDFUNDS",
       "cycle": "M",
       "unit": "%",
       "formula": "공식 원자료 값",
-      "collected_at": "2026-12-02T01:38:36.169423+00:00",
+      "collected_at": "2026-12-03T00:03:54.143257+00:00",
       "last_observation": "2026-11-01",
       "points": [
         {
@@ -493,12 +493,12 @@
       ]
     },
     "cpi_yoy": {
-      "source_url": "https://api.stlouisfed.org/fred/series/observations?series_id=CPIAUCSL&observation_start=2014-11-15&file_type=json",
+      "source_url": "https://api.stlouisfed.org/fred/series/observations?series_id=CPIAUCSL&observation_start=2014-11-16&file_type=json",
       "symbol": "CPIAUCSL",
       "cycle": "M",
       "unit": "%",
       "formula": "(당월 지수 / 전년 같은 달 지수 − 1) × 100",
-      "collected_at": "2026-12-02T01:38:36.175576+00:00",
+      "collected_at": "2026-12-03T00:03:54.150712+00:00",
       "last_observation": "2026-09-01",
       "points": [
         {
@@ -984,12 +984,12 @@
       ]
     },
     "m2": {
-      "source_url": "https://api.stlouisfed.org/fred/series/observations?series_id=M2SL&observation_start=2014-11-15&file_type=json",
+      "source_url": "https://api.stlouisfed.org/fred/series/observations?series_id=M2SL&observation_start=2014-11-16&file_type=json",
       "symbol": "M2SL",
       "cycle": "M",
       "unit": "십억$",
       "formula": "공식 원자료 값",
-      "collected_at": "2026-12-02T01:38:36.186830+00:00",
+      "collected_at": "2026-12-03T00:03:54.164582+00:00",
       "last_observation": "2026-10-01",
       "points": [
         {
@@ -1475,12 +1475,12 @@
       ]
     },
     "core_pce_yoy": {
-      "source_url": "https://api.stlouisfed.org/fred/series/observations?series_id=PCEPILFE&observation_start=2014-11-15&file_type=json",
+      "source_url": "https://api.stlouisfed.org/fred/series/observations?series_id=PCEPILFE&observation_start=2014-11-16&file_type=json",
       "symbol": "PCEPILFE",
       "cycle": "M",
       "unit": "%",
       "formula": "(당월 지수 / 전년 같은 달 지수 − 1) × 100",
-      "collected_at": "2026-12-02T01:38:36.181313+00:00",
+      "collected_at": "2026-12-03T00:03:54.157770+00:00",
       "last_observation": "2026-10-01",
       "points": [
         {
@@ -1966,18 +1966,14 @@
       ]
     },
     "us2y": {
-      "source_url": "https://api.stlouisfed.org/fred/series/observations?series_id=DGS2&observation_start=2025-07-20&file_type=json",
+      "source_url": "https://api.stlouisfed.org/fred/series/observations?series_id=DGS2&observation_start=2025-07-21&file_type=json",
       "symbol": "DGS2",
       "cycle": "D",
       "unit": "%",
       "formula": "공식 원자료 값",
-      "collected_at": "2026-12-02T01:38:33.351249+00:00",
-      "last_observation": "2026-11-30",
+      "collected_at": "2026-12-03T00:03:50.611196+00:00",
+      "last_observation": "2026-12-01",
       "points": [
-        {
-          "period": "2026-06-08",
-          "value": 4.15
-        },
         {
           "period": "2026-06-09",
           "value": 4.13
@@ -2453,22 +2449,22 @@
         {
           "period": "2026-11-30",
           "value": 4.74
+        },
+        {
+          "period": "2026-12-01",
+          "value": 4.84
         }
       ]
     },
     "us10y": {
-      "source_url": "https://api.stlouisfed.org/fred/series/observations?series_id=DGS10&observation_start=2025-07-20&file_type=json",
+      "source_url": "https://api.stlouisfed.org/fred/series/observations?series_id=DGS10&observation_start=2025-07-21&file_type=json",
       "symbol": "DGS10",
       "cycle": "D",
       "unit": "%",
       "formula": "공식 원자료 값",
-      "collected_at": "2026-12-02T01:38:33.344965+00:00",
-      "last_observation": "2026-11-30",
+      "collected_at": "2026-12-03T00:03:50.603576+00:00",
+      "last_observation": "2026-12-01",
       "points": [
-        {
-          "period": "2026-06-08",
-          "value": 4.56
-        },
         {
           "period": "2026-06-09",
           "value": 4.53
@@ -2944,16 +2940,20 @@
         {
           "period": "2026-11-30",
           "value": 4.93
+        },
+        {
+          "period": "2026-12-01",
+          "value": 5.06
         }
       ]
     },
     "fed_bs": {
-      "source_url": "https://api.stlouisfed.org/fred/series/observations?series_id=WALCL&observation_start=2025-07-20&file_type=json",
+      "source_url": "https://api.stlouisfed.org/fred/series/observations?series_id=WALCL&observation_start=2025-07-21&file_type=json",
       "symbol": "WALCL",
       "cycle": "W",
       "unit": "백만$",
       "formula": "공식 원자료 값",
-      "collected_at": "2026-12-02T01:38:33.356492+00:00",
+      "collected_at": "2026-12-03T00:03:50.618029+00:00",
       "last_observation": "2026-11-25",
       "points": [
         {
@@ -3243,12 +3243,12 @@
       ]
     },
     "payems_chg": {
-      "source_url": "https://api.stlouisfed.org/fred/series/observations?series_id=PAYEMS&observation_start=2014-11-15&file_type=json",
+      "source_url": "https://api.stlouisfed.org/fred/series/observations?series_id=PAYEMS&observation_start=2014-11-16&file_type=json",
       "symbol": "PAYEMS",
       "cycle": "M",
       "unit": "천명",
       "formula": "당월 값 − 전월 값",
-      "collected_at": "2026-12-02T01:38:36.192503+00:00",
+      "collected_at": "2026-12-03T00:03:54.171573+00:00",
       "last_observation": "2026-10-01",
       "points": [
         {
@@ -3734,12 +3734,12 @@
       ]
     },
     "unrate": {
-      "source_url": "https://api.stlouisfed.org/fred/series/observations?series_id=UNRATE&observation_start=2014-11-15&file_type=json",
+      "source_url": "https://api.stlouisfed.org/fred/series/observations?series_id=UNRATE&observation_start=2014-11-16&file_type=json",
       "symbol": "UNRATE",
       "cycle": "M",
       "unit": "%",
       "formula": "공식 원자료 값",
-      "collected_at": "2026-12-02T01:38:36.201428+00:00",
+      "collected_at": "2026-12-03T00:03:54.178354+00:00",
       "last_observation": "2026-10-01",
       "points": [
         {
@@ -4225,12 +4225,12 @@
       ]
     },
     "retail_sales_mom": {
-      "source_url": "https://api.stlouisfed.org/fred/series/observations?series_id=RSAFS&observation_start=2014-11-15&file_type=json",
+      "source_url": "https://api.stlouisfed.org/fred/series/observations?series_id=RSAFS&observation_start=2014-11-16&file_type=json",
       "symbol": "RSAFS",
       "cycle": "M",
       "unit": "%",
       "formula": "(당월 값 / 전월 값 − 1) × 100",
-      "collected_at": "2026-12-02T01:38:36.218394+00:00",
+      "collected_at": "2026-12-03T00:03:54.199031+00:00",
       "last_observation": "2026-10-01",
       "points": [
         {
@@ -4716,12 +4716,12 @@
       ]
     },
     "core_cpi_yoy": {
-      "source_url": "https://api.stlouisfed.org/fred/series/observations?series_id=CPILFESL&observation_start=2014-11-15&file_type=json",
+      "source_url": "https://api.stlouisfed.org/fred/series/observations?series_id=CPILFESL&observation_start=2014-11-16&file_type=json",
       "symbol": "CPILFESL",
       "cycle": "M",
       "unit": "%",
       "formula": "(당월 지수 / 전년 같은 달 지수 − 1) × 100",
-      "collected_at": "2026-12-02T01:38:36.212697+00:00",
+      "collected_at": "2026-12-03T00:03:54.192111+00:00",
       "last_observation": "2026-09-01",
       "points": [
         {
@@ -5207,12 +5207,12 @@
       ]
     },
     "initial_claims": {
-      "source_url": "https://api.stlouisfed.org/fred/series/observations?series_id=ICSA&observation_start=2025-07-20&file_type=json",
+      "source_url": "https://api.stlouisfed.org/fred/series/observations?series_id=ICSA&observation_start=2025-07-21&file_type=json",
       "symbol": "ICSA",
       "cycle": "W",
       "unit": "건",
       "formula": "공식 원자료 값",
-      "collected_at": "2026-12-02T01:38:33.361615+00:00",
+      "collected_at": "2026-12-03T00:03:50.624761+00:00",
       "last_observation": "2026-11-21",
       "points": [
         {
@@ -5498,12 +5498,12 @@
       ]
     },
     "ahe_yoy": {
-      "source_url": "https://api.stlouisfed.org/fred/series/observations?series_id=CES0500000003&observation_start=2014-11-15&file_type=json",
+      "source_url": "https://api.stlouisfed.org/fred/series/observations?series_id=CES0500000003&observation_start=2014-11-16&file_type=json",
       "symbol": "CES0500000003",
       "cycle": "M",
       "unit": "%",
       "formula": "(당월 지수 / 전년 같은 달 지수 − 1) × 100",
-      "collected_at": "2026-12-02T01:38:36.207212+00:00",
+      "collected_at": "2026-12-03T00:03:54.185211+00:00",
       "last_observation": "2026-10-01",
       "points": [
         {
@@ -5989,12 +5989,12 @@
       ]
     },
     "industrial_prod_yoy": {
-      "source_url": "https://api.stlouisfed.org/fred/series/observations?series_id=INDPRO&observation_start=2014-11-15&file_type=json",
+      "source_url": "https://api.stlouisfed.org/fred/series/observations?series_id=INDPRO&observation_start=2014-11-16&file_type=json",
       "symbol": "INDPRO",
       "cycle": "M",
       "unit": "%",
       "formula": "(당월 지수 / 전년 같은 달 지수 − 1) × 100",
-      "collected_at": "2026-12-02T01:38:36.223979+00:00",
+      "collected_at": "2026-12-03T00:03:54.206007+00:00",
       "last_observation": "2026-10-01",
       "points": [
         {
@@ -6480,18 +6480,14 @@
       ]
     },
     "us30y": {
-      "source_url": "https://api.stlouisfed.org/fred/series/observations?series_id=DGS30&observation_start=2025-07-20&file_type=json",
+      "source_url": "https://api.stlouisfed.org/fred/series/observations?series_id=DGS30&observation_start=2025-07-21&file_type=json",
       "symbol": "DGS30",
       "cycle": "D",
       "unit": "%",
       "formula": "공식 원자료 값",
-      "collected_at": "2026-12-02T01:38:33.367063+00:00",
-      "last_observation": "2026-11-30",
+      "collected_at": "2026-12-03T00:03:50.631663+00:00",
+      "last_observation": "2026-12-01",
       "points": [
-        {
-          "period": "2026-06-08",
-          "value": 5.03
-        },
         {
           "period": "2026-06-09",
           "value": 5.01
@@ -6967,22 +6963,22 @@
         {
           "period": "2026-11-30",
           "value": 5.31
+        },
+        {
+          "period": "2026-12-01",
+          "value": 5.41
         }
       ]
     },
     "us_hy_oas": {
-      "source_url": "https://api.stlouisfed.org/fred/series/observations?series_id=BAMLH0A0HYM2&observation_start=2025-07-20&file_type=json",
+      "source_url": "https://api.stlouisfed.org/fred/series/observations?series_id=BAMLH0A0HYM2&observation_start=2025-07-21&file_type=json",
       "symbol": "BAMLH0A0HYM2",
       "cycle": "D",
       "unit": "%p",
       "formula": "공식 원자료 값",
-      "collected_at": "2026-12-02T01:38:33.372350+00:00",
-      "last_observation": "2026-11-30",
+      "collected_at": "2026-12-03T00:03:50.638397+00:00",
+      "last_observation": "2026-12-01",
       "points": [
-        {
-          "period": "2026-06-16",
-          "value": 2.71
-        },
         {
           "period": "2026-06-17",
           "value": 2.63
@@ -7458,22 +7454,22 @@
         {
           "period": "2026-11-30",
           "value": 3.6
+        },
+        {
+          "period": "2026-12-01",
+          "value": 3.51
         }
       ]
     },
     "us_ccc_oas": {
-      "source_url": "https://api.stlouisfed.org/fred/series/observations?series_id=BAMLH0A3HYC&observation_start=2025-07-20&file_type=json",
+      "source_url": "https://api.stlouisfed.org/fred/series/observations?series_id=BAMLH0A3HYC&observation_start=2025-07-21&file_type=json",
       "symbol": "BAMLH0A3HYC",
       "cycle": "D",
       "unit": "%p",
       "formula": "공식 원자료 값",
-      "collected_at": "2026-12-02T01:38:33.377708+00:00",
-      "last_observation": "2026-11-30",
+      "collected_at": "2026-12-03T00:03:50.645293+00:00",
+      "last_observation": "2026-12-01",
       "points": [
-        {
-          "period": "2026-06-16",
-          "value": 9.44
-        },
         {
           "period": "2026-06-17",
           "value": 9.39
@@ -7949,22 +7945,22 @@
         {
           "period": "2026-11-30",
           "value": 13.71
+        },
+        {
+          "period": "2026-12-01",
+          "value": 13.53
         }
       ]
     },
     "sofr": {
-      "source_url": "https://api.stlouisfed.org/fred/series/observations?series_id=SOFR&observation_start=2025-07-20&file_type=json",
+      "source_url": "https://api.stlouisfed.org/fred/series/observations?series_id=SOFR&observation_start=2025-07-21&file_type=json",
       "symbol": "SOFR",
       "cycle": "D",
       "unit": "%",
       "formula": "공식 원자료 값",
-      "collected_at": "2026-12-02T01:38:33.383176+00:00",
-      "last_observation": "2026-11-30",
+      "collected_at": "2026-12-03T00:03:50.652258+00:00",
+      "last_observation": "2026-12-01",
       "points": [
-        {
-          "period": "2026-06-08",
-          "value": 3.63
-        },
         {
           "period": "2026-06-09",
           "value": 3.6
@@ -8440,12 +8436,16 @@
         {
           "period": "2026-11-30",
           "value": 4.03
+        },
+        {
+          "period": "2026-12-01",
+          "value": 4.02
         }
       ]
     }
   },
   "errors": {},
-  "attempted_at": "2026-12-02T01:38:36.229273+00:00",
+  "attempted_at": "2026-12-03T00:03:54.219991+00:00",
   "status": "complete",
   "batch_errors": {},
   "counts": {
@@ -8456,5 +8456,5 @@
     "retained_items": 18
   },
   "finished": true,
-  "collected_at": "2026-12-02T01:38:36.229273+00:00"
+  "collected_at": "2026-12-03T00:03:54.219991+00:00"
 }
