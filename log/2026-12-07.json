@@ -2,7 +2,7 @@
   "schema": "journal_day/1",
   "version": "v 20260907-2000",
   "date": "2026-12-07",
-  "generated_at": "2026-12-07T05:02:36+09:00",
+  "generated_at": "2026-12-07T10:49:19+09:00",
   "brief": [
     {
       "k": "레짐",
@@ -10,7 +10,7 @@
     },
     {
       "k": "바뀐 것",
-      "t": "미 비농업고용 증감 -6 천명(-104.2%) · 수출금액지수 전년비 107.61%(+18.20%p) · 투자자예탁금 87.7 조원(-2.8%) · 미 M2 23,533 십억$(+0.5%)"
+      "t": "미 비농업고용 증감 -6 천명(-104.2%) · 수출금액지수 전년비 107.61%(+18.20%p) · 투자자예탁금 87.7 조원(-2.8%) · 유가 WTI 84.13 $(+1.2%)"
     },
     {
       "k": "오늘 발표",
@@ -99,6 +99,34 @@
       "group": "kr"
     },
     {
+      "id": "wti",
+      "name": "유가 WTI",
+      "value": 84.13,
+      "unit": "$",
+      "prev": 83.15,
+      "delta": 0.98,
+      "delta_text": "+1.2%",
+      "judge": "",
+      "as_of": "2026-12-06",
+      "cycle": "D",
+      "score": 1.1785929043896448,
+      "group": "world"
+    },
+    {
+      "id": "hsi",
+      "name": "항셍지수",
+      "value": 22390.8906,
+      "unit": "pt",
+      "prev": 22272.5195,
+      "delta": 118.371,
+      "delta_text": "+0.5%",
+      "judge": "중립",
+      "as_of": "2026-12-07",
+      "cycle": "D",
+      "score": 0.531467039460894,
+      "group": "world"
+    },
+    {
       "id": "m2",
       "name": "미 M2",
       "value": 23532.8,
@@ -113,6 +141,20 @@
       "group": "us"
     },
     {
+      "id": "copper",
+      "name": "구리",
+      "value": 5.6325,
+      "unit": "$/lb",
+      "prev": 5.6555,
+      "delta": -0.023,
+      "delta_text": "-0.4%",
+      "judge": "",
+      "as_of": "2026-12-06",
+      "cycle": "D",
+      "score": 0.40668375917248145,
+      "group": "world"
+    },
+    {
       "id": "kr_lead",
       "name": "선행지수순환변동치",
       "value": 103.7,
@@ -125,48 +167,6 @@
       "cycle": "M",
       "score": 0.3842459173871196,
       "group": "kr"
-    },
-    {
-      "id": "bok_rate",
-      "name": "한은 기준금리",
-      "value": 3.25,
-      "unit": "%",
-      "prev": 3.0,
-      "delta": 0.25,
-      "delta_text": "+0.25%p",
-      "judge": "",
-      "as_of": "2026-11",
-      "cycle": "M",
-      "score": 0.25,
-      "group": "kr"
-    },
-    {
-      "id": "ahe_yoy",
-      "name": "미 시간당 임금 전년비",
-      "value": 2.97,
-      "unit": "%",
-      "prev": 3.17,
-      "delta": -0.2,
-      "delta_text": "-0.20%p",
-      "judge": "우호",
-      "as_of": "2026-11-01",
-      "cycle": "M",
-      "score": 0.19999999999999973,
-      "group": "us"
-    },
-    {
-      "id": "core_pce_yoy",
-      "name": "미국 근원 PCE 전년비",
-      "value": 3.26,
-      "unit": "%",
-      "prev": 3.14,
-      "delta": 0.12,
-      "delta_text": "+0.12%p",
-      "judge": "부담",
-      "as_of": "2026-10-01",
-      "cycle": "M",
-      "score": 0.11999999999999966,
-      "group": "us"
     }
   ],
   "releases": {
@@ -350,6 +350,34 @@
           "group": "kr"
         },
         {
+          "id": "wti",
+          "name": "유가 WTI",
+          "value": 84.13,
+          "unit": "$",
+          "prev": 83.15,
+          "delta": 0.98,
+          "delta_text": "+1.2%",
+          "judge": "",
+          "as_of": "2026-12-06",
+          "cycle": "D",
+          "score": 1.1785929043896448,
+          "group": "world"
+        },
+        {
+          "id": "hsi",
+          "name": "항셍지수",
+          "value": 22390.8906,
+          "unit": "pt",
+          "prev": 22272.5195,
+          "delta": 118.371,
+          "delta_text": "+0.5%",
+          "judge": "중립",
+          "as_of": "2026-12-07",
+          "cycle": "D",
+          "score": 0.531467039460894,
+          "group": "world"
+        },
+        {
           "id": "m2",
           "name": "미 M2",
           "value": 23532.8,
@@ -364,6 +392,20 @@
           "group": "us"
         },
         {
+          "id": "copper",
+          "name": "구리",
+          "value": 5.6325,
+          "unit": "$/lb",
+          "prev": 5.6555,
+          "delta": -0.023,
+          "delta_text": "-0.4%",
+          "judge": "",
+          "as_of": "2026-12-06",
+          "cycle": "D",
+          "score": 0.40668375917248145,
+          "group": "world"
+        },
+        {
           "id": "kr_lead",
           "name": "선행지수순환변동치",
           "value": 103.7,
@@ -376,48 +418,6 @@
           "cycle": "M",
           "score": 0.3842459173871196,
           "group": "kr"
-        },
-        {
-          "id": "bok_rate",
-          "name": "한은 기준금리",
-          "value": 3.25,
-          "unit": "%",
-          "prev": 3.0,
-          "delta": 0.25,
-          "delta_text": "+0.25%p",
-          "judge": "",
-          "as_of": "2026-11",
-          "cycle": "M",
-          "score": 0.25,
-          "group": "kr"
-        },
-        {
-          "id": "ahe_yoy",
-          "name": "미 시간당 임금 전년비",
-          "value": 2.97,
-          "unit": "%",
-          "prev": 3.17,
-          "delta": -0.2,
-          "delta_text": "-0.20%p",
-          "judge": "우호",
-          "as_of": "2026-11-01",
-          "cycle": "M",
-          "score": 0.19999999999999973,
-          "group": "us"
-        },
-        {
-          "id": "core_pce_yoy",
-          "name": "미국 근원 PCE 전년비",
-          "value": 3.26,
-          "unit": "%",
-          "prev": 3.14,
-          "delta": 0.12,
-          "delta_text": "+0.12%p",
-          "judge": "부담",
-          "as_of": "2026-10-01",
-          "cycle": "M",
-          "score": 0.11999999999999966,
-          "group": "us"
         }
       ]
     },
@@ -431,7 +431,7 @@
     },
     {
       "id": "2026-12-07/auto/macro",
-      "time": "05:02",
+      "time": "10:49",
       "who": "auto",
       "kind": "macro",
       "title": "지표 갱신 — 33/34 수집",
