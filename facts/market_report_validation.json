@@ -1,7 +1,7 @@
 {
   "schema": "market_report_validation/1",
-  "started_at": "2026-12-07T11:10:40+00:00",
-  "completed_at": "2026-12-07T11:10:43+00:00",
+  "started_at": "2026-12-08T01:34:01+00:00",
+  "completed_at": "2026-12-08T01:34:04+00:00",
   "status": "partial",
   "counts": {
     "registered": 23,
@@ -9,7 +9,7 @@
     "blocked": 6,
     "error": 0
   },
-  "run_url": "https://github.com/20251014peru-gif/invest/actions/runs/47807246225",
+  "run_url": "https://github.com/20251014peru-gif/invest/actions/runs/47963500337",
   "checks": [
     "exact_series_code",
     "exact_ecos_name_unit",
@@ -23,15 +23,15 @@
   "morning_edition": {
     "schema": "report_clock/1",
     "policy_version": "2026-10-01.2",
-    "cutoff": "2026-12-07T08:20:00+09:00",
-    "checked_at": "2026-12-07T11:10:43+00:00",
-    "frozen_path": "report_editions/2026-12-07/snapshot.json",
-    "status": "frozen",
+    "cutoff": "2026-12-08T08:20:00+09:00",
+    "checked_at": "2026-12-08T01:34:04+00:00",
+    "frozen_path": null,
+    "status": "no_pre_cutoff_snapshot",
     "eligible_counts": {
       "data_eligible": 0,
       "comparison_eligible": 0
     },
-    "content_sha256": "ebf30cb32ccb90f2050a8c9946fe3a5233f6221199e4909bece4a064391dea88"
+    "reason": "마감 전 보존 자료 없음. 현재 값을 오늘 아침 수치로 소급하지 않음."
   },
   "quality_counts": {
     "window_calendar_conflicts": 0,
@@ -52,8 +52,8 @@
       "id": "US_COMP_CLOSE",
       "connection_status": "connected",
       "observation_date": "2026-12-04",
-      "retrieved_at": "2026-12-07T11:10:40+00:00",
-      "raw_sha256": "80db28f8e75c20dc0f01b1da425ddd4b06460a81f0e8416f027ece8858c9dc32",
+      "retrieved_at": "2026-12-08T01:34:01+00:00",
+      "raw_sha256": "3efe92061f02d837c49e53a5ae252fcd880445c3952ec5a00a8d57d834a76ae4",
       "error": null,
       "warnings": [
         "official_primary_unavailable:ValueError"
@@ -76,8 +76,8 @@
       "id": "US_SPX_CLOSE",
       "connection_status": "connected",
       "observation_date": "2026-12-03",
-      "retrieved_at": "2026-12-07T11:10:40+00:00",
-      "raw_sha256": "c94b86428b31e878056bff5f29206ec67d59f58c312746c616264be7d684dcf3",
+      "retrieved_at": "2026-12-08T01:34:01+00:00",
+      "raw_sha256": "d17547b747b8868b4e90e7e83cd596a80c93b687739c84af265af7bf1203f764",
       "error": null,
       "warnings": [],
       "next_action": null,
@@ -94,9 +94,9 @@
     {
       "id": "US_DJI_CLOSE",
       "connection_status": "connected",
-      "observation_date": "2026-12-04",
-      "retrieved_at": "2026-12-07T11:10:40+00:00",
-      "raw_sha256": "9efb1ec963e212c0c42763075c7f8481a4a72329dcef4c4148e3eab4b37ee745",
+      "observation_date": "2026-12-07",
+      "retrieved_at": "2026-12-08T01:34:01+00:00",
+      "raw_sha256": "b9f2f6becad829cddba7b1e96caeb10f80ad01428558184895cffc06cdcf51a3",
       "error": null,
       "warnings": [],
       "next_action": null,
@@ -114,8 +114,8 @@
       "id": "US_SOX_CLOSE",
       "connection_status": "connected",
       "observation_date": "2026-12-04",
-      "retrieved_at": "2026-12-07T11:10:41+00:00",
-      "raw_sha256": "d69580d5c4ab91973525577385ac1515a938153be7d65746665ab3721cef21c9",
+      "retrieved_at": "2026-12-08T01:34:02+00:00",
+      "raw_sha256": "e4fc0b3884bc937f1811fed29a30d2adb7f1b283d501374222a9d25a0254dc07",
       "error": null,
       "warnings": [
         "official_primary_unavailable:ValueError"
@@ -137,9 +137,9 @@
     {
       "id": "KR_KOSPI_CLOSE",
       "connection_status": "connected",
-      "observation_date": "2026-12-04",
-      "retrieved_at": "2026-12-07T11:10:41+00:00",
-      "raw_sha256": "cee7fb5d00f1600a4a5b0094749084010fa0d4927bef1b69a4dc21c52a874f5a",
+      "observation_date": "2026-12-07",
+      "retrieved_at": "2026-12-08T01:34:02+00:00",
+      "raw_sha256": "ba8f64fcec9853539b2d7f63ce9b9358e9f80b342a92c43ab3ed4d571c917e02",
       "error": null,
       "warnings": [],
       "next_action": null,
@@ -156,9 +156,9 @@
     {
       "id": "KR_KOSDAQ_CLOSE",
       "connection_status": "connected",
-      "observation_date": "2026-12-04",
-      "retrieved_at": "2026-12-07T11:10:41+00:00",
-      "raw_sha256": "8e7810419cd6e2613c61d6cb8247dc50d4ae22f83c50ca45222851b32bbdbd8f",
+      "observation_date": "2026-12-07",
+      "retrieved_at": "2026-12-08T01:34:02+00:00",
+      "raw_sha256": "9fc8685ba785ffe35253a996f609aeae2c3ab2cf730102c26ea8209756ae6209",
       "error": null,
       "warnings": [],
       "next_action": null,
@@ -176,8 +176,8 @@
       "id": "FX_USDKRW_DAY1530",
       "connection_status": "connected",
       "observation_date": "2026-12-07",
-      "retrieved_at": "2026-12-07T11:10:41+00:00",
-      "raw_sha256": "2418a5a6cd6c3586976ce80a69cd743aa8be7259984a9ebdc7987dbd134b35c4",
+      "retrieved_at": "2026-12-08T01:34:02+00:00",
+      "raw_sha256": "d89d2a74a2920213744d12e4777aa04ec4c4e2adb53a70c915ca38de5cf235b5",
       "error": null,
       "warnings": [],
       "next_action": null,
@@ -213,9 +213,9 @@
     {
       "id": "US_CMT_2Y",
       "connection_status": "connected",
-      "observation_date": "2026-12-03",
-      "retrieved_at": "2026-12-07T11:10:41+00:00",
-      "raw_sha256": "cda4ef1c03a198c8d4f157aa191b7d36a981ddbf363bb12651c87c79341c125e",
+      "observation_date": "2026-12-07",
+      "retrieved_at": "2026-12-08T01:34:02+00:00",
+      "raw_sha256": "712fa19de475d732eb3f9600793e651d0032008425703cebe6291f5aa1e074c4",
       "error": null,
       "warnings": [],
       "next_action": null,
@@ -225,15 +225,9 @@
       "data_eligible": false,
       "comparison_eligible": false,
       "source_comparison": {
-        "status": "matched_overlap",
+        "status": "matched_overlap_primary_newer",
         "tolerance": 1e-05,
         "checked": [
-          {
-            "date": "2026-11-27",
-            "primary": 4.69,
-            "secondary": 4.69,
-            "absolute_difference": 0.0
-          },
           {
             "date": "2026-11-30",
             "primary": 4.74,
@@ -257,16 +251,22 @@
             "primary": 4.86,
             "secondary": 4.86,
             "absolute_difference": 0.0
+          },
+          {
+            "date": "2026-12-04",
+            "primary": 4.79,
+            "secondary": 4.79,
+            "absolute_difference": 0.0
           }
         ],
         "mismatches": [],
-        "primary_latest": "2026-12-03",
-        "secondary_latest": "2026-12-03",
+        "primary_latest": "2026-12-07",
+        "secondary_latest": "2026-12-04",
         "independent_origin": false,
         "note": "원작성자와 FRED 재배포 경로 대조. 독립된 가격 산출기관 두 곳의 검증은 아님.",
-        "source_url": "https://api.stlouisfed.org/fred/series/observations?series_id=DGS2&file_type=json&observation_start=2026-10-23",
-        "retrieved_at": "2026-12-07T11:10:41+00:00",
-        "raw_sha256": "4895beb1ababa678de04ced27d382ddeb3ed59f95e28058845ee3f4decf02432"
+        "source_url": "https://api.stlouisfed.org/fred/series/observations?series_id=DGS2&file_type=json&observation_start=2026-10-24",
+        "retrieved_at": "2026-12-08T01:34:02+00:00",
+        "raw_sha256": "4b26af87ac61689782301d073d06a8ff310947d70a1f71624a6b45471152e738"
       },
       "window_calendar_conflicts": [],
       "source_value_conflicts": [],
@@ -275,9 +275,9 @@
     {
       "id": "US_CMT_10Y",
       "connection_status": "connected",
-      "observation_date": "2026-12-03",
-      "retrieved_at": "2026-12-07T11:10:41+00:00",
-      "raw_sha256": "cda4ef1c03a198c8d4f157aa191b7d36a981ddbf363bb12651c87c79341c125e",
+      "observation_date": "2026-12-07",
+      "retrieved_at": "2026-12-08T01:34:02+00:00",
+      "raw_sha256": "712fa19de475d732eb3f9600793e651d0032008425703cebe6291f5aa1e074c4",
       "error": null,
       "warnings": [],
       "next_action": null,
@@ -287,15 +287,9 @@
       "data_eligible": false,
       "comparison_eligible": false,
       "source_comparison": {
-        "status": "matched_overlap",
+        "status": "matched_overlap_primary_newer",
         "tolerance": 1e-05,
         "checked": [
-          {
-            "date": "2026-11-27",
-            "primary": 4.94,
-            "secondary": 4.94,
-            "absolute_difference": 0.0
-          },
           {
             "date": "2026-11-30",
             "primary": 4.93,
@@ -319,16 +313,22 @@
             "primary": 5.08,
             "secondary": 5.08,
             "absolute_difference": 0.0
+          },
+          {
+            "date": "2026-12-04",
+            "primary": 5.01,
+            "secondary": 5.01,
+            "absolute_difference": 0.0
           }
         ],
         "mismatches": [],
-        "primary_latest": "2026-12-03",
-        "secondary_latest": "2026-12-03",
+        "primary_latest": "2026-12-07",
+        "secondary_latest": "2026-12-04",
         "independent_origin": false,
         "note": "원작성자와 FRED 재배포 경로 대조. 독립된 가격 산출기관 두 곳의 검증은 아님.",
-        "source_url": "https://api.stlouisfed.org/fred/series/observations?series_id=DGS10&file_type=json&observation_start=2026-10-23",
-        "retrieved_at": "2026-12-07T11:10:42+00:00",
-        "raw_sha256": "2f4c1e8e3f7cff767a6ce11d8a7878f7648cd698a85773440dd5815ee316c062"
+        "source_url": "https://api.stlouisfed.org/fred/series/observations?series_id=DGS10&file_type=json&observation_start=2026-10-24",
+        "retrieved_at": "2026-12-08T01:34:02+00:00",
+        "raw_sha256": "c7638e30c97bc2a3047b065f8b9419825ff91a35e0a7dc5b6863cf3c76c7a3e9"
       },
       "window_calendar_conflicts": [],
       "source_value_conflicts": [],
@@ -337,9 +337,9 @@
     {
       "id": "US_CMT_30Y",
       "connection_status": "connected",
-      "observation_date": "2026-12-03",
-      "retrieved_at": "2026-12-07T11:10:41+00:00",
-      "raw_sha256": "cda4ef1c03a198c8d4f157aa191b7d36a981ddbf363bb12651c87c79341c125e",
+      "observation_date": "2026-12-07",
+      "retrieved_at": "2026-12-08T01:34:02+00:00",
+      "raw_sha256": "712fa19de475d732eb3f9600793e651d0032008425703cebe6291f5aa1e074c4",
       "error": null,
       "warnings": [],
       "next_action": null,
@@ -349,15 +349,9 @@
       "data_eligible": false,
       "comparison_eligible": false,
       "source_comparison": {
-        "status": "matched_overlap",
+        "status": "matched_overlap_primary_newer",
         "tolerance": 1e-05,
         "checked": [
-          {
-            "date": "2026-11-27",
-            "primary": 5.33,
-            "secondary": 5.33,
-            "absolute_difference": 0.0
-          },
           {
             "date": "2026-11-30",
             "primary": 5.31,
@@ -381,16 +375,22 @@
             "primary": 5.42,
             "secondary": 5.42,
             "absolute_difference": 0.0
+          },
+          {
+            "date": "2026-12-04",
+            "primary": 5.37,
+            "secondary": 5.37,
+            "absolute_difference": 0.0
           }
         ],
         "mismatches": [],
-        "primary_latest": "2026-12-03",
-        "secondary_latest": "2026-12-03",
+        "primary_latest": "2026-12-07",
+        "secondary_latest": "2026-12-04",
         "independent_origin": false,
         "note": "원작성자와 FRED 재배포 경로 대조. 독립된 가격 산출기관 두 곳의 검증은 아님.",
-        "source_url": "https://api.stlouisfed.org/fred/series/observations?series_id=DGS30&file_type=json&observation_start=2026-10-23",
-        "retrieved_at": "2026-12-07T11:10:42+00:00",
-        "raw_sha256": "8e13c19d3096bf50e7a27f190f4d5f4c26dac215bd6ae00fcec08ec62af37977"
+        "source_url": "https://api.stlouisfed.org/fred/series/observations?series_id=DGS30&file_type=json&observation_start=2026-10-24",
+        "retrieved_at": "2026-12-08T01:34:02+00:00",
+        "raw_sha256": "f87c3bec4bfd20fcd10976211a253df0915ba716a3899e421513482ad194c84f"
       },
       "window_calendar_conflicts": [],
       "source_value_conflicts": [],
@@ -400,8 +400,8 @@
       "id": "KR_KTB3_FINAL",
       "connection_status": "connected",
       "observation_date": "2026-12-07",
-      "retrieved_at": "2026-12-07T11:10:42+00:00",
-      "raw_sha256": "f512ee129c382501055d9c67c537152c3a331ff36db2c30e39aa615ae9b5b2b1",
+      "retrieved_at": "2026-12-08T01:34:03+00:00",
+      "raw_sha256": "54cf97b38e3c88c08e5d47c546294a41d3230c12bab77c802b304c9df9de2630",
       "error": null,
       "warnings": [],
       "next_action": null,
@@ -419,8 +419,8 @@
       "id": "KR_KTB10_FINAL",
       "connection_status": "connected",
       "observation_date": "2026-12-07",
-      "retrieved_at": "2026-12-07T11:10:42+00:00",
-      "raw_sha256": "9a3b0b8cad655c5be6deec0d174df23418b878c313ecc18c48eb54d1a99aebe4",
+      "retrieved_at": "2026-12-08T01:34:03+00:00",
+      "raw_sha256": "f738346dc802cbf6a5eb09922f37b7f7d28e4878e0221a3a83f3ac46eb84477e",
       "error": null,
       "warnings": [],
       "next_action": null,
@@ -437,9 +437,9 @@
     {
       "id": "CREDIT_HY_OAS",
       "connection_status": "connected",
-      "observation_date": "2026-12-03",
-      "retrieved_at": "2026-12-07T11:10:42+00:00",
-      "raw_sha256": "2bd0e43941b40baf9695003e9c7330fd32292d1a985518b5e701e9875d9cbc17",
+      "observation_date": "2026-12-04",
+      "retrieved_at": "2026-12-08T01:34:03+00:00",
+      "raw_sha256": "d485a23ce63f373a21e14269f630ba18f5124f61ae2693cc9e35bfe7aa4c7345",
       "error": null,
       "warnings": [],
       "next_action": null,
@@ -456,9 +456,9 @@
     {
       "id": "CREDIT_IG_OAS",
       "connection_status": "connected",
-      "observation_date": "2026-12-03",
-      "retrieved_at": "2026-12-07T11:10:42+00:00",
-      "raw_sha256": "c2c102e7567583841084c40f6638163246e303d0a492a3934361da66ec989e8c",
+      "observation_date": "2026-12-04",
+      "retrieved_at": "2026-12-08T01:34:03+00:00",
+      "raw_sha256": "8224af7bf0d2b732236039ed04e4ed4c6513b0a53c4e8af5bac4f1000dbcaf72",
       "error": null,
       "warnings": [],
       "next_action": null,
@@ -475,9 +475,9 @@
     {
       "id": "CREDIT_CCC_OAS",
       "connection_status": "connected",
-      "observation_date": "2026-12-03",
-      "retrieved_at": "2026-12-07T11:10:42+00:00",
-      "raw_sha256": "4f36aae8d3e433586e9132e59e081e95869970cf9a36771d69431e892e1c748d",
+      "observation_date": "2026-12-04",
+      "retrieved_at": "2026-12-08T01:34:03+00:00",
+      "raw_sha256": "518379c58029e1ef39373829812307637347db420a6dd864a6303a60033bbcef",
       "error": null,
       "warnings": [],
       "next_action": null,
@@ -494,9 +494,9 @@
     {
       "id": "FUND_SOFR",
       "connection_status": "connected",
-      "observation_date": "2026-12-03",
-      "retrieved_at": "2026-12-07T11:10:43+00:00",
-      "raw_sha256": "35fdbe076b519e6c07e8afd533da130d6b05118e99612f514ffac135fcd83206",
+      "observation_date": "2026-12-04",
+      "retrieved_at": "2026-12-08T01:34:03+00:00",
+      "raw_sha256": "0341943ee28000121e4dbe03a6b03538931b421691d322504ddc950fff94bf05",
       "error": null,
       "warnings": [],
       "next_action": null,
@@ -513,9 +513,9 @@
     {
       "id": "FUND_EFFR",
       "connection_status": "connected",
-      "observation_date": "2026-12-03",
-      "retrieved_at": "2026-12-07T11:10:43+00:00",
-      "raw_sha256": "8ed958c10150b44e9b951d9e40db86747c6ed68ea4763d1a50f04d8237a6491a",
+      "observation_date": "2026-12-04",
+      "retrieved_at": "2026-12-08T01:34:03+00:00",
+      "raw_sha256": "60a3179d0763bea7e2528c39f545392b68fc23dbbb0aeadd6126ba3c11198ac4",
       "error": null,
       "warnings": [],
       "next_action": null,
