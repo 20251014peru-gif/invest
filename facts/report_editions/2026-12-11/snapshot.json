@@ -1,0 +1,4540 @@
+{
+  "schema": "market_report_feeds/1",
+  "version": "2026-10-01.2",
+  "started_at": "2026-12-10T16:33:56+00:00",
+  "completed_at": "2026-12-10T16:34:00+00:00",
+  "status": "partial",
+  "collector_health": "ok",
+  "counts": {
+    "registered": 23,
+    "connected": 17,
+    "blocked": 6,
+    "error": 0
+  },
+  "run_url": "https://github.com/20251014peru-gif/invest/actions/runs/48594143523",
+  "commit": "09586e80932c4b580ccb51bfad91eb1890cab87d",
+  "point_in_time_note": "이번 조회에서 처음 보존한 자료. 과거 08:17 판의 당시 이용 가능 자료로 소급하지 않음.",
+  "items": [
+    {
+      "id": "US_COMP_CLOSE",
+      "label": "나스닥 종합",
+      "group": "미국 주식",
+      "definition": "Nasdaq Composite COMP, USD 가격지수, 미국 정규장 일별 종가",
+      "unit": "index pt",
+      "price_type": "regular_session_close",
+      "source_url": "https://fred.stlouisfed.org/series/NASDAQCOM",
+      "connection_status": "connected",
+      "value": 24063.38,
+      "previous_value": 24026.1,
+      "observation_date": "2026-12-09",
+      "previous_observation_date": "2026-12-08",
+      "change": 0.15516459,
+      "change_unit": "%",
+      "last_five": [
+        {
+          "date": "2026-12-03",
+          "value": 24773.02
+        },
+        {
+          "date": "2026-12-04",
+          "value": 24186.78
+        },
+        {
+          "date": "2026-12-07",
+          "value": 23826.04
+        },
+        {
+          "date": "2026-12-08",
+          "value": 24026.1
+        },
+        {
+          "date": "2026-12-09",
+          "value": 24063.38
+        }
+      ],
+      "published_at": null,
+      "retrieved_at": "2026-12-10T16:33:57+00:00",
+      "signal_eligible": false,
+      "signal_note": "자료 적격과 매매 판단은 별개. 매매 신호 자동 생성 없음.",
+      "error": null,
+      "warnings": [
+        "official_primary_unavailable:ValueError"
+      ],
+      "provider": "nasdaq_eod",
+      "series": "COMP",
+      "transport": "fred_api_fallback",
+      "request_url_redacted": "https://api.stlouisfed.org/fred/series/observations?series_id=NASDAQCOM&file_type=json&observation_start=2026-10-27",
+      "recent_observations": [
+        {
+          "date": "2026-10-27",
+          "value": 26477.81
+        },
+        {
+          "date": "2026-10-28",
+          "value": 26549.85
+        },
+        {
+          "date": "2026-10-29",
+          "value": 26184.72
+        },
+        {
+          "date": "2026-10-30",
+          "value": 25437.0
+        },
+        {
+          "date": "2026-11-02",
+          "value": 25164.36
+        },
+        {
+          "date": "2026-11-03",
+          "value": 25372.01
+        },
+        {
+          "date": "2026-11-04",
+          "value": 25736.51
+        },
+        {
+          "date": "2026-11-05",
+          "value": 24315.0
+        },
+        {
+          "date": "2026-11-06",
+          "value": 24579.42
+        },
+        {
+          "date": "2026-11-09",
+          "value": 25253.14
+        },
+        {
+          "date": "2026-11-10",
+          "value": 25065.87
+        },
+        {
+          "date": "2026-11-11",
+          "value": 25466.19
+        },
+        {
+          "date": "2026-11-12",
+          "value": 25366.09
+        },
+        {
+          "date": "2026-11-13",
+          "value": 25136.27
+        },
+        {
+          "date": "2026-11-16",
+          "value": 24509.76
+        },
+        {
+          "date": "2026-11-17",
+          "value": 24328.38
+        },
+        {
+          "date": "2026-11-18",
+          "value": 24429.88
+        },
+        {
+          "date": "2026-11-19",
+          "value": 23879.2
+        },
+        {
+          "date": "2026-11-20",
+          "value": 22617.73
+        },
+        {
+          "date": "2026-11-23",
+          "value": 24089.56
+        },
+        {
+          "date": "2026-11-24",
+          "value": 23733.54
+        },
+        {
+          "date": "2026-11-25",
+          "value": 23585.8
+        },
+        {
+          "date": "2026-11-27",
+          "value": 24129.5
+        },
+        {
+          "date": "2026-11-30",
+          "value": 24479.21
+        },
+        {
+          "date": "2026-12-01",
+          "value": 24800.05
+        },
+        {
+          "date": "2026-12-02",
+          "value": 24689.01
+        },
+        {
+          "date": "2026-12-03",
+          "value": 24773.02
+        },
+        {
+          "date": "2026-12-04",
+          "value": 24186.78
+        },
+        {
+          "date": "2026-12-07",
+          "value": 23826.04
+        },
+        {
+          "date": "2026-12-08",
+          "value": 24026.1
+        },
+        {
+          "date": "2026-12-09",
+          "value": 24063.38
+        }
+      ],
+      "observation_count": 31,
+      "first_proven_available_at": "2026-12-10T16:33:57+00:00",
+      "source_quality": "official_or_official_redistribution",
+      "raw_sha256": "dcc26b3665b13f204b5eb06ea9a1cb6804e29963abefe0c827c8009c22206d01",
+      "raw_file": "US_COMP_CLOSE.json",
+      "age_calendar_days": 2,
+      "freshness_status": "calendar_review_due",
+      "source_comparison": {
+        "status": "primary_unavailable_using_registered_fred",
+        "independent_origin": false
+      },
+      "asof": "2026-12-11T08:20:00+09:00",
+      "data_eligible": false,
+      "comparison_eligible": false,
+      "display_change": null,
+      "expected_observation_date": null,
+      "expected_publication_at": null,
+      "missing_sessions": null,
+      "window_eligible": false,
+      "validated_window": [],
+      "window_calendar_conflicts": [],
+      "source_value_conflicts": []
+    },
+    {
+      "id": "US_SPX_CLOSE",
+      "label": "S&P500",
+      "group": "미국 주식",
+      "definition": "S&P500 USD 가격지수 정규장 종가",
+      "unit": "index pt",
+      "price_type": "regular_session_close",
+      "source_url": "https://fred.stlouisfed.org/series/SP500",
+      "connection_status": "connected",
+      "value": 7257.08,
+      "previous_value": 7222.54,
+      "observation_date": "2026-12-08",
+      "previous_observation_date": "2026-12-07",
+      "change": 0.47822511,
+      "change_unit": "%",
+      "last_five": [
+        {
+          "date": "2026-12-02",
+          "value": 7401.26
+        },
+        {
+          "date": "2026-12-03",
+          "value": 7405.98
+        },
+        {
+          "date": "2026-12-04",
+          "value": 7297.07
+        },
+        {
+          "date": "2026-12-07",
+          "value": 7222.54
+        },
+        {
+          "date": "2026-12-08",
+          "value": 7257.08
+        }
+      ],
+      "published_at": null,
+      "retrieved_at": "2026-12-10T16:33:57+00:00",
+      "signal_eligible": false,
+      "signal_note": "자료 적격과 매매 판단은 별개. 매매 신호 자동 생성 없음.",
+      "error": null,
+      "warnings": [],
+      "provider": "fred",
+      "series": "SP500",
+      "transport": "fred_api",
+      "request_url_redacted": "https://api.stlouisfed.org/fred/series/observations?series_id=SP500&file_type=json&observation_start=2026-10-27",
+      "recent_observations": [
+        {
+          "date": "2026-10-27",
+          "value": 7722.6
+        },
+        {
+          "date": "2026-10-28",
+          "value": 7743.98
+        },
+        {
+          "date": "2026-10-29",
+          "value": 7720.39
+        },
+        {
+          "date": "2026-10-30",
+          "value": 7580.07
+        },
+        {
+          "date": "2026-11-02",
+          "value": 7541.4
+        },
+        {
+          "date": "2026-11-03",
+          "value": 7568.92
+        },
+        {
+          "date": "2026-11-04",
+          "value": 7688.62
+        },
+        {
+          "date": "2026-11-05",
+          "value": 7353.73
+        },
+        {
+          "date": "2026-11-06",
+          "value": 7376.86
+        },
+        {
+          "date": "2026-11-09",
+          "value": 7549.94
+        },
+        {
+          "date": "2026-11-10",
+          "value": 7520.93
+        },
+        {
+          "date": "2026-11-11",
+          "value": 7619.38
+        },
+        {
+          "date": "2026-11-12",
+          "value": 7592.4
+        },
+        {
+          "date": "2026-11-13",
+          "value": 7561.67
+        },
+        {
+          "date": "2026-11-16",
+          "value": 7416.59
+        },
+        {
+          "date": "2026-11-17",
+          "value": 7340.53
+        },
+        {
+          "date": "2026-11-18",
+          "value": 7323.63
+        },
+        {
+          "date": "2026-11-19",
+          "value": 7175.83
+        },
+        {
+          "date": "2026-11-20",
+          "value": 6910.39
+        },
+        {
+          "date": "2026-11-23",
+          "value": 7237.17
+        },
+        {
+          "date": "2026-11-24",
+          "value": 7201.09
+        },
+        {
+          "date": "2026-11-25",
+          "value": 7182.78
+        },
+        {
+          "date": "2026-11-27",
+          "value": 7297.49
+        },
+        {
+          "date": "2026-11-30",
+          "value": 7344.73
+        },
+        {
+          "date": "2026-12-01",
+          "value": 7404.2
+        },
+        {
+          "date": "2026-12-02",
+          "value": 7401.26
+        },
+        {
+          "date": "2026-12-03",
+          "value": 7405.98
+        },
+        {
+          "date": "2026-12-04",
+          "value": 7297.07
+        },
+        {
+          "date": "2026-12-07",
+          "value": 7222.54
+        },
+        {
+          "date": "2026-12-08",
+          "value": 7257.08
+        }
+      ],
+      "observation_count": 30,
+      "first_proven_available_at": "2026-12-10T16:33:57+00:00",
+      "source_quality": "official_or_official_redistribution",
+      "raw_sha256": "bd315d07fa617702ad1ae423fc287e07056d58b601a6af21a9c4dce71b60a995",
+      "raw_file": "US_SPX_CLOSE.json",
+      "age_calendar_days": 3,
+      "freshness_status": "calendar_review_due",
+      "asof": "2026-12-11T08:20:00+09:00",
+      "data_eligible": false,
+      "comparison_eligible": false,
+      "display_change": null,
+      "expected_observation_date": null,
+      "expected_publication_at": null,
+      "missing_sessions": null,
+      "window_eligible": false,
+      "validated_window": [],
+      "window_calendar_conflicts": [],
+      "source_value_conflicts": []
+    },
+    {
+      "id": "US_DJI_CLOSE",
+      "label": "다우",
+      "group": "미국 주식",
+      "definition": "Dow Jones Industrial Average USD 가격지수 정규장 종가",
+      "unit": "index pt",
+      "price_type": "regular_session_close",
+      "source_url": "https://fred.stlouisfed.org/series/DJIA",
+      "connection_status": "connected",
+      "value": 50735.17,
+      "previous_value": 50738.8,
+      "observation_date": "2026-12-09",
+      "previous_observation_date": "2026-12-08",
+      "change": -0.00715429,
+      "change_unit": "%",
+      "last_five": [
+        {
+          "date": "2026-12-03",
+          "value": 51156.87
+        },
+        {
+          "date": "2026-12-04",
+          "value": 50760.79
+        },
+        {
+          "date": "2026-12-07",
+          "value": 50420.61
+        },
+        {
+          "date": "2026-12-08",
+          "value": 50738.8
+        },
+        {
+          "date": "2026-12-09",
+          "value": 50735.17
+        }
+      ],
+      "published_at": null,
+      "retrieved_at": "2026-12-10T16:33:57+00:00",
+      "signal_eligible": false,
+      "signal_note": "자료 적격과 매매 판단은 별개. 매매 신호 자동 생성 없음.",
+      "error": null,
+      "warnings": [],
+      "provider": "fred",
+      "series": "DJIA",
+      "transport": "fred_api",
+      "request_url_redacted": "https://api.stlouisfed.org/fred/series/observations?series_id=DJIA&file_type=json&observation_start=2026-10-27",
+      "recent_observations": [
+        {
+          "date": "2026-10-27",
+          "value": 52377.57
+        },
+        {
+          "date": "2026-10-28",
+          "value": 52475.1
+        },
+        {
+          "date": "2026-10-29",
+          "value": 52342.56
+        },
+        {
+          "date": "2026-10-30",
+          "value": 51770.31
+        },
+        {
+          "date": "2026-11-02",
+          "value": 51983.98
+        },
+        {
+          "date": "2026-11-03",
+          "value": 51786.72
+        },
+        {
+          "date": "2026-11-04",
+          "value": 53356.12
+        },
+        {
+          "date": "2026-11-05",
+          "value": 51523.06
+        },
+        {
+          "date": "2026-11-06",
+          "value": 51285.73
+        },
+        {
+          "date": "2026-11-09",
+          "value": 52389.75
+        },
+        {
+          "date": "2026-11-10",
+          "value": 52231.89
+        },
+        {
+          "date": "2026-11-11",
+          "value": 52486.49
+        },
+        {
+          "date": "2026-11-12",
+          "value": 52297.09
+        },
+        {
+          "date": "2026-11-13",
+          "value": 52347.55
+        },
+        {
+          "date": "2026-11-16",
+          "value": 51608.17
+        },
+        {
+          "date": "2026-11-17",
+          "value": 50759.42
+        },
+        {
+          "date": "2026-11-18",
+          "value": 50198.17
+        },
+        {
+          "date": "2026-11-19",
+          "value": 49097.06
+        },
+        {
+          "date": "2026-11-20",
+          "value": 48147.33
+        },
+        {
+          "date": "2026-11-23",
+          "value": 49595.31
+        },
+        {
+          "date": "2026-11-24",
+          "value": 50018.7
+        },
+        {
+          "date": "2026-11-25",
+          "value": 50182.95
+        },
+        {
+          "date": "2026-11-27",
+          "value": 50774.94
+        },
+        {
+          "date": "2026-11-30",
+          "value": 50823.73
+        },
+        {
+          "date": "2026-12-01",
+          "value": 50935.33
+        },
+        {
+          "date": "2026-12-02",
+          "value": 51257.32
+        },
+        {
+          "date": "2026-12-03",
+          "value": 51156.87
+        },
+        {
+          "date": "2026-12-04",
+          "value": 50760.79
+        },
+        {
+          "date": "2026-12-07",
+          "value": 50420.61
+        },
+        {
+          "date": "2026-12-08",
+          "value": 50738.8
+        },
+        {
+          "date": "2026-12-09",
+          "value": 50735.17
+        }
+      ],
+      "observation_count": 31,
+      "first_proven_available_at": "2026-12-10T16:33:57+00:00",
+      "source_quality": "official_or_official_redistribution",
+      "raw_sha256": "41a3908a187c499dc57cf3a6281121e8d718210dfae3d19f78679503aa05a2e9",
+      "raw_file": "US_DJI_CLOSE.json",
+      "age_calendar_days": 2,
+      "freshness_status": "calendar_review_due",
+      "asof": "2026-12-11T08:20:00+09:00",
+      "data_eligible": false,
+      "comparison_eligible": false,
+      "display_change": null,
+      "expected_observation_date": null,
+      "expected_publication_at": null,
+      "missing_sessions": null,
+      "window_eligible": false,
+      "validated_window": [],
+      "window_calendar_conflicts": [],
+      "source_value_conflicts": []
+    },
+    {
+      "id": "US_SOX_CLOSE",
+      "label": "SOX",
+      "group": "미국 주식",
+      "definition": "PHLX Semiconductor SOX, USD 가격지수 정규장 종가",
+      "unit": "index pt",
+      "price_type": "regular_session_close",
+      "source_url": "https://fred.stlouisfed.org/series/NASDAQSOX",
+      "connection_status": "connected",
+      "value": 9228.14,
+      "previous_value": 8933.82,
+      "observation_date": "2026-12-09",
+      "previous_observation_date": "2026-12-08",
+      "change": 3.29444739,
+      "change_unit": "%",
+      "last_five": [
+        {
+          "date": "2026-12-03",
+          "value": 10002.29
+        },
+        {
+          "date": "2026-12-04",
+          "value": 9362.48
+        },
+        {
+          "date": "2026-12-07",
+          "value": 8991.85
+        },
+        {
+          "date": "2026-12-08",
+          "value": 8933.82
+        },
+        {
+          "date": "2026-12-09",
+          "value": 9228.14
+        }
+      ],
+      "published_at": null,
+      "retrieved_at": "2026-12-10T16:33:58+00:00",
+      "signal_eligible": false,
+      "signal_note": "자료 적격과 매매 판단은 별개. 매매 신호 자동 생성 없음.",
+      "error": null,
+      "warnings": [
+        "official_primary_unavailable:ValueError"
+      ],
+      "provider": "nasdaq_eod",
+      "series": "SOX",
+      "transport": "fred_api_fallback",
+      "request_url_redacted": "https://api.stlouisfed.org/fred/series/observations?series_id=NASDAQSOX&file_type=json&observation_start=2026-10-27",
+      "recent_observations": [
+        {
+          "date": "2026-10-27",
+          "value": 11482.51
+        },
+        {
+          "date": "2026-10-28",
+          "value": 11684.0
+        },
+        {
+          "date": "2026-10-29",
+          "value": 11518.2
+        },
+        {
+          "date": "2026-10-30",
+          "value": 10688.8
+        },
+        {
+          "date": "2026-11-02",
+          "value": 10328.33
+        },
+        {
+          "date": "2026-11-03",
+          "value": 10600.4
+        },
+        {
+          "date": "2026-11-04",
+          "value": 10268.65
+        },
+        {
+          "date": "2026-11-05",
+          "value": 9011.14
+        },
+        {
+          "date": "2026-11-06",
+          "value": 9390.25
+        },
+        {
+          "date": "2026-11-09",
+          "value": 10033.93
+        },
+        {
+          "date": "2026-11-10",
+          "value": 9998.33
+        },
+        {
+          "date": "2026-11-11",
+          "value": 10564.11
+        },
+        {
+          "date": "2026-11-12",
+          "value": 10506.67
+        },
+        {
+          "date": "2026-11-13",
+          "value": 10146.32
+        },
+        {
+          "date": "2026-11-16",
+          "value": 9610.65
+        },
+        {
+          "date": "2026-11-17",
+          "value": 9642.88
+        },
+        {
+          "date": "2026-11-18",
+          "value": 9652.8
+        },
+        {
+          "date": "2026-11-19",
+          "value": 9419.72
+        },
+        {
+          "date": "2026-11-20",
+          "value": 8408.59
+        },
+        {
+          "date": "2026-11-23",
+          "value": 9588.05
+        },
+        {
+          "date": "2026-11-24",
+          "value": 8832.5
+        },
+        {
+          "date": "2026-11-25",
+          "value": 8774.86
+        },
+        {
+          "date": "2026-11-27",
+          "value": 9186.71
+        },
+        {
+          "date": "2026-11-30",
+          "value": 9438.71
+        },
+        {
+          "date": "2026-12-01",
+          "value": 9883.19
+        },
+        {
+          "date": "2026-12-02",
+          "value": 9626.8
+        },
+        {
+          "date": "2026-12-03",
+          "value": 10002.29
+        },
+        {
+          "date": "2026-12-04",
+          "value": 9362.48
+        },
+        {
+          "date": "2026-12-07",
+          "value": 8991.85
+        },
+        {
+          "date": "2026-12-08",
+          "value": 8933.82
+        },
+        {
+          "date": "2026-12-09",
+          "value": 9228.14
+        }
+      ],
+      "observation_count": 31,
+      "first_proven_available_at": "2026-12-10T16:33:58+00:00",
+      "source_quality": "official_or_official_redistribution",
+      "raw_sha256": "e1148f66bd058e7588b3138107733392c4e5fcf59042279856ca5ff238b8fa3f",
+      "raw_file": "US_SOX_CLOSE.json",
+      "age_calendar_days": 2,
+      "freshness_status": "calendar_review_due",
+      "source_comparison": {
+        "status": "primary_unavailable_using_registered_fred",
+        "independent_origin": false
+      },
+      "asof": "2026-12-11T08:20:00+09:00",
+      "data_eligible": false,
+      "comparison_eligible": false,
+      "display_change": null,
+      "expected_observation_date": null,
+      "expected_publication_at": null,
+      "missing_sessions": null,
+      "window_eligible": false,
+      "validated_window": [],
+      "window_calendar_conflicts": [],
+      "source_value_conflicts": []
+    },
+    {
+      "id": "KR_KOSPI_CLOSE",
+      "label": "KOSPI",
+      "group": "한국 주식",
+      "definition": "KRX KOSPI 현물 가격지수 정규장 종가",
+      "unit": "index pt",
+      "price_type": "regular_session_close",
+      "source_url": "https://ecos.bok.or.kr/",
+      "connection_status": "connected",
+      "value": 5260.88,
+      "previous_value": 5328.41,
+      "observation_date": "2026-12-09",
+      "previous_observation_date": "2026-12-08",
+      "change": -1.26735743,
+      "change_unit": "%",
+      "last_five": [
+        {
+          "date": "2026-12-03",
+          "value": 5518.27
+        },
+        {
+          "date": "2026-12-04",
+          "value": 5241.55
+        },
+        {
+          "date": "2026-12-07",
+          "value": 5223.94
+        },
+        {
+          "date": "2026-12-08",
+          "value": 5328.41
+        },
+        {
+          "date": "2026-12-09",
+          "value": 5260.88
+        }
+      ],
+      "published_at": null,
+      "retrieved_at": "2026-12-10T16:33:57+00:00",
+      "signal_eligible": false,
+      "signal_note": "자료 적격과 매매 판단은 별개. 매매 신호 자동 생성 없음.",
+      "error": null,
+      "warnings": [],
+      "provider": "ecos",
+      "series": "802Y001/0001000",
+      "transport": "ecos_direct",
+      "request_url_redacted": "https://ecos.bok.or.kr/api/StatisticSearch/{ECOS_KEY}/json/kr/1/100/802Y001/D/20261027/20261211/0001000",
+      "recent_observations": [
+        {
+          "date": "2026-10-27",
+          "value": 5638.34
+        },
+        {
+          "date": "2026-10-28",
+          "value": 6012.44
+        },
+        {
+          "date": "2026-10-29",
+          "value": 5937.66
+        },
+        {
+          "date": "2026-10-30",
+          "value": 5730.74
+        },
+        {
+          "date": "2026-11-02",
+          "value": 5859.08
+        },
+        {
+          "date": "2026-11-03",
+          "value": 5648.79
+        },
+        {
+          "date": "2026-11-04",
+          "value": 5683.8
+        },
+        {
+          "date": "2026-11-05",
+          "value": 5383.8
+        },
+        {
+          "date": "2026-11-06",
+          "value": 5059.69
+        },
+        {
+          "date": "2026-11-09",
+          "value": 5018.85
+        },
+        {
+          "date": "2026-11-10",
+          "value": 5239.13
+        },
+        {
+          "date": "2026-11-11",
+          "value": 5375.36
+        },
+        {
+          "date": "2026-11-12",
+          "value": 5342.73
+        },
+        {
+          "date": "2026-11-13",
+          "value": 5290.53
+        },
+        {
+          "date": "2026-11-16",
+          "value": 5100.5
+        },
+        {
+          "date": "2026-11-17",
+          "value": 4968.48
+        },
+        {
+          "date": "2026-11-18",
+          "value": 5067.44
+        },
+        {
+          "date": "2026-11-19",
+          "value": 5137.89
+        },
+        {
+          "date": "2026-11-20",
+          "value": 4869.96
+        },
+        {
+          "date": "2026-11-23",
+          "value": 4708.54
+        },
+        {
+          "date": "2026-11-24",
+          "value": 5006.03
+        },
+        {
+          "date": "2026-11-25",
+          "value": 4697.51
+        },
+        {
+          "date": "2026-11-26",
+          "value": 4711.21
+        },
+        {
+          "date": "2026-11-27",
+          "value": 4915.68
+        },
+        {
+          "date": "2026-11-30",
+          "value": 5221.17
+        },
+        {
+          "date": "2026-12-01",
+          "value": 5284.58
+        },
+        {
+          "date": "2026-12-02",
+          "value": 5348.86
+        },
+        {
+          "date": "2026-12-03",
+          "value": 5518.27
+        },
+        {
+          "date": "2026-12-04",
+          "value": 5241.55
+        },
+        {
+          "date": "2026-12-07",
+          "value": 5223.94
+        },
+        {
+          "date": "2026-12-08",
+          "value": 5328.41
+        },
+        {
+          "date": "2026-12-09",
+          "value": 5260.88
+        }
+      ],
+      "observation_count": 32,
+      "first_proven_available_at": "2026-12-10T16:33:57+00:00",
+      "source_quality": "official_or_official_redistribution",
+      "raw_sha256": "dbaab65911b31665a7bcaa41bbc2628da9ae635b6cb2e01732c210f5afa0c534",
+      "raw_file": "KR_KOSPI_CLOSE.json",
+      "age_calendar_days": 2,
+      "freshness_status": "calendar_review_due",
+      "asof": "2026-12-11T08:20:00+09:00",
+      "data_eligible": false,
+      "comparison_eligible": false,
+      "display_change": null,
+      "expected_observation_date": null,
+      "expected_publication_at": null,
+      "missing_sessions": null,
+      "window_eligible": false,
+      "validated_window": [],
+      "window_calendar_conflicts": [],
+      "source_value_conflicts": []
+    },
+    {
+      "id": "KR_KOSDAQ_CLOSE",
+      "label": "KOSDAQ",
+      "group": "한국 주식",
+      "definition": "KRX KOSDAQ 현물 가격지수 정규장 종가",
+      "unit": "index pt",
+      "price_type": "regular_session_close",
+      "source_url": "https://ecos.bok.or.kr/",
+      "connection_status": "connected",
+      "value": 724.63,
+      "previous_value": 729.53,
+      "observation_date": "2026-12-09",
+      "previous_observation_date": "2026-12-08",
+      "change": -0.67166532,
+      "change_unit": "%",
+      "last_five": [
+        {
+          "date": "2026-12-03",
+          "value": 756.13
+        },
+        {
+          "date": "2026-12-04",
+          "value": 711.39
+        },
+        {
+          "date": "2026-12-07",
+          "value": 707.27
+        },
+        {
+          "date": "2026-12-08",
+          "value": 729.53
+        },
+        {
+          "date": "2026-12-09",
+          "value": 724.63
+        }
+      ],
+      "published_at": null,
+      "retrieved_at": "2026-12-10T16:33:57+00:00",
+      "signal_eligible": false,
+      "signal_note": "자료 적격과 매매 판단은 별개. 매매 신호 자동 생성 없음.",
+      "error": null,
+      "warnings": [],
+      "provider": "ecos",
+      "series": "802Y001/0089000",
+      "transport": "ecos_direct",
+      "request_url_redacted": "https://ecos.bok.or.kr/api/StatisticSearch/{ECOS_KEY}/json/kr/1/100/802Y001/D/20261027/20261211/0089000",
+      "recent_observations": [
+        {
+          "date": "2026-10-27",
+          "value": 743.83
+        },
+        {
+          "date": "2026-10-28",
+          "value": 771.28
+        },
+        {
+          "date": "2026-10-29",
+          "value": 753.23
+        },
+        {
+          "date": "2026-10-30",
+          "value": 724.38
+        },
+        {
+          "date": "2026-11-02",
+          "value": 734.36
+        },
+        {
+          "date": "2026-11-03",
+          "value": 704.39
+        },
+        {
+          "date": "2026-11-04",
+          "value": 714.95
+        },
+        {
+          "date": "2026-11-05",
+          "value": 678.41
+        },
+        {
+          "date": "2026-11-06",
+          "value": 644.27
+        },
+        {
+          "date": "2026-11-09",
+          "value": 638.97
+        },
+        {
+          "date": "2026-11-10",
+          "value": 667.61
+        },
+        {
+          "date": "2026-11-11",
+          "value": 705.1
+        },
+        {
+          "date": "2026-11-12",
+          "value": 696.53
+        },
+        {
+          "date": "2026-11-13",
+          "value": 699.66
+        },
+        {
+          "date": "2026-11-16",
+          "value": 665.65
+        },
+        {
+          "date": "2026-11-17",
+          "value": 650.06
+        },
+        {
+          "date": "2026-11-18",
+          "value": 662.81
+        },
+        {
+          "date": "2026-11-19",
+          "value": 684.81
+        },
+        {
+          "date": "2026-11-20",
+          "value": 645.68
+        },
+        {
+          "date": "2026-11-23",
+          "value": 635.45
+        },
+        {
+          "date": "2026-11-24",
+          "value": 665.88
+        },
+        {
+          "date": "2026-11-25",
+          "value": 650.64
+        },
+        {
+          "date": "2026-11-26",
+          "value": 655.71
+        },
+        {
+          "date": "2026-11-27",
+          "value": 708.99
+        },
+        {
+          "date": "2026-11-30",
+          "value": 736.55
+        },
+        {
+          "date": "2026-12-01",
+          "value": 731.72
+        },
+        {
+          "date": "2026-12-02",
+          "value": 732.2
+        },
+        {
+          "date": "2026-12-03",
+          "value": 756.13
+        },
+        {
+          "date": "2026-12-04",
+          "value": 711.39
+        },
+        {
+          "date": "2026-12-07",
+          "value": 707.27
+        },
+        {
+          "date": "2026-12-08",
+          "value": 729.53
+        },
+        {
+          "date": "2026-12-09",
+          "value": 724.63
+        }
+      ],
+      "observation_count": 32,
+      "first_proven_available_at": "2026-12-10T16:33:57+00:00",
+      "source_quality": "official_or_official_redistribution",
+      "raw_sha256": "be0c5c401c583ec41a126efa96de8d1eca738e48ea312a6147157c82dabdd815",
+      "raw_file": "KR_KOSDAQ_CLOSE.json",
+      "age_calendar_days": 2,
+      "freshness_status": "calendar_review_due",
+      "asof": "2026-12-11T08:20:00+09:00",
+      "data_eligible": false,
+      "comparison_eligible": false,
+      "display_change": null,
+      "expected_observation_date": null,
+      "expected_publication_at": null,
+      "missing_sessions": null,
+      "window_eligible": false,
+      "validated_window": [],
+      "window_calendar_conflicts": [],
+      "source_value_conflicts": []
+    },
+    {
+      "id": "FX_USDKRW_DAY1530",
+      "label": "원/달러 주간",
+      "group": "환율",
+      "definition": "서울 은행간 USD/KRW 현물 주간거래 15:30 KST 종가",
+      "unit": "KRW per USD",
+      "price_type": "day_session_1530_close",
+      "source_url": "https://ecos.bok.or.kr/",
+      "connection_status": "connected",
+      "value": 1321.2,
+      "previous_value": 1319.9,
+      "observation_date": "2026-12-10",
+      "previous_observation_date": "2026-12-09",
+      "change": 0.09849231,
+      "change_unit": "%",
+      "last_five": [
+        {
+          "date": "2026-12-04",
+          "value": 1322.7
+        },
+        {
+          "date": "2026-12-07",
+          "value": 1314.4
+        },
+        {
+          "date": "2026-12-08",
+          "value": 1320.2
+        },
+        {
+          "date": "2026-12-09",
+          "value": 1319.9
+        },
+        {
+          "date": "2026-12-10",
+          "value": 1321.2
+        }
+      ],
+      "published_at": null,
+      "retrieved_at": "2026-12-10T16:33:58+00:00",
+      "signal_eligible": false,
+      "signal_note": "자료 적격과 매매 판단은 별개. 매매 신호 자동 생성 없음.",
+      "error": null,
+      "warnings": [],
+      "provider": "ecos",
+      "series": "731Y003/0000003",
+      "transport": "ecos_direct",
+      "request_url_redacted": "https://ecos.bok.or.kr/api/StatisticSearch/{ECOS_KEY}/json/kr/1/100/731Y003/D/20261027/20261211/0000003",
+      "recent_observations": [
+        {
+          "date": "2026-10-27",
+          "value": 1323.7
+        },
+        {
+          "date": "2026-10-28",
+          "value": 1337.7
+        },
+        {
+          "date": "2026-10-29",
+          "value": 1336.8
+        },
+        {
+          "date": "2026-10-30",
+          "value": 1334.3
+        },
+        {
+          "date": "2026-11-02",
+          "value": 1343.8
+        },
+        {
+          "date": "2026-11-03",
+          "value": 1341.0
+        },
+        {
+          "date": "2026-11-04",
+          "value": 1341.5
+        },
+        {
+          "date": "2026-11-05",
+          "value": 1342.1
+        },
+        {
+          "date": "2026-11-06",
+          "value": 1356.6
+        },
+        {
+          "date": "2026-11-09",
+          "value": 1347.1
+        },
+        {
+          "date": "2026-11-10",
+          "value": 1337.5
+        },
+        {
+          "date": "2026-11-11",
+          "value": 1333.6
+        },
+        {
+          "date": "2026-11-12",
+          "value": 1330.7
+        },
+        {
+          "date": "2026-11-13",
+          "value": 1336.7
+        },
+        {
+          "date": "2026-11-16",
+          "value": 1335.7
+        },
+        {
+          "date": "2026-11-17",
+          "value": 1338.2
+        },
+        {
+          "date": "2026-11-18",
+          "value": 1333.0
+        },
+        {
+          "date": "2026-11-19",
+          "value": 1330.0
+        },
+        {
+          "date": "2026-11-20",
+          "value": 1336.2
+        },
+        {
+          "date": "2026-11-23",
+          "value": 1345.9
+        },
+        {
+          "date": "2026-11-24",
+          "value": 1342.4
+        },
+        {
+          "date": "2026-11-25",
+          "value": 1343.2
+        },
+        {
+          "date": "2026-11-26",
+          "value": 1342.7
+        },
+        {
+          "date": "2026-11-27",
+          "value": 1337.9
+        },
+        {
+          "date": "2026-11-30",
+          "value": 1324.8
+        },
+        {
+          "date": "2026-12-01",
+          "value": 1326.1
+        },
+        {
+          "date": "2026-12-02",
+          "value": 1326.2
+        },
+        {
+          "date": "2026-12-03",
+          "value": 1321.3
+        },
+        {
+          "date": "2026-12-04",
+          "value": 1322.7
+        },
+        {
+          "date": "2026-12-07",
+          "value": 1314.4
+        },
+        {
+          "date": "2026-12-08",
+          "value": 1320.2
+        },
+        {
+          "date": "2026-12-09",
+          "value": 1319.9
+        },
+        {
+          "date": "2026-12-10",
+          "value": 1321.2
+        }
+      ],
+      "observation_count": 33,
+      "first_proven_available_at": "2026-12-10T16:33:58+00:00",
+      "source_quality": "official_or_official_redistribution",
+      "raw_sha256": "42d7b27c90a0e8ead4ee23f41d63e3b0c559ee350bd102ab3691031815481ea9",
+      "raw_file": "FX_USDKRW_DAY1530.json",
+      "age_calendar_days": 1,
+      "freshness_status": "calendar_review_due",
+      "asof": "2026-12-11T08:20:00+09:00",
+      "data_eligible": false,
+      "comparison_eligible": false,
+      "display_change": null,
+      "expected_observation_date": null,
+      "expected_publication_at": null,
+      "missing_sessions": null,
+      "window_eligible": false,
+      "validated_window": [],
+      "window_calendar_conflicts": [],
+      "source_value_conflicts": []
+    },
+    {
+      "id": "FX_DXY_CASH",
+      "label": "달러지수 DXY",
+      "group": "환율",
+      "definition": "ICE USDX 현물지수; 지정 시각의 지수값",
+      "unit": "index pt",
+      "price_type": "cash_index_timestamped",
+      "source_url": "https://www.ice.com/forex/usdx",
+      "connection_status": "blocked",
+      "value": null,
+      "previous_value": null,
+      "observation_date": null,
+      "previous_observation_date": null,
+      "change": null,
+      "change_unit": "%",
+      "last_five": [],
+      "published_at": null,
+      "retrieved_at": null,
+      "signal_eligible": false,
+      "signal_note": "자료 적격과 매매 판단은 별개. 매매 신호 자동 생성 없음.",
+      "error": "exact_timestamp_history_feed_not_registered",
+      "warnings": [],
+      "next_action": "ICE 현물 DXY의 고정 관측시각·역사자료 경로 등록 필요. FRED 광의달러지수로 대체하지 않음.",
+      "asof": "2026-12-11T08:20:00+09:00",
+      "freshness_status": "not_connected",
+      "data_eligible": false,
+      "comparison_eligible": false,
+      "display_change": null,
+      "expected_observation_date": null,
+      "expected_publication_at": null,
+      "missing_sessions": null,
+      "window_eligible": false,
+      "validated_window": [],
+      "window_calendar_conflicts": [],
+      "source_value_conflicts": []
+    },
+    {
+      "id": "US_CMT_2Y",
+      "label": "미 국채 2년",
+      "group": "금리",
+      "definition": "Treasury nominal par CMT 2Y 일일 고시",
+      "unit": "%",
+      "price_type": "daily_indicative_par_yield",
+      "source_url": "https://home.treasury.gov/resource-center-data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve",
+      "connection_status": "connected",
+      "value": 4.78,
+      "previous_value": 4.83,
+      "observation_date": "2026-12-09",
+      "previous_observation_date": "2026-12-08",
+      "change": -5.0,
+      "change_unit": "bp",
+      "last_five": [
+        {
+          "date": "2026-12-03",
+          "value": 4.86
+        },
+        {
+          "date": "2026-12-04",
+          "value": 4.79
+        },
+        {
+          "date": "2026-12-07",
+          "value": 4.79
+        },
+        {
+          "date": "2026-12-08",
+          "value": 4.83
+        },
+        {
+          "date": "2026-12-09",
+          "value": 4.78
+        }
+      ],
+      "published_at": null,
+      "retrieved_at": "2026-12-10T16:33:58+00:00",
+      "signal_eligible": false,
+      "signal_note": "자료 적격과 매매 판단은 별개. 매매 신호 자동 생성 없음.",
+      "error": null,
+      "warnings": [],
+      "provider": "treasury",
+      "series": "DGS2",
+      "transport": "treasury_xml",
+      "request_url_redacted": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/pages/xml?data=daily_treasury_yield_curve&field_tdr_date_value=2026",
+      "recent_observations": [
+        {
+          "date": "2026-10-05",
+          "value": 4.84
+        },
+        {
+          "date": "2026-10-06",
+          "value": 4.79
+        },
+        {
+          "date": "2026-10-07",
+          "value": 4.77
+        },
+        {
+          "date": "2026-10-08",
+          "value": 4.75
+        },
+        {
+          "date": "2026-10-09",
+          "value": 4.8
+        },
+        {
+          "date": "2026-10-13",
+          "value": 4.79
+        },
+        {
+          "date": "2026-10-14",
+          "value": 4.82
+        },
+        {
+          "date": "2026-10-15",
+          "value": 4.77
+        },
+        {
+          "date": "2026-10-16",
+          "value": 4.74
+        },
+        {
+          "date": "2026-10-19",
+          "value": 4.77
+        },
+        {
+          "date": "2026-10-20",
+          "value": 4.79
+        },
+        {
+          "date": "2026-10-21",
+          "value": 4.81
+        },
+        {
+          "date": "2026-10-22",
+          "value": 4.65
+        },
+        {
+          "date": "2026-10-23",
+          "value": 4.69
+        },
+        {
+          "date": "2026-10-26",
+          "value": 4.68
+        },
+        {
+          "date": "2026-10-27",
+          "value": 4.7
+        },
+        {
+          "date": "2026-10-28",
+          "value": 4.67
+        },
+        {
+          "date": "2026-10-29",
+          "value": 4.61
+        },
+        {
+          "date": "2026-10-30",
+          "value": 4.56
+        },
+        {
+          "date": "2026-11-02",
+          "value": 4.59
+        },
+        {
+          "date": "2026-11-03",
+          "value": 4.61
+        },
+        {
+          "date": "2026-11-04",
+          "value": 4.58
+        },
+        {
+          "date": "2026-11-05",
+          "value": 4.46
+        },
+        {
+          "date": "2026-11-06",
+          "value": 4.51
+        },
+        {
+          "date": "2026-11-09",
+          "value": 4.56
+        },
+        {
+          "date": "2026-11-10",
+          "value": 4.73
+        },
+        {
+          "date": "2026-11-12",
+          "value": 4.86
+        },
+        {
+          "date": "2026-11-13",
+          "value": 4.88
+        },
+        {
+          "date": "2026-11-16",
+          "value": 4.83
+        },
+        {
+          "date": "2026-11-17",
+          "value": 4.8
+        },
+        {
+          "date": "2026-11-18",
+          "value": 4.8
+        },
+        {
+          "date": "2026-11-19",
+          "value": 4.76
+        },
+        {
+          "date": "2026-11-20",
+          "value": 4.63
+        },
+        {
+          "date": "2026-11-23",
+          "value": 4.63
+        },
+        {
+          "date": "2026-11-24",
+          "value": 4.63
+        },
+        {
+          "date": "2026-11-25",
+          "value": 4.61
+        },
+        {
+          "date": "2026-11-27",
+          "value": 4.69
+        },
+        {
+          "date": "2026-11-30",
+          "value": 4.74
+        },
+        {
+          "date": "2026-12-01",
+          "value": 4.84
+        },
+        {
+          "date": "2026-12-02",
+          "value": 4.86
+        },
+        {
+          "date": "2026-12-03",
+          "value": 4.86
+        },
+        {
+          "date": "2026-12-04",
+          "value": 4.79
+        },
+        {
+          "date": "2026-12-07",
+          "value": 4.79
+        },
+        {
+          "date": "2026-12-08",
+          "value": 4.83
+        },
+        {
+          "date": "2026-12-09",
+          "value": 4.78
+        }
+      ],
+      "observation_count": 235,
+      "first_proven_available_at": "2026-12-10T16:33:58+00:00",
+      "source_quality": "official_or_official_redistribution",
+      "raw_sha256": "627d8f7d3f588f07799e3a82c30c1f19727103716da788894959677dce8e2989",
+      "raw_file": "US_CMT_2Y.xml",
+      "age_calendar_days": 2,
+      "freshness_status": "calendar_review_due",
+      "source_comparison": {
+        "status": "matched_overlap_primary_newer",
+        "tolerance": 1e-05,
+        "checked": [
+          {
+            "date": "2026-12-02",
+            "primary": 4.86,
+            "secondary": 4.86,
+            "absolute_difference": 0.0
+          },
+          {
+            "date": "2026-12-03",
+            "primary": 4.86,
+            "secondary": 4.86,
+            "absolute_difference": 0.0
+          },
+          {
+            "date": "2026-12-04",
+            "primary": 4.79,
+            "secondary": 4.79,
+            "absolute_difference": 0.0
+          },
+          {
+            "date": "2026-12-07",
+            "primary": 4.79,
+            "secondary": 4.79,
+            "absolute_difference": 0.0
+          },
+          {
+            "date": "2026-12-08",
+            "primary": 4.83,
+            "secondary": 4.83,
+            "absolute_difference": 0.0
+          }
+        ],
+        "mismatches": [],
+        "primary_latest": "2026-12-09",
+        "secondary_latest": "2026-12-08",
+        "independent_origin": false,
+        "note": "원작성자와 FRED 재배포 경로 대조. 독립된 가격 산출기관 두 곳의 검증은 아님.",
+        "source_url": "https://api.stlouisfed.org/fred/series/observations?series_id=DGS2&file_type=json&observation_start=2026-10-27",
+        "retrieved_at": "2026-12-10T16:33:58+00:00",
+        "raw_sha256": "97c9d4d4e4f293af637054405f8a7741b8e793c0dc4cfd9f1300e0ee8bc47fa9"
+      },
+      "asof": "2026-12-11T08:20:00+09:00",
+      "data_eligible": false,
+      "comparison_eligible": false,
+      "display_change": null,
+      "expected_observation_date": null,
+      "expected_publication_at": null,
+      "missing_sessions": null,
+      "window_eligible": false,
+      "validated_window": [],
+      "window_calendar_conflicts": [],
+      "source_value_conflicts": []
+    },
+    {
+      "id": "US_CMT_10Y",
+      "label": "미 국채 10년",
+      "group": "금리",
+      "definition": "Treasury nominal par CMT 10Y 일일 고시",
+      "unit": "%",
+      "price_type": "daily_indicative_par_yield",
+      "source_url": "https://home.treasury.gov/resource-center-data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve",
+      "connection_status": "connected",
+      "value": 4.92,
+      "previous_value": 5.01,
+      "observation_date": "2026-12-09",
+      "previous_observation_date": "2026-12-08",
+      "change": -9.0,
+      "change_unit": "bp",
+      "last_five": [
+        {
+          "date": "2026-12-03",
+          "value": 5.08
+        },
+        {
+          "date": "2026-12-04",
+          "value": 5.01
+        },
+        {
+          "date": "2026-12-07",
+          "value": 5.01
+        },
+        {
+          "date": "2026-12-08",
+          "value": 5.01
+        },
+        {
+          "date": "2026-12-09",
+          "value": 4.92
+        }
+      ],
+      "published_at": null,
+      "retrieved_at": "2026-12-10T16:33:58+00:00",
+      "signal_eligible": false,
+      "signal_note": "자료 적격과 매매 판단은 별개. 매매 신호 자동 생성 없음.",
+      "error": null,
+      "warnings": [],
+      "provider": "treasury",
+      "series": "DGS10",
+      "transport": "treasury_xml",
+      "request_url_redacted": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/pages/xml?data=daily_treasury_yield_curve&field_tdr_date_value=2026",
+      "recent_observations": [
+        {
+          "date": "2026-10-05",
+          "value": 5.31
+        },
+        {
+          "date": "2026-10-06",
+          "value": 5.27
+        },
+        {
+          "date": "2026-10-07",
+          "value": 5.28
+        },
+        {
+          "date": "2026-10-08",
+          "value": 5.22
+        },
+        {
+          "date": "2026-10-09",
+          "value": 5.24
+        },
+        {
+          "date": "2026-10-13",
+          "value": 5.21
+        },
+        {
+          "date": "2026-10-14",
+          "value": 5.19
+        },
+        {
+          "date": "2026-10-15",
+          "value": 5.1
+        },
+        {
+          "date": "2026-10-16",
+          "value": 5.09
+        },
+        {
+          "date": "2026-10-19",
+          "value": 5.15
+        },
+        {
+          "date": "2026-10-20",
+          "value": 5.12
+        },
+        {
+          "date": "2026-10-21",
+          "value": 5.13
+        },
+        {
+          "date": "2026-10-22",
+          "value": 4.96
+        },
+        {
+          "date": "2026-10-23",
+          "value": 5.0
+        },
+        {
+          "date": "2026-10-26",
+          "value": 5.0
+        },
+        {
+          "date": "2026-10-27",
+          "value": 4.99
+        },
+        {
+          "date": "2026-10-28",
+          "value": 5.05
+        },
+        {
+          "date": "2026-10-29",
+          "value": 4.98
+        },
+        {
+          "date": "2026-10-30",
+          "value": 4.94
+        },
+        {
+          "date": "2026-11-02",
+          "value": 4.91
+        },
+        {
+          "date": "2026-11-03",
+          "value": 4.95
+        },
+        {
+          "date": "2026-11-04",
+          "value": 4.9
+        },
+        {
+          "date": "2026-11-05",
+          "value": 4.84
+        },
+        {
+          "date": "2026-11-06",
+          "value": 4.86
+        },
+        {
+          "date": "2026-11-09",
+          "value": 4.88
+        },
+        {
+          "date": "2026-11-10",
+          "value": 4.98
+        },
+        {
+          "date": "2026-11-12",
+          "value": 5.1
+        },
+        {
+          "date": "2026-11-13",
+          "value": 5.15
+        },
+        {
+          "date": "2026-11-16",
+          "value": 5.12
+        },
+        {
+          "date": "2026-11-17",
+          "value": 5.1
+        },
+        {
+          "date": "2026-11-18",
+          "value": 5.07
+        },
+        {
+          "date": "2026-11-19",
+          "value": 5.04
+        },
+        {
+          "date": "2026-11-20",
+          "value": 4.92
+        },
+        {
+          "date": "2026-11-23",
+          "value": 4.92
+        },
+        {
+          "date": "2026-11-24",
+          "value": 4.91
+        },
+        {
+          "date": "2026-11-25",
+          "value": 4.85
+        },
+        {
+          "date": "2026-11-27",
+          "value": 4.94
+        },
+        {
+          "date": "2026-11-30",
+          "value": 4.93
+        },
+        {
+          "date": "2026-12-01",
+          "value": 5.06
+        },
+        {
+          "date": "2026-12-02",
+          "value": 5.07
+        },
+        {
+          "date": "2026-12-03",
+          "value": 5.08
+        },
+        {
+          "date": "2026-12-04",
+          "value": 5.01
+        },
+        {
+          "date": "2026-12-07",
+          "value": 5.01
+        },
+        {
+          "date": "2026-12-08",
+          "value": 5.01
+        },
+        {
+          "date": "2026-12-09",
+          "value": 4.92
+        }
+      ],
+      "observation_count": 235,
+      "first_proven_available_at": "2026-12-10T16:33:58+00:00",
+      "source_quality": "official_or_official_redistribution",
+      "raw_sha256": "627d8f7d3f588f07799e3a82c30c1f19727103716da788894959677dce8e2989",
+      "raw_file": "US_CMT_10Y.xml",
+      "age_calendar_days": 2,
+      "freshness_status": "calendar_review_due",
+      "source_comparison": {
+        "status": "matched_overlap_primary_newer",
+        "tolerance": 1e-05,
+        "checked": [
+          {
+            "date": "2026-12-02",
+            "primary": 5.07,
+            "secondary": 5.07,
+            "absolute_difference": 0.0
+          },
+          {
+            "date": "2026-12-03",
+            "primary": 5.08,
+            "secondary": 5.08,
+            "absolute_difference": 0.0
+          },
+          {
+            "date": "2026-12-04",
+            "primary": 5.01,
+            "secondary": 5.01,
+            "absolute_difference": 0.0
+          },
+          {
+            "date": "2026-12-07",
+            "primary": 5.01,
+            "secondary": 5.01,
+            "absolute_difference": 0.0
+          },
+          {
+            "date": "2026-12-08",
+            "primary": 5.01,
+            "secondary": 5.01,
+            "absolute_difference": 0.0
+          }
+        ],
+        "mismatches": [],
+        "primary_latest": "2026-12-09",
+        "secondary_latest": "2026-12-08",
+        "independent_origin": false,
+        "note": "원작성자와 FRED 재배포 경로 대조. 독립된 가격 산출기관 두 곳의 검증은 아님.",
+        "source_url": "https://api.stlouisfed.org/fred/series/observations?series_id=DGS10&file_type=json&observation_start=2026-10-27",
+        "retrieved_at": "2026-12-10T16:33:58+00:00",
+        "raw_sha256": "127e8720401b91150e8a1f1de4fae484f92bf5b371862dd1a36d493c28c8a66e"
+      },
+      "asof": "2026-12-11T08:20:00+09:00",
+      "data_eligible": false,
+      "comparison_eligible": false,
+      "display_change": null,
+      "expected_observation_date": null,
+      "expected_publication_at": null,
+      "missing_sessions": null,
+      "window_eligible": false,
+      "validated_window": [],
+      "window_calendar_conflicts": [],
+      "source_value_conflicts": []
+    },
+    {
+      "id": "US_CMT_30Y",
+      "label": "미 국채 30년",
+      "group": "금리",
+      "definition": "Treasury nominal par CMT 30Y 일일 고시",
+      "unit": "%",
+      "price_type": "daily_indicative_par_yield",
+      "source_url": "https://home.treasury.gov/resource-center-data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve",
+      "connection_status": "connected",
+      "value": 5.31,
+      "previous_value": 5.38,
+      "observation_date": "2026-12-09",
+      "previous_observation_date": "2026-12-08",
+      "change": -7.0,
+      "change_unit": "bp",
+      "last_five": [
+        {
+          "date": "2026-12-03",
+          "value": 5.42
+        },
+        {
+          "date": "2026-12-04",
+          "value": 5.37
+        },
+        {
+          "date": "2026-12-07",
+          "value": 5.37
+        },
+        {
+          "date": "2026-12-08",
+          "value": 5.38
+        },
+        {
+          "date": "2026-12-09",
+          "value": 5.31
+        }
+      ],
+      "published_at": null,
+      "retrieved_at": "2026-12-10T16:33:58+00:00",
+      "signal_eligible": false,
+      "signal_note": "자료 적격과 매매 판단은 별개. 매매 신호 자동 생성 없음.",
+      "error": null,
+      "warnings": [],
+      "provider": "treasury",
+      "series": "DGS30",
+      "transport": "treasury_xml",
+      "request_url_redacted": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/pages/xml?data=daily_treasury_yield_curve&field_tdr_date_value=2026",
+      "recent_observations": [
+        {
+          "date": "2026-10-05",
+          "value": 5.66
+        },
+        {
+          "date": "2026-10-06",
+          "value": 5.64
+        },
+        {
+          "date": "2026-10-07",
+          "value": 5.67
+        },
+        {
+          "date": "2026-10-08",
+          "value": 5.6
+        },
+        {
+          "date": "2026-10-09",
+          "value": 5.6
+        },
+        {
+          "date": "2026-10-13",
+          "value": 5.56
+        },
+        {
+          "date": "2026-10-14",
+          "value": 5.52
+        },
+        {
+          "date": "2026-10-15",
+          "value": 5.43
+        },
+        {
+          "date": "2026-10-16",
+          "value": 5.43
+        },
+        {
+          "date": "2026-10-19",
+          "value": 5.48
+        },
+        {
+          "date": "2026-10-20",
+          "value": 5.42
+        },
+        {
+          "date": "2026-10-21",
+          "value": 5.42
+        },
+        {
+          "date": "2026-10-22",
+          "value": 5.29
+        },
+        {
+          "date": "2026-10-23",
+          "value": 5.33
+        },
+        {
+          "date": "2026-10-26",
+          "value": 5.31
+        },
+        {
+          "date": "2026-10-27",
+          "value": 5.3
+        },
+        {
+          "date": "2026-10-28",
+          "value": 5.37
+        },
+        {
+          "date": "2026-10-29",
+          "value": 5.32
+        },
+        {
+          "date": "2026-10-30",
+          "value": 5.31
+        },
+        {
+          "date": "2026-11-02",
+          "value": 5.28
+        },
+        {
+          "date": "2026-11-03",
+          "value": 5.32
+        },
+        {
+          "date": "2026-11-04",
+          "value": 5.28
+        },
+        {
+          "date": "2026-11-05",
+          "value": 5.25
+        },
+        {
+          "date": "2026-11-06",
+          "value": 5.26
+        },
+        {
+          "date": "2026-11-09",
+          "value": 5.26
+        },
+        {
+          "date": "2026-11-10",
+          "value": 5.35
+        },
+        {
+          "date": "2026-11-12",
+          "value": 5.43
+        },
+        {
+          "date": "2026-11-13",
+          "value": 5.47
+        },
+        {
+          "date": "2026-11-16",
+          "value": 5.46
+        },
+        {
+          "date": "2026-11-17",
+          "value": 5.46
+        },
+        {
+          "date": "2026-11-18",
+          "value": 5.41
+        },
+        {
+          "date": "2026-11-19",
+          "value": 5.4
+        },
+        {
+          "date": "2026-11-20",
+          "value": 5.31
+        },
+        {
+          "date": "2026-11-23",
+          "value": 5.29
+        },
+        {
+          "date": "2026-11-24",
+          "value": 5.3
+        },
+        {
+          "date": "2026-11-25",
+          "value": 5.24
+        },
+        {
+          "date": "2026-11-27",
+          "value": 5.33
+        },
+        {
+          "date": "2026-11-30",
+          "value": 5.31
+        },
+        {
+          "date": "2026-12-01",
+          "value": 5.41
+        },
+        {
+          "date": "2026-12-02",
+          "value": 5.42
+        },
+        {
+          "date": "2026-12-03",
+          "value": 5.42
+        },
+        {
+          "date": "2026-12-04",
+          "value": 5.37
+        },
+        {
+          "date": "2026-12-07",
+          "value": 5.37
+        },
+        {
+          "date": "2026-12-08",
+          "value": 5.38
+        },
+        {
+          "date": "2026-12-09",
+          "value": 5.31
+        }
+      ],
+      "observation_count": 235,
+      "first_proven_available_at": "2026-12-10T16:33:58+00:00",
+      "source_quality": "official_or_official_redistribution",
+      "raw_sha256": "627d8f7d3f588f07799e3a82c30c1f19727103716da788894959677dce8e2989",
+      "raw_file": "US_CMT_30Y.xml",
+      "age_calendar_days": 2,
+      "freshness_status": "calendar_review_due",
+      "source_comparison": {
+        "status": "matched_overlap_primary_newer",
+        "tolerance": 1e-05,
+        "checked": [
+          {
+            "date": "2026-12-02",
+            "primary": 5.42,
+            "secondary": 5.42,
+            "absolute_difference": 0.0
+          },
+          {
+            "date": "2026-12-03",
+            "primary": 5.42,
+            "secondary": 5.42,
+            "absolute_difference": 0.0
+          },
+          {
+            "date": "2026-12-04",
+            "primary": 5.37,
+            "secondary": 5.37,
+            "absolute_difference": 0.0
+          },
+          {
+            "date": "2026-12-07",
+            "primary": 5.37,
+            "secondary": 5.37,
+            "absolute_difference": 0.0
+          },
+          {
+            "date": "2026-12-08",
+            "primary": 5.38,
+            "secondary": 5.38,
+            "absolute_difference": 0.0
+          }
+        ],
+        "mismatches": [],
+        "primary_latest": "2026-12-09",
+        "secondary_latest": "2026-12-08",
+        "independent_origin": false,
+        "note": "원작성자와 FRED 재배포 경로 대조. 독립된 가격 산출기관 두 곳의 검증은 아님.",
+        "source_url": "https://api.stlouisfed.org/fred/series/observations?series_id=DGS30&file_type=json&observation_start=2026-10-27",
+        "retrieved_at": "2026-12-10T16:33:58+00:00",
+        "raw_sha256": "f38935ae33371c6a75a3f4cd7b2d32164d052530c46786fa44ca719ca14cc3f9"
+      },
+      "asof": "2026-12-11T08:20:00+09:00",
+      "data_eligible": false,
+      "comparison_eligible": false,
+      "display_change": null,
+      "expected_observation_date": null,
+      "expected_publication_at": null,
+      "missing_sessions": null,
+      "window_eligible": false,
+      "validated_window": [],
+      "window_calendar_conflicts": [],
+      "source_value_conflicts": []
+    },
+    {
+      "id": "KR_KTB3_FINAL",
+      "label": "한국 국고 3년",
+      "group": "금리",
+      "definition": "금투협 국고채 3년 최종호가수익률 일일 최종고시",
+      "unit": "%",
+      "price_type": "final_quoted_yield",
+      "source_url": "https://ecos.bok.or.kr/",
+      "connection_status": "connected",
+      "value": 3.628,
+      "previous_value": 3.64,
+      "observation_date": "2026-12-10",
+      "previous_observation_date": "2026-12-09",
+      "change": -1.2,
+      "change_unit": "bp",
+      "last_five": [
+        {
+          "date": "2026-12-04",
+          "value": 3.741
+        },
+        {
+          "date": "2026-12-07",
+          "value": 3.704
+        },
+        {
+          "date": "2026-12-08",
+          "value": 3.682
+        },
+        {
+          "date": "2026-12-09",
+          "value": 3.64
+        },
+        {
+          "date": "2026-12-10",
+          "value": 3.628
+        }
+      ],
+      "published_at": null,
+      "retrieved_at": "2026-12-10T16:33:59+00:00",
+      "signal_eligible": false,
+      "signal_note": "자료 적격과 매매 판단은 별개. 매매 신호 자동 생성 없음.",
+      "error": null,
+      "warnings": [],
+      "provider": "ecos",
+      "series": "817Y002/010200000",
+      "transport": "ecos_direct",
+      "request_url_redacted": "https://ecos.bok.or.kr/api/StatisticSearch/{ECOS_KEY}/json/kr/1/100/817Y002/D/20261027/20261211/010200000",
+      "recent_observations": [
+        {
+          "date": "2026-10-27",
+          "value": 3.758
+        },
+        {
+          "date": "2026-10-28",
+          "value": 3.799
+        },
+        {
+          "date": "2026-10-29",
+          "value": 3.766
+        },
+        {
+          "date": "2026-10-30",
+          "value": 3.715
+        },
+        {
+          "date": "2026-11-02",
+          "value": 3.74
+        },
+        {
+          "date": "2026-11-03",
+          "value": 3.736
+        },
+        {
+          "date": "2026-11-04",
+          "value": 3.714
+        },
+        {
+          "date": "2026-11-05",
+          "value": 3.669
+        },
+        {
+          "date": "2026-11-06",
+          "value": 3.613
+        },
+        {
+          "date": "2026-11-09",
+          "value": 3.639
+        },
+        {
+          "date": "2026-11-10",
+          "value": 3.633
+        },
+        {
+          "date": "2026-11-11",
+          "value": 3.729
+        },
+        {
+          "date": "2026-11-12",
+          "value": 3.729
+        },
+        {
+          "date": "2026-11-13",
+          "value": 3.759
+        },
+        {
+          "date": "2026-11-16",
+          "value": 3.743
+        },
+        {
+          "date": "2026-11-17",
+          "value": 3.725
+        },
+        {
+          "date": "2026-11-18",
+          "value": 3.736
+        },
+        {
+          "date": "2026-11-19",
+          "value": 3.716
+        },
+        {
+          "date": "2026-11-20",
+          "value": 3.642
+        },
+        {
+          "date": "2026-11-23",
+          "value": 3.623
+        },
+        {
+          "date": "2026-11-24",
+          "value": 3.64
+        },
+        {
+          "date": "2026-11-25",
+          "value": 3.583
+        },
+        {
+          "date": "2026-11-26",
+          "value": 3.622
+        },
+        {
+          "date": "2026-11-27",
+          "value": 3.685
+        },
+        {
+          "date": "2026-11-30",
+          "value": 3.674
+        },
+        {
+          "date": "2026-12-01",
+          "value": 3.693
+        },
+        {
+          "date": "2026-12-02",
+          "value": 3.739
+        },
+        {
+          "date": "2026-12-03",
+          "value": 3.766
+        },
+        {
+          "date": "2026-12-04",
+          "value": 3.741
+        },
+        {
+          "date": "2026-12-07",
+          "value": 3.704
+        },
+        {
+          "date": "2026-12-08",
+          "value": 3.682
+        },
+        {
+          "date": "2026-12-09",
+          "value": 3.64
+        },
+        {
+          "date": "2026-12-10",
+          "value": 3.628
+        }
+      ],
+      "observation_count": 33,
+      "first_proven_available_at": "2026-12-10T16:33:59+00:00",
+      "source_quality": "official_or_official_redistribution",
+      "raw_sha256": "87815a78aad8a20daf04e8296ad812a40584342bda9b5729a06de0679dfd9d30",
+      "raw_file": "KR_KTB3_FINAL.json",
+      "age_calendar_days": 1,
+      "freshness_status": "calendar_review_due",
+      "asof": "2026-12-11T08:20:00+09:00",
+      "data_eligible": false,
+      "comparison_eligible": false,
+      "display_change": null,
+      "expected_observation_date": null,
+      "expected_publication_at": null,
+      "missing_sessions": null,
+      "window_eligible": false,
+      "validated_window": [],
+      "window_calendar_conflicts": [],
+      "source_value_conflicts": []
+    },
+    {
+      "id": "KR_KTB10_FINAL",
+      "label": "한국 국고 10년",
+      "group": "금리",
+      "definition": "금투협 국고채 10년 최종호가수익률 일일 최종고시",
+      "unit": "%",
+      "price_type": "final_quoted_yield",
+      "source_url": "https://ecos.bok.or.kr/",
+      "connection_status": "connected",
+      "value": 3.73,
+      "previous_value": 3.776,
+      "observation_date": "2026-12-10",
+      "previous_observation_date": "2026-12-09",
+      "change": -4.6,
+      "change_unit": "bp",
+      "last_five": [
+        {
+          "date": "2026-12-04",
+          "value": 3.929
+        },
+        {
+          "date": "2026-12-07",
+          "value": 3.878
+        },
+        {
+          "date": "2026-12-08",
+          "value": 3.843
+        },
+        {
+          "date": "2026-12-09",
+          "value": 3.776
+        },
+        {
+          "date": "2026-12-10",
+          "value": 3.73
+        }
+      ],
+      "published_at": null,
+      "retrieved_at": "2026-12-10T16:33:59+00:00",
+      "signal_eligible": false,
+      "signal_note": "자료 적격과 매매 판단은 별개. 매매 신호 자동 생성 없음.",
+      "error": null,
+      "warnings": [],
+      "provider": "ecos",
+      "series": "817Y002/010210000",
+      "transport": "ecos_direct",
+      "request_url_redacted": "https://ecos.bok.or.kr/api/StatisticSearch/{ECOS_KEY}/json/kr/1/100/817Y002/D/20261027/20261211/010210000",
+      "recent_observations": [
+        {
+          "date": "2026-10-27",
+          "value": 4.032
+        },
+        {
+          "date": "2026-10-28",
+          "value": 4.108
+        },
+        {
+          "date": "2026-10-29",
+          "value": 4.081
+        },
+        {
+          "date": "2026-10-30",
+          "value": 4.008
+        },
+        {
+          "date": "2026-11-02",
+          "value": 4.034
+        },
+        {
+          "date": "2026-11-03",
+          "value": 4.001
+        },
+        {
+          "date": "2026-11-04",
+          "value": 3.968
+        },
+        {
+          "date": "2026-11-05",
+          "value": 3.887
+        },
+        {
+          "date": "2026-11-06",
+          "value": 3.853
+        },
+        {
+          "date": "2026-11-09",
+          "value": 3.863
+        },
+        {
+          "date": "2026-11-10",
+          "value": 3.85
+        },
+        {
+          "date": "2026-11-11",
+          "value": 3.95
+        },
+        {
+          "date": "2026-11-12",
+          "value": 3.937
+        },
+        {
+          "date": "2026-11-13",
+          "value": 4.001
+        },
+        {
+          "date": "2026-11-16",
+          "value": 3.981
+        },
+        {
+          "date": "2026-11-17",
+          "value": 3.966
+        },
+        {
+          "date": "2026-11-18",
+          "value": 3.975
+        },
+        {
+          "date": "2026-11-19",
+          "value": 3.942
+        },
+        {
+          "date": "2026-11-20",
+          "value": 3.857
+        },
+        {
+          "date": "2026-11-23",
+          "value": 3.827
+        },
+        {
+          "date": "2026-11-24",
+          "value": 3.819
+        },
+        {
+          "date": "2026-11-25",
+          "value": 3.761
+        },
+        {
+          "date": "2026-11-26",
+          "value": 3.79
+        },
+        {
+          "date": "2026-11-27",
+          "value": 3.832
+        },
+        {
+          "date": "2026-11-30",
+          "value": 3.841
+        },
+        {
+          "date": "2026-12-01",
+          "value": 3.86
+        },
+        {
+          "date": "2026-12-02",
+          "value": 3.93
+        },
+        {
+          "date": "2026-12-03",
+          "value": 3.956
+        },
+        {
+          "date": "2026-12-04",
+          "value": 3.929
+        },
+        {
+          "date": "2026-12-07",
+          "value": 3.878
+        },
+        {
+          "date": "2026-12-08",
+          "value": 3.843
+        },
+        {
+          "date": "2026-12-09",
+          "value": 3.776
+        },
+        {
+          "date": "2026-12-10",
+          "value": 3.73
+        }
+      ],
+      "observation_count": 33,
+      "first_proven_available_at": "2026-12-10T16:33:59+00:00",
+      "source_quality": "official_or_official_redistribution",
+      "raw_sha256": "f5042d3ff258071fb12878831a6154ae4755144ab0a54bf4f0b728ef8d21fb15",
+      "raw_file": "KR_KTB10_FINAL.json",
+      "age_calendar_days": 1,
+      "freshness_status": "calendar_review_due",
+      "asof": "2026-12-11T08:20:00+09:00",
+      "data_eligible": false,
+      "comparison_eligible": false,
+      "display_change": null,
+      "expected_observation_date": null,
+      "expected_publication_at": null,
+      "missing_sessions": null,
+      "window_eligible": false,
+      "validated_window": [],
+      "window_calendar_conflicts": [],
+      "source_value_conflicts": []
+    },
+    {
+      "id": "CREDIT_HY_OAS",
+      "label": "HY OAS",
+      "group": "신용",
+      "definition": "ICE BofA US HY OAS, 일별 종가",
+      "unit": "%p",
+      "price_type": "option_adjusted_spread",
+      "source_url": "https://fred.stlouisfed.org/series/BAMLH0A0HYM2",
+      "connection_status": "connected",
+      "value": 3.6,
+      "previous_value": 3.63,
+      "observation_date": "2026-12-08",
+      "previous_observation_date": "2026-12-07",
+      "change": -3.0,
+      "change_unit": "bp",
+      "last_five": [
+        {
+          "date": "2026-12-02",
+          "value": 3.48
+        },
+        {
+          "date": "2026-12-03",
+          "value": 3.48
+        },
+        {
+          "date": "2026-12-04",
+          "value": 3.55
+        },
+        {
+          "date": "2026-12-07",
+          "value": 3.63
+        },
+        {
+          "date": "2026-12-08",
+          "value": 3.6
+        }
+      ],
+      "published_at": null,
+      "retrieved_at": "2026-12-10T16:33:59+00:00",
+      "signal_eligible": false,
+      "signal_note": "자료 적격과 매매 판단은 별개. 매매 신호 자동 생성 없음.",
+      "error": null,
+      "warnings": [],
+      "provider": "fred",
+      "series": "BAMLH0A0HYM2",
+      "transport": "fred_api",
+      "request_url_redacted": "https://api.stlouisfed.org/fred/series/observations?series_id=BAMLH0A0HYM2&file_type=json&observation_start=2026-10-27",
+      "recent_observations": [
+        {
+          "date": "2026-10-27",
+          "value": 3.18
+        },
+        {
+          "date": "2026-10-28",
+          "value": 3.14
+        },
+        {
+          "date": "2026-10-29",
+          "value": 3.26
+        },
+        {
+          "date": "2026-10-30",
+          "value": 3.44
+        },
+        {
+          "date": "2026-11-02",
+          "value": 3.43
+        },
+        {
+          "date": "2026-11-03",
+          "value": 3.4
+        },
+        {
+          "date": "2026-11-04",
+          "value": 3.32
+        },
+        {
+          "date": "2026-11-05",
+          "value": 3.48
+        },
+        {
+          "date": "2026-11-06",
+          "value": 3.42
+        },
+        {
+          "date": "2026-11-09",
+          "value": 3.34
+        },
+        {
+          "date": "2026-11-10",
+          "value": 3.3
+        },
+        {
+          "date": "2026-11-11",
+          "value": 3.3
+        },
+        {
+          "date": "2026-11-12",
+          "value": 3.2
+        },
+        {
+          "date": "2026-11-13",
+          "value": 3.23
+        },
+        {
+          "date": "2026-11-16",
+          "value": 3.34
+        },
+        {
+          "date": "2026-11-17",
+          "value": 3.43
+        },
+        {
+          "date": "2026-11-18",
+          "value": 3.47
+        },
+        {
+          "date": "2026-11-19",
+          "value": 3.52
+        },
+        {
+          "date": "2026-11-20",
+          "value": 3.76
+        },
+        {
+          "date": "2026-11-23",
+          "value": 3.63
+        },
+        {
+          "date": "2026-11-24",
+          "value": 3.72
+        },
+        {
+          "date": "2026-11-25",
+          "value": 3.77
+        },
+        {
+          "date": "2026-11-26",
+          "value": 3.77
+        },
+        {
+          "date": "2026-11-27",
+          "value": 3.68
+        },
+        {
+          "date": "2026-11-30",
+          "value": 3.6
+        },
+        {
+          "date": "2026-12-01",
+          "value": 3.51
+        },
+        {
+          "date": "2026-12-02",
+          "value": 3.48
+        },
+        {
+          "date": "2026-12-03",
+          "value": 3.48
+        },
+        {
+          "date": "2026-12-04",
+          "value": 3.55
+        },
+        {
+          "date": "2026-12-07",
+          "value": 3.63
+        },
+        {
+          "date": "2026-12-08",
+          "value": 3.6
+        }
+      ],
+      "observation_count": 31,
+      "first_proven_available_at": "2026-12-10T16:33:59+00:00",
+      "source_quality": "official_or_official_redistribution",
+      "raw_sha256": "c9c5e60d8360c319117f05155e491ffdfe6fd825ec76aa17d26a51065c2fd609",
+      "raw_file": "CREDIT_HY_OAS.json",
+      "age_calendar_days": 3,
+      "freshness_status": "calendar_review_due",
+      "asof": "2026-12-11T08:20:00+09:00",
+      "data_eligible": false,
+      "comparison_eligible": false,
+      "display_change": null,
+      "expected_observation_date": null,
+      "expected_publication_at": null,
+      "missing_sessions": null,
+      "window_eligible": false,
+      "validated_window": [],
+      "window_calendar_conflicts": [],
+      "source_value_conflicts": []
+    },
+    {
+      "id": "CREDIT_IG_OAS",
+      "label": "IG OAS",
+      "group": "신용",
+      "definition": "ICE BofA US Corporate OAS, 일별 종가",
+      "unit": "%p",
+      "price_type": "option_adjusted_spread",
+      "source_url": "https://fred.stlouisfed.org/series/BAMLC0A0CM",
+      "connection_status": "connected",
+      "value": 0.95,
+      "previous_value": 0.96,
+      "observation_date": "2026-12-08",
+      "previous_observation_date": "2026-12-07",
+      "change": -1.0,
+      "change_unit": "bp",
+      "last_five": [
+        {
+          "date": "2026-12-02",
+          "value": 0.94
+        },
+        {
+          "date": "2026-12-03",
+          "value": 0.93
+        },
+        {
+          "date": "2026-12-04",
+          "value": 0.94
+        },
+        {
+          "date": "2026-12-07",
+          "value": 0.96
+        },
+        {
+          "date": "2026-12-08",
+          "value": 0.95
+        }
+      ],
+      "published_at": null,
+      "retrieved_at": "2026-12-10T16:33:59+00:00",
+      "signal_eligible": false,
+      "signal_note": "자료 적격과 매매 판단은 별개. 매매 신호 자동 생성 없음.",
+      "error": null,
+      "warnings": [],
+      "provider": "fred",
+      "series": "BAMLC0A0CM",
+      "transport": "fred_api",
+      "request_url_redacted": "https://api.stlouisfed.org/fred/series/observations?series_id=BAMLC0A0CM&file_type=json&observation_start=2026-10-27",
+      "recent_observations": [
+        {
+          "date": "2026-10-27",
+          "value": 0.88
+        },
+        {
+          "date": "2026-10-28",
+          "value": 0.86
+        },
+        {
+          "date": "2026-10-29",
+          "value": 0.89
+        },
+        {
+          "date": "2026-10-30",
+          "value": 0.94
+        },
+        {
+          "date": "2026-11-02",
+          "value": 0.94
+        },
+        {
+          "date": "2026-11-03",
+          "value": 0.93
+        },
+        {
+          "date": "2026-11-04",
+          "value": 0.91
+        },
+        {
+          "date": "2026-11-05",
+          "value": 0.93
+        },
+        {
+          "date": "2026-11-06",
+          "value": 0.93
+        },
+        {
+          "date": "2026-11-09",
+          "value": 0.91
+        },
+        {
+          "date": "2026-11-10",
+          "value": 0.9
+        },
+        {
+          "date": "2026-11-11",
+          "value": 0.9
+        },
+        {
+          "date": "2026-11-12",
+          "value": 0.89
+        },
+        {
+          "date": "2026-11-13",
+          "value": 0.89
+        },
+        {
+          "date": "2026-11-16",
+          "value": 0.9
+        },
+        {
+          "date": "2026-11-17",
+          "value": 0.92
+        },
+        {
+          "date": "2026-11-18",
+          "value": 0.93
+        },
+        {
+          "date": "2026-11-19",
+          "value": 0.94
+        },
+        {
+          "date": "2026-11-20",
+          "value": 0.98
+        },
+        {
+          "date": "2026-11-23",
+          "value": 0.97
+        },
+        {
+          "date": "2026-11-24",
+          "value": 0.98
+        },
+        {
+          "date": "2026-11-25",
+          "value": 0.99
+        },
+        {
+          "date": "2026-11-26",
+          "value": 0.99
+        },
+        {
+          "date": "2026-11-27",
+          "value": 0.97
+        },
+        {
+          "date": "2026-11-30",
+          "value": 0.96
+        },
+        {
+          "date": "2026-12-01",
+          "value": 0.95
+        },
+        {
+          "date": "2026-12-02",
+          "value": 0.94
+        },
+        {
+          "date": "2026-12-03",
+          "value": 0.93
+        },
+        {
+          "date": "2026-12-04",
+          "value": 0.94
+        },
+        {
+          "date": "2026-12-07",
+          "value": 0.96
+        },
+        {
+          "date": "2026-12-08",
+          "value": 0.95
+        }
+      ],
+      "observation_count": 31,
+      "first_proven_available_at": "2026-12-10T16:33:59+00:00",
+      "source_quality": "official_or_official_redistribution",
+      "raw_sha256": "9b55e28bfc4c173cf6a93c48abbc19d0e6db244e3ad48f6aa9dfc3d3cd5f76ac",
+      "raw_file": "CREDIT_IG_OAS.json",
+      "age_calendar_days": 3,
+      "freshness_status": "calendar_review_due",
+      "asof": "2026-12-11T08:20:00+09:00",
+      "data_eligible": false,
+      "comparison_eligible": false,
+      "display_change": null,
+      "expected_observation_date": null,
+      "expected_publication_at": null,
+      "missing_sessions": null,
+      "window_eligible": false,
+      "validated_window": [],
+      "window_calendar_conflicts": [],
+      "source_value_conflicts": []
+    },
+    {
+      "id": "CREDIT_CCC_OAS",
+      "label": "CCC OAS",
+      "group": "신용",
+      "definition": "ICE BofA CCC 이하 OAS, 일별 종가",
+      "unit": "%p",
+      "price_type": "option_adjusted_spread",
+      "source_url": "https://fred.stlouisfed.org/series/BAMLH0A3HYC",
+      "connection_status": "connected",
+      "value": 13.59,
+      "previous_value": 13.64,
+      "observation_date": "2026-12-08",
+      "previous_observation_date": "2026-12-07",
+      "change": -5.0,
+      "change_unit": "bp",
+      "last_five": [
+        {
+          "date": "2026-12-02",
+          "value": 13.46
+        },
+        {
+          "date": "2026-12-03",
+          "value": 13.5
+        },
+        {
+          "date": "2026-12-04",
+          "value": 13.58
+        },
+        {
+          "date": "2026-12-07",
+          "value": 13.64
+        },
+        {
+          "date": "2026-12-08",
+          "value": 13.59
+        }
+      ],
+      "published_at": null,
+      "retrieved_at": "2026-12-10T16:33:59+00:00",
+      "signal_eligible": false,
+      "signal_note": "자료 적격과 매매 판단은 별개. 매매 신호 자동 생성 없음.",
+      "error": null,
+      "warnings": [],
+      "provider": "fred",
+      "series": "BAMLH0A3HYC",
+      "transport": "fred_api",
+      "request_url_redacted": "https://api.stlouisfed.org/fred/series/observations?series_id=BAMLH0A3HYC&file_type=json&observation_start=2026-10-27",
+      "recent_observations": [
+        {
+          "date": "2026-10-27",
+          "value": 13.21
+        },
+        {
+          "date": "2026-10-28",
+          "value": 13.07
+        },
+        {
+          "date": "2026-10-29",
+          "value": 13.25
+        },
+        {
+          "date": "2026-10-30",
+          "value": 13.27
+        },
+        {
+          "date": "2026-11-02",
+          "value": 13.19
+        },
+        {
+          "date": "2026-11-03",
+          "value": 13.16
+        },
+        {
+          "date": "2026-11-04",
+          "value": 12.97
+        },
+        {
+          "date": "2026-11-05",
+          "value": 13.2
+        },
+        {
+          "date": "2026-11-06",
+          "value": 13.17
+        },
+        {
+          "date": "2026-11-09",
+          "value": 13.11
+        },
+        {
+          "date": "2026-11-10",
+          "value": 13.31
+        },
+        {
+          "date": "2026-11-11",
+          "value": 13.3
+        },
+        {
+          "date": "2026-11-12",
+          "value": 13.14
+        },
+        {
+          "date": "2026-11-13",
+          "value": 13.16
+        },
+        {
+          "date": "2026-11-16",
+          "value": 13.1
+        },
+        {
+          "date": "2026-11-17",
+          "value": 13.29
+        },
+        {
+          "date": "2026-11-18",
+          "value": 13.53
+        },
+        {
+          "date": "2026-11-19",
+          "value": 13.61
+        },
+        {
+          "date": "2026-11-20",
+          "value": 14.02
+        },
+        {
+          "date": "2026-11-23",
+          "value": 13.87
+        },
+        {
+          "date": "2026-11-24",
+          "value": 14.05
+        },
+        {
+          "date": "2026-11-25",
+          "value": 14.17
+        },
+        {
+          "date": "2026-11-26",
+          "value": 14.17
+        },
+        {
+          "date": "2026-11-27",
+          "value": 14.09
+        },
+        {
+          "date": "2026-11-30",
+          "value": 13.71
+        },
+        {
+          "date": "2026-12-01",
+          "value": 13.53
+        },
+        {
+          "date": "2026-12-02",
+          "value": 13.46
+        },
+        {
+          "date": "2026-12-03",
+          "value": 13.5
+        },
+        {
+          "date": "2026-12-04",
+          "value": 13.58
+        },
+        {
+          "date": "2026-12-07",
+          "value": 13.64
+        },
+        {
+          "date": "2026-12-08",
+          "value": 13.59
+        }
+      ],
+      "observation_count": 31,
+      "first_proven_available_at": "2026-12-10T16:33:59+00:00",
+      "source_quality": "official_or_official_redistribution",
+      "raw_sha256": "182742444570d4df07fd632341034c8dccecf3f64c1a95b3abd641969d38f653",
+      "raw_file": "CREDIT_CCC_OAS.json",
+      "age_calendar_days": 3,
+      "freshness_status": "calendar_review_due",
+      "asof": "2026-12-11T08:20:00+09:00",
+      "data_eligible": false,
+      "comparison_eligible": false,
+      "display_change": null,
+      "expected_observation_date": null,
+      "expected_publication_at": null,
+      "missing_sessions": null,
+      "window_eligible": false,
+      "validated_window": [],
+      "window_calendar_conflicts": [],
+      "source_value_conflicts": []
+    },
+    {
+      "id": "FUND_SOFR",
+      "label": "SOFR",
+      "group": "펀딩",
+      "definition": "NY Fed SOFR 일일 거래 기준 금리",
+      "unit": "%",
+      "price_type": "daily_reference_rate",
+      "source_url": "https://www.newyorkfed.org/markets/reference-rates/sofr",
+      "connection_status": "connected",
+      "value": 3.91,
+      "previous_value": 3.91,
+      "observation_date": "2026-12-09",
+      "previous_observation_date": "2026-12-08",
+      "change": 0.0,
+      "change_unit": "bp",
+      "last_five": [
+        {
+          "date": "2026-12-03",
+          "value": 3.93
+        },
+        {
+          "date": "2026-12-04",
+          "value": 3.91
+        },
+        {
+          "date": "2026-12-07",
+          "value": 3.91
+        },
+        {
+          "date": "2026-12-08",
+          "value": 3.91
+        },
+        {
+          "date": "2026-12-09",
+          "value": 3.91
+        }
+      ],
+      "published_at": null,
+      "retrieved_at": "2026-12-10T16:33:59+00:00",
+      "signal_eligible": false,
+      "signal_note": "자료 적격과 매매 판단은 별개. 매매 신호 자동 생성 없음.",
+      "error": null,
+      "warnings": [],
+      "provider": "nyfed",
+      "series": "SOFR",
+      "transport": "nyfed_api",
+      "request_url_redacted": "https://markets.newyorkfed.org/api/rates/secured/sofr/last/30.json",
+      "recent_observations": [
+        {
+          "date": "2026-10-27",
+          "value": 3.95
+        },
+        {
+          "date": "2026-10-28",
+          "value": 3.94
+        },
+        {
+          "date": "2026-10-29",
+          "value": 3.94
+        },
+        {
+          "date": "2026-10-30",
+          "value": 3.95
+        },
+        {
+          "date": "2026-11-02",
+          "value": 3.95
+        },
+        {
+          "date": "2026-11-03",
+          "value": 3.97
+        },
+        {
+          "date": "2026-11-04",
+          "value": 3.94
+        },
+        {
+          "date": "2026-11-05",
+          "value": 3.92
+        },
+        {
+          "date": "2026-11-06",
+          "value": 3.89
+        },
+        {
+          "date": "2026-11-09",
+          "value": 3.88
+        },
+        {
+          "date": "2026-11-10",
+          "value": 3.89
+        },
+        {
+          "date": "2026-11-12",
+          "value": 3.9
+        },
+        {
+          "date": "2026-11-13",
+          "value": 3.9
+        },
+        {
+          "date": "2026-11-16",
+          "value": 3.93
+        },
+        {
+          "date": "2026-11-17",
+          "value": 3.92
+        },
+        {
+          "date": "2026-11-18",
+          "value": 3.9
+        },
+        {
+          "date": "2026-11-19",
+          "value": 3.91
+        },
+        {
+          "date": "2026-11-20",
+          "value": 3.92
+        },
+        {
+          "date": "2026-11-23",
+          "value": 3.92
+        },
+        {
+          "date": "2026-11-24",
+          "value": 3.94
+        },
+        {
+          "date": "2026-11-25",
+          "value": 3.95
+        },
+        {
+          "date": "2026-11-27",
+          "value": 3.98
+        },
+        {
+          "date": "2026-11-30",
+          "value": 4.03
+        },
+        {
+          "date": "2026-12-01",
+          "value": 4.02
+        },
+        {
+          "date": "2026-12-02",
+          "value": 3.99
+        },
+        {
+          "date": "2026-12-03",
+          "value": 3.93
+        },
+        {
+          "date": "2026-12-04",
+          "value": 3.91
+        },
+        {
+          "date": "2026-12-07",
+          "value": 3.91
+        },
+        {
+          "date": "2026-12-08",
+          "value": 3.91
+        },
+        {
+          "date": "2026-12-09",
+          "value": 3.91
+        }
+      ],
+      "observation_count": 30,
+      "first_proven_available_at": "2026-12-10T16:33:59+00:00",
+      "source_quality": "official_or_official_redistribution",
+      "raw_sha256": "7fcde02dad060d19a76ca8c504b9dfbc81357f97218c894c7984bdd052908f18",
+      "raw_file": "FUND_SOFR.json",
+      "age_calendar_days": 2,
+      "freshness_status": "calendar_review_due",
+      "rate_context": {
+        "percentPercentile1": 3.85,
+        "percentPercentile25": 3.89,
+        "percentPercentile75": 3.96,
+        "percentPercentile99": 3.99,
+        "volumeInBillions": 3255,
+        "targetRateFrom": null,
+        "targetRateTo": null,
+        "revisionIndicator": ""
+      },
+      "asof": "2026-12-11T08:20:00+09:00",
+      "data_eligible": false,
+      "comparison_eligible": false,
+      "display_change": null,
+      "expected_observation_date": null,
+      "expected_publication_at": null,
+      "missing_sessions": null,
+      "window_eligible": false,
+      "validated_window": [],
+      "window_calendar_conflicts": [],
+      "source_value_conflicts": []
+    },
+    {
+      "id": "FUND_EFFR",
+      "label": "EFFR",
+      "group": "펀딩",
+      "definition": "NY Fed EFFR 일일 거래 기준 금리",
+      "unit": "%",
+      "price_type": "daily_reference_rate",
+      "source_url": "https://www.newyorkfed.org/markets/reference-rates/effr",
+      "connection_status": "connected",
+      "value": 3.89,
+      "previous_value": 3.89,
+      "observation_date": "2026-12-09",
+      "previous_observation_date": "2026-12-08",
+      "change": 0.0,
+      "change_unit": "bp",
+      "last_five": [
+        {
+          "date": "2026-12-03",
+          "value": 3.89
+        },
+        {
+          "date": "2026-12-04",
+          "value": 3.89
+        },
+        {
+          "date": "2026-12-07",
+          "value": 3.89
+        },
+        {
+          "date": "2026-12-08",
+          "value": 3.89
+        },
+        {
+          "date": "2026-12-09",
+          "value": 3.89
+        }
+      ],
+      "published_at": null,
+      "retrieved_at": "2026-12-10T16:33:59+00:00",
+      "signal_eligible": false,
+      "signal_note": "자료 적격과 매매 판단은 별개. 매매 신호 자동 생성 없음.",
+      "error": null,
+      "warnings": [],
+      "provider": "nyfed",
+      "series": "EFFR",
+      "transport": "nyfed_api",
+      "request_url_redacted": "https://markets.newyorkfed.org/api/rates/unsecured/effr/last/30.json",
+      "recent_observations": [
+        {
+          "date": "2026-10-27",
+          "value": 3.88
+        },
+        {
+          "date": "2026-10-28",
+          "value": 3.88
+        },
+        {
+          "date": "2026-10-29",
+          "value": 3.88
+        },
+        {
+          "date": "2026-10-30",
+          "value": 3.88
+        },
+        {
+          "date": "2026-11-02",
+          "value": 3.88
+        },
+        {
+          "date": "2026-11-03",
+          "value": 3.88
+        },
+        {
+          "date": "2026-11-04",
+          "value": 3.88
+        },
+        {
+          "date": "2026-11-05",
+          "value": 3.88
+        },
+        {
+          "date": "2026-11-06",
+          "value": 3.88
+        },
+        {
+          "date": "2026-11-09",
+          "value": 3.88
+        },
+        {
+          "date": "2026-11-10",
+          "value": 3.88
+        },
+        {
+          "date": "2026-11-12",
+          "value": 3.88
+        },
+        {
+          "date": "2026-11-13",
+          "value": 3.88
+        },
+        {
+          "date": "2026-11-16",
+          "value": 3.88
+        },
+        {
+          "date": "2026-11-17",
+          "value": 3.88
+        },
+        {
+          "date": "2026-11-18",
+          "value": 3.88
+        },
+        {
+          "date": "2026-11-19",
+          "value": 3.88
+        },
+        {
+          "date": "2026-11-20",
+          "value": 3.88
+        },
+        {
+          "date": "2026-11-23",
+          "value": 3.88
+        },
+        {
+          "date": "2026-11-24",
+          "value": 3.88
+        },
+        {
+          "date": "2026-11-25",
+          "value": 3.88
+        },
+        {
+          "date": "2026-11-27",
+          "value": 3.88
+        },
+        {
+          "date": "2026-11-30",
+          "value": 3.89
+        },
+        {
+          "date": "2026-12-01",
+          "value": 3.89
+        },
+        {
+          "date": "2026-12-02",
+          "value": 3.89
+        },
+        {
+          "date": "2026-12-03",
+          "value": 3.89
+        },
+        {
+          "date": "2026-12-04",
+          "value": 3.89
+        },
+        {
+          "date": "2026-12-07",
+          "value": 3.89
+        },
+        {
+          "date": "2026-12-08",
+          "value": 3.89
+        },
+        {
+          "date": "2026-12-09",
+          "value": 3.89
+        }
+      ],
+      "observation_count": 30,
+      "first_proven_available_at": "2026-12-10T16:33:59+00:00",
+      "source_quality": "official_or_official_redistribution",
+      "raw_sha256": "8c8fc38815295331e20609f2b4e7ac636253b4a9f35c3c222bc314944637ae78",
+      "raw_file": "FUND_EFFR.json",
+      "age_calendar_days": 2,
+      "freshness_status": "calendar_review_due",
+      "rate_context": {
+        "percentPercentile1": 3.86,
+        "percentPercentile25": 3.88,
+        "percentPercentile75": 3.9,
+        "percentPercentile99": 3.93,
+        "volumeInBillions": 100,
+        "targetRateFrom": 3.75,
+        "targetRateTo": 4.0,
+        "revisionIndicator": ""
+      },
+      "asof": "2026-12-11T08:20:00+09:00",
+      "data_eligible": false,
+      "comparison_eligible": false,
+      "display_change": null,
+      "expected_observation_date": null,
+      "expected_publication_at": null,
+      "missing_sessions": null,
+      "window_eligible": false,
+      "validated_window": [],
+      "window_calendar_conflicts": [],
+      "source_value_conflicts": []
+    },
+    {
+      "id": "OIL_CL_SETTLE",
+      "label": "WTI",
+      "group": "원자재",
+      "definition": "CME NYMEX CL 최근 비만기 계약 일일 정산가",
+      "unit": "USD/bbl",
+      "price_type": "daily_settlement",
+      "source_url": "https://www.cmegroup.com/market-data/daily-settlements.html?redirect=%2Fmarket-data%2Fsettlements%2F",
+      "connection_status": "blocked",
+      "value": null,
+      "previous_value": null,
+      "observation_date": null,
+      "previous_observation_date": null,
+      "change": null,
+      "change_unit": "%",
+      "last_five": [],
+      "published_at": null,
+      "retrieved_at": null,
+      "signal_eligible": false,
+      "signal_note": "자료 적격과 매매 판단은 별개. 매매 신호 자동 생성 없음.",
+      "error": "contract_settlement_feed_not_registered",
+      "warnings": [],
+      "next_action": "CME 계약월별 정산가 공급 경로 필요. 공개 자료의 자정 CT 공표는 아침 마감보다 늦을 수 있음. FRED 현물 WTI로 대체하지 않음.",
+      "asof": "2026-12-11T08:20:00+09:00",
+      "freshness_status": "not_connected",
+      "data_eligible": false,
+      "comparison_eligible": false,
+      "display_change": null,
+      "expected_observation_date": null,
+      "expected_publication_at": null,
+      "missing_sessions": null,
+      "window_eligible": false,
+      "validated_window": [],
+      "window_calendar_conflicts": [],
+      "source_value_conflicts": []
+    },
+    {
+      "id": "OIL_BRENT_SETTLE",
+      "label": "Brent",
+      "group": "원자재",
+      "definition": "ICE Brent 최근 비만기 계약 일일 정산가",
+      "unit": "USD/bbl",
+      "price_type": "daily_settlement",
+      "source_url": null,
+      "connection_status": "blocked",
+      "value": null,
+      "previous_value": null,
+      "observation_date": null,
+      "previous_observation_date": null,
+      "change": null,
+      "change_unit": "%",
+      "last_five": [],
+      "published_at": null,
+      "retrieved_at": null,
+      "signal_eligible": false,
+      "signal_note": "자료 적격과 매매 판단은 별개. 매매 신호 자동 생성 없음.",
+      "error": "contract_settlement_feed_not_registered",
+      "warnings": [],
+      "next_action": "ICE Brent 계약월별 정산가·만기표 경로 필요. 현물 Brent/연속선물 최근가는 별개.",
+      "asof": "2026-12-11T08:20:00+09:00",
+      "freshness_status": "not_connected",
+      "data_eligible": false,
+      "comparison_eligible": false,
+      "display_change": null,
+      "expected_observation_date": null,
+      "expected_publication_at": null,
+      "missing_sessions": null,
+      "window_eligible": false,
+      "validated_window": [],
+      "window_calendar_conflicts": [],
+      "source_value_conflicts": []
+    },
+    {
+      "id": "NQ_1100",
+      "label": "NQ 11시",
+      "group": "사용자 규칙",
+      "definition": "CME E-mini Nasdaq-100 선물, 고정 계약월, 11:00 KST 스냅샷",
+      "unit": "index pt",
+      "price_type": "timestamped_last_trade",
+      "source_url": "https://www.cmegroup.com/markets/equities/nasdaq/e-mini-nasdaq-100.contractSpecs.html?videoId=6375064445112",
+      "connection_status": "blocked",
+      "value": null,
+      "previous_value": null,
+      "observation_date": null,
+      "previous_observation_date": null,
+      "change": null,
+      "change_unit": "%",
+      "last_five": [],
+      "published_at": null,
+      "retrieved_at": null,
+      "signal_eligible": false,
+      "signal_note": "자료 적격과 매매 판단은 별개. 매매 신호 자동 생성 없음.",
+      "error": "intraday_contract_feed_not_registered",
+      "warnings": [],
+      "next_action": "계약월과 11:00 KST 관측·비교시각이 보존되는 시세 경로 필요. Nasdaq Composite로 대체하지 않음.",
+      "asof": "2026-12-11T08:20:00+09:00",
+      "freshness_status": "not_connected",
+      "data_eligible": false,
+      "comparison_eligible": false,
+      "display_change": null,
+      "expected_observation_date": null,
+      "expected_publication_at": null,
+      "missing_sessions": null,
+      "window_eligible": false,
+      "validated_window": [],
+      "window_calendar_conflicts": [],
+      "source_value_conflicts": []
+    },
+    {
+      "id": "KR_FOREIGN_CASH",
+      "label": "외국인 현물",
+      "group": "수급",
+      "definition": "KRX 시장별 외국인 일일 순매수 거래대금; KOSPI·KOSDAQ 분리",
+      "unit": "KRW",
+      "price_type": "daily_net_buy_value",
+      "source_url": "https://data.krx.co.kr/",
+      "connection_status": "blocked",
+      "value": null,
+      "previous_value": null,
+      "observation_date": null,
+      "previous_observation_date": null,
+      "change": null,
+      "change_unit": "%",
+      "last_five": [],
+      "published_at": null,
+      "retrieved_at": null,
+      "signal_eligible": false,
+      "signal_note": "자료 적격과 매매 판단은 별개. 매매 신호 자동 생성 없음.",
+      "error": "krx_investor_flow_feed_not_registered",
+      "warnings": [],
+      "next_action": "KRX 외국인 현물 순매수 원표의 시장 범위·단위·접근 경로 등록 필요.",
+      "asof": "2026-12-11T08:20:00+09:00",
+      "freshness_status": "not_connected",
+      "data_eligible": false,
+      "comparison_eligible": false,
+      "display_change": null,
+      "expected_observation_date": null,
+      "expected_publication_at": null,
+      "missing_sessions": null,
+      "window_eligible": false,
+      "validated_window": [],
+      "window_calendar_conflicts": [],
+      "source_value_conflicts": []
+    },
+    {
+      "id": "KR_FOREIGN_FUTURES",
+      "label": "외국인 선물",
+      "group": "수급",
+      "definition": "KRX 상품별 외국인 선물 순매수; 계약수·금액 구분",
+      "unit": "specified unit",
+      "price_type": "daily_net_buy",
+      "source_url": "https://data.krx.co.kr/",
+      "connection_status": "blocked",
+      "value": null,
+      "previous_value": null,
+      "observation_date": null,
+      "previous_observation_date": null,
+      "change": null,
+      "change_unit": "%",
+      "last_five": [],
+      "published_at": null,
+      "retrieved_at": null,
+      "signal_eligible": false,
+      "signal_note": "자료 적격과 매매 판단은 별개. 매매 신호 자동 생성 없음.",
+      "error": "krx_investor_flow_feed_not_registered",
+      "warnings": [],
+      "next_action": "KRX 외국인 선물 순매수 원표의 상품·계약월 합산 범위·단위·접근 경로 등록 필요.",
+      "asof": "2026-12-11T08:20:00+09:00",
+      "freshness_status": "not_connected",
+      "data_eligible": false,
+      "comparison_eligible": false,
+      "display_change": null,
+      "expected_observation_date": null,
+      "expected_publication_at": null,
+      "missing_sessions": null,
+      "window_eligible": false,
+      "validated_window": [],
+      "window_calendar_conflicts": [],
+      "source_value_conflicts": []
+    }
+  ],
+  "funding_context": {
+    "schema": "funding_context/1",
+    "sources": [
+      {
+        "id": "IORB",
+        "source_url": "https://api.stlouisfed.org/fred/series/observations?series_id=IORB&file_type=json&observation_start=2026-10-27",
+        "status": "connected",
+        "retrieved_at": "2026-12-10T16:33:59.791361+00:00",
+        "raw_sha256": "030f2f64f4a5ee12c09975812f3c706fca3465ca0528d55f27a1c9011b52ea8e",
+        "raw_file": "funding_IORB.json",
+        "observations": [
+          {
+            "date": "2026-10-27",
+            "value": 3.9
+          },
+          {
+            "date": "2026-10-28",
+            "value": 3.9
+          },
+          {
+            "date": "2026-10-29",
+            "value": 3.9
+          },
+          {
+            "date": "2026-10-30",
+            "value": 3.9
+          },
+          {
+            "date": "2026-10-31",
+            "value": 3.9
+          },
+          {
+            "date": "2026-11-01",
+            "value": 3.9
+          },
+          {
+            "date": "2026-11-02",
+            "value": 3.9
+          },
+          {
+            "date": "2026-11-03",
+            "value": 3.9
+          },
+          {
+            "date": "2026-11-04",
+            "value": 3.9
+          },
+          {
+            "date": "2026-11-05",
+            "value": 3.9
+          },
+          {
+            "date": "2026-11-06",
+            "value": 3.9
+          },
+          {
+            "date": "2026-11-07",
+            "value": 3.9
+          },
+          {
+            "date": "2026-11-08",
+            "value": 3.9
+          },
+          {
+            "date": "2026-11-09",
+            "value": 3.9
+          },
+          {
+            "date": "2026-11-10",
+            "value": 3.9
+          },
+          {
+            "date": "2026-11-11",
+            "value": 3.9
+          },
+          {
+            "date": "2026-11-12",
+            "value": 3.9
+          },
+          {
+            "date": "2026-11-13",
+            "value": 3.9
+          },
+          {
+            "date": "2026-11-14",
+            "value": 3.9
+          },
+          {
+            "date": "2026-11-15",
+            "value": 3.9
+          },
+          {
+            "date": "2026-11-16",
+            "value": 3.9
+          },
+          {
+            "date": "2026-11-17",
+            "value": 3.9
+          },
+          {
+            "date": "2026-11-18",
+            "value": 3.9
+          },
+          {
+            "date": "2026-11-19",
+            "value": 3.9
+          },
+          {
+            "date": "2026-11-20",
+            "value": 3.9
+          },
+          {
+            "date": "2026-11-21",
+            "value": 3.9
+          },
+          {
+            "date": "2026-11-22",
+            "value": 3.9
+          },
+          {
+            "date": "2026-11-23",
+            "value": 3.9
+          },
+          {
+            "date": "2026-11-24",
+            "value": 3.9
+          },
+          {
+            "date": "2026-11-25",
+            "value": 3.9
+          },
+          {
+            "date": "2026-11-26",
+            "value": 3.9
+          },
+          {
+            "date": "2026-11-27",
+            "value": 3.9
+          },
+          {
+            "date": "2026-11-28",
+            "value": 3.9
+          },
+          {
+            "date": "2026-11-29",
+            "value": 3.9
+          },
+          {
+            "date": "2026-11-30",
+            "value": 3.9
+          },
+          {
+            "date": "2026-12-01",
+            "value": 3.9
+          },
+          {
+            "date": "2026-12-02",
+            "value": 3.9
+          },
+          {
+            "date": "2026-12-03",
+            "value": 3.9
+          },
+          {
+            "date": "2026-12-04",
+            "value": 3.9
+          },
+          {
+            "date": "2026-12-05",
+            "value": 3.9
+          },
+          {
+            "date": "2026-12-06",
+            "value": 3.9
+          },
+          {
+            "date": "2026-12-07",
+            "value": 3.9
+          },
+          {
+            "date": "2026-12-08",
+            "value": 3.9
+          },
+          {
+            "date": "2026-12-09",
+            "value": 3.9
+          },
+          {
+            "date": "2026-12-10",
+            "value": 4.15
+          }
+        ]
+      },
+      {
+        "id": "NYFED_OPERATIONS",
+        "source_url": "https://markets.newyorkfed.org/api/rp/all/all/results/lastTwoWeeks.json",
+        "status": "connected",
+        "retrieved_at": "2026-12-10T16:34:00.131552+00:00",
+        "raw_sha256": "1b9dd7c36dfe09180599e861063e7f4a3b56590cba047b682edfa1b1dab42c65",
+        "raw_file": "funding_NYFED_OPERATIONS.json",
+        "observation_date": "2026-12-10",
+        "operations": [
+          {
+            "operationId": "RP 121026 1",
+            "operationDate": "2026-12-10",
+            "operationType": "Repo",
+            "operationMethod": "Full Allotment",
+            "term": "Overnight",
+            "settlementDate": "2026-12-10",
+            "maturityDate": "2026-12-11",
+            "releaseTime": "08:15",
+            "closeTime": "08:30",
+            "lastUpdated": "2026-12-10 08:30:43",
+            "totalAmtAccepted": 2000000,
+            "note": "",
+            "acceptedCpty": null,
+            "participatingCpty": null
+          },
+          {
+            "operationId": "RP 120926 1",
+            "operationDate": "2026-12-09",
+            "operationType": "Repo",
+            "operationMethod": "Full Allotment",
+            "term": "Overnight",
+            "settlementDate": "2026-12-09",
+            "maturityDate": "2026-12-10",
+            "releaseTime": "08:15",
+            "closeTime": "08:30",
+            "lastUpdated": "2026-12-09 08:30:48",
+            "totalAmtAccepted": 8000000,
+            "note": "",
+            "acceptedCpty": null,
+            "participatingCpty": null
+          },
+          {
+            "operationId": "RP 120926 2",
+            "operationDate": "2026-12-09",
+            "operationType": "Reverse Repo",
+            "operationMethod": "Fixed Rate",
+            "term": "Overnight",
+            "settlementDate": "2026-12-09",
+            "maturityDate": "2026-12-10",
+            "releaseTime": "12:45",
+            "closeTime": "13:15",
+            "lastUpdated": "2026-12-09 13:15:50",
+            "totalAmtAccepted": 281000000,
+            "note": "",
+            "acceptedCpty": 4,
+            "participatingCpty": 4
+          },
+          {
+            "operationId": "RP 120926 3",
+            "operationDate": "2026-12-09",
+            "operationType": "Repo",
+            "operationMethod": "Full Allotment",
+            "term": "Overnight",
+            "settlementDate": "2026-12-09",
+            "maturityDate": "2026-12-10",
+            "releaseTime": "13:30",
+            "closeTime": "13:45",
+            "lastUpdated": "2026-12-09 13:45:35",
+            "totalAmtAccepted": 1000000,
+            "note": "",
+            "acceptedCpty": null,
+            "participatingCpty": null
+          },
+          {
+            "operationId": "RP 120826 1",
+            "operationDate": "2026-12-08",
+            "operationType": "Repo",
+            "operationMethod": "Full Allotment",
+            "term": "Overnight",
+            "settlementDate": "2026-12-08",
+            "maturityDate": "2026-12-09",
+            "releaseTime": "08:15",
+            "closeTime": "08:30",
+            "lastUpdated": "2026-12-08 08:30:39",
+            "totalAmtAccepted": 0,
+            "note": "",
+            "acceptedCpty": null,
+            "participatingCpty": null
+          },
+          {
+            "operationId": "RP 120826 2",
+            "operationDate": "2026-12-08",
+            "operationType": "Reverse Repo",
+            "operationMethod": "Fixed Rate",
+            "term": "Overnight",
+            "settlementDate": "2026-12-08",
+            "maturityDate": "2026-12-09",
+            "releaseTime": "12:45",
+            "closeTime": "13:15",
+            "lastUpdated": "2026-12-08 13:15:34",
+            "totalAmtAccepted": 481000000,
+            "note": "",
+            "acceptedCpty": 8,
+            "participatingCpty": 8
+          },
+          {
+            "operationId": "RP 120826 3",
+            "operationDate": "2026-12-08",
+            "operationType": "Repo",
+            "operationMethod": "Full Allotment",
+            "term": "Overnight",
+            "settlementDate": "2026-12-08",
+            "maturityDate": "2026-12-09",
+            "releaseTime": "13:30",
+            "closeTime": "13:45",
+            "lastUpdated": "2026-12-08 13:46:03",
+            "totalAmtAccepted": 106000000,
+            "note": "",
+            "acceptedCpty": null,
+            "participatingCpty": null
+          },
+          {
+            "operationId": "RP 120726 1",
+            "operationDate": "2026-12-07",
+            "operationType": "Repo",
+            "operationMethod": "Full Allotment",
+            "term": "Overnight",
+            "settlementDate": "2026-12-07",
+            "maturityDate": "2026-12-08",
+            "releaseTime": "08:15",
+            "closeTime": "08:30",
+            "lastUpdated": "2026-12-07 08:30:35",
+            "totalAmtAccepted": 0,
+            "note": "",
+            "acceptedCpty": null,
+            "participatingCpty": null
+          },
+          {
+            "operationId": "RP 120726 2",
+            "operationDate": "2026-12-07",
+            "operationType": "Reverse Repo",
+            "operationMethod": "Fixed Rate",
+            "term": "Overnight",
+            "settlementDate": "2026-12-07",
+            "maturityDate": "2026-12-08",
+            "releaseTime": "12:45",
+            "closeTime": "13:15",
+            "lastUpdated": "2026-12-07 13:16:02",
+            "totalAmtAccepted": 686000000,
+            "note": "",
+            "acceptedCpty": 13,
+            "participatingCpty": 13
+          },
+          {
+            "operationId": "RP 120726 3",
+            "operationDate": "2026-12-07",
+            "operationType": "Repo",
+            "operationMethod": "Full Allotment",
+            "term": "Overnight",
+            "settlementDate": "2026-12-07",
+            "maturityDate": "2026-12-08",
+            "releaseTime": "13:30",
+            "closeTime": "13:45",
+            "lastUpdated": "2026-12-07 13:46:11",
+            "totalAmtAccepted": 8000000,
+            "note": "",
+            "acceptedCpty": null,
+            "participatingCpty": null
+          },
+          {
+            "operationId": "RP 120426 25",
+            "operationDate": "2026-12-04",
+            "operationType": "Repo",
+            "operationMethod": "Full Allotment",
+            "term": "Overnight",
+            "settlementDate": "2026-12-04",
+            "maturityDate": "2026-12-07",
+            "releaseTime": "08:15",
+            "closeTime": "08:30",
+            "lastUpdated": "2026-12-04 08:30:21",
+            "totalAmtAccepted": 1000000,
+            "note": "",
+            "acceptedCpty": null,
+            "participatingCpty": null
+          },
+          {
+            "operationId": "RP 120426 27",
+            "operationDate": "2026-12-04",
+            "operationType": "Reverse Repo",
+            "operationMethod": "Fixed Rate",
+            "term": "Overnight",
+            "settlementDate": "2026-12-04",
+            "maturityDate": "2026-12-07",
+            "releaseTime": "12:45",
+            "closeTime": "13:15",
+            "lastUpdated": "2026-12-04 13:15:23",
+            "totalAmtAccepted": 504000000,
+            "note": "",
+            "acceptedCpty": 6,
+            "participatingCpty": 6
+          },
+          {
+            "operationId": "RP 120426 26",
+            "operationDate": "2026-12-04",
+            "operationType": "Repo",
+            "operationMethod": "Full Allotment",
+            "term": "Overnight",
+            "settlementDate": "2026-12-04",
+            "maturityDate": "2026-12-07",
+            "releaseTime": "13:30",
+            "closeTime": "13:45",
+            "lastUpdated": "2026-12-04 13:45:18",
+            "totalAmtAccepted": 0,
+            "note": "",
+            "acceptedCpty": null,
+            "participatingCpty": null
+          },
+          {
+            "operationId": "RP 120326 25",
+            "operationDate": "2026-12-03",
+            "operationType": "Repo",
+            "operationMethod": "Full Allotment",
+            "term": "Overnight",
+            "settlementDate": "2026-12-03",
+            "maturityDate": "2026-12-04",
+            "releaseTime": "08:15",
+            "closeTime": "08:30",
+            "lastUpdated": "2026-12-03 08:30:25",
+            "totalAmtAccepted": 1002000000,
+            "note": "",
+            "acceptedCpty": null,
+            "participatingCpty": null
+          },
+          {
+            "operationId": "RP 120326 27",
+            "operationDate": "2026-12-03",
+            "operationType": "Reverse Repo",
+            "operationMethod": "Fixed Rate",
+            "term": "Overnight",
+            "settlementDate": "2026-12-03",
+            "maturityDate": "2026-12-04",
+            "releaseTime": "12:45",
+            "closeTime": "13:15",
+            "lastUpdated": "2026-12-03 13:15:18",
+            "totalAmtAccepted": 940000000,
+            "note": "",
+            "acceptedCpty": 12,
+            "participatingCpty": 12
+          },
+          {
+            "operationId": "RP 120326 26",
+            "operationDate": "2026-12-03",
+            "operationType": "Repo",
+            "operationMethod": "Full Allotment",
+            "term": "Overnight",
+            "settlementDate": "2026-12-03",
+            "maturityDate": "2026-12-04",
+            "releaseTime": "13:30",
+            "closeTime": "13:45",
+            "lastUpdated": "2026-12-03 13:45:23",
+            "totalAmtAccepted": 8000000,
+            "note": "",
+            "acceptedCpty": null,
+            "participatingCpty": null
+          },
+          {
+            "operationId": "RP 120226 25",
+            "operationDate": "2026-12-02",
+            "operationType": "Repo",
+            "operationMethod": "Full Allotment",
+            "term": "Overnight",
+            "settlementDate": "2026-12-02",
+            "maturityDate": "2026-12-03",
+            "releaseTime": "08:15",
+            "closeTime": "08:30",
+            "lastUpdated": "2026-12-02 08:30:26",
+            "totalAmtAccepted": 2600000000,
+            "note": "",
+            "acceptedCpty": null,
+            "participatingCpty": null
+          },
+          {
+            "operationId": "RP 120226 27",
+            "operationDate": "2026-12-02",
+            "operationType": "Reverse Repo",
+            "operationMethod": "Fixed Rate",
+            "term": "Overnight",
+            "settlementDate": "2026-12-02",
+            "maturityDate": "2026-12-03",
+            "releaseTime": "12:45",
+            "closeTime": "13:15",
+            "lastUpdated": "2026-12-02 13:15:40",
+            "totalAmtAccepted": 876000000,
+            "note": "",
+            "acceptedCpty": 17,
+            "participatingCpty": 17
+          },
+          {
+            "operationId": "RP 120226 26",
+            "operationDate": "2026-12-02",
+            "operationType": "Repo",
+            "operationMethod": "Full Allotment",
+            "term": "Overnight",
+            "settlementDate": "2026-12-02",
+            "maturityDate": "2026-12-03",
+            "releaseTime": "13:30",
+            "closeTime": "13:45",
+            "lastUpdated": "2026-12-02 13:45:28",
+            "totalAmtAccepted": 4000000,
+            "note": "",
+            "acceptedCpty": null,
+            "participatingCpty": null
+          },
+          {
+            "operationId": "RP 120126 25",
+            "operationDate": "2026-12-01",
+            "operationType": "Repo",
+            "operationMethod": "Full Allotment",
+            "term": "Overnight",
+            "settlementDate": "2026-12-01",
+            "maturityDate": "2026-12-02",
+            "releaseTime": "08:15",
+            "closeTime": "08:30",
+            "lastUpdated": "2026-12-01 08:30:33",
+            "totalAmtAccepted": 34009000000,
+            "note": "",
+            "acceptedCpty": null,
+            "participatingCpty": null
+          },
+          {
+            "operationId": "RP 120126 27",
+            "operationDate": "2026-12-01",
+            "operationType": "Reverse Repo",
+            "operationMethod": "Fixed Rate",
+            "term": "Overnight",
+            "settlementDate": "2026-12-01",
+            "maturityDate": "2026-12-02",
+            "releaseTime": "12:45",
+            "closeTime": "13:15",
+            "lastUpdated": "2026-12-01 13:15:25",
+            "totalAmtAccepted": 570000000,
+            "note": "",
+            "acceptedCpty": 21,
+            "participatingCpty": 21
+          },
+          {
+            "operationId": "RP 120126 26",
+            "operationDate": "2026-12-01",
+            "operationType": "Repo",
+            "operationMethod": "Full Allotment",
+            "term": "Overnight",
+            "settlementDate": "2026-12-01",
+            "maturityDate": "2026-12-02",
+            "releaseTime": "13:30",
+            "closeTime": "13:45",
+            "lastUpdated": "2026-12-01 13:45:28",
+            "totalAmtAccepted": 1000000,
+            "note": "",
+            "acceptedCpty": null,
+            "participatingCpty": null
+          },
+          {
+            "operationId": "RP 113026 25",
+            "operationDate": "2026-11-30",
+            "operationType": "Repo",
+            "operationMethod": "Full Allotment",
+            "term": "Overnight",
+            "settlementDate": "2026-11-30",
+            "maturityDate": "2026-12-01",
+            "releaseTime": "08:15",
+            "closeTime": "08:30",
+            "lastUpdated": "2026-11-30 08:30:36",
+            "totalAmtAccepted": 24750000000,
+            "note": "",
+            "acceptedCpty": null,
+            "participatingCpty": null
+          },
+          {
+            "operationId": "RP 113026 27",
+            "operationDate": "2026-11-30",
+            "operationType": "Reverse Repo",
+            "operationMethod": "Fixed Rate",
+            "term": "Overnight",
+            "settlementDate": "2026-11-30",
+            "maturityDate": "2026-12-01",
+            "releaseTime": "12:45",
+            "closeTime": "13:15",
+            "lastUpdated": "2026-11-30 13:15:30",
+            "totalAmtAccepted": 242000000,
+            "note": "",
+            "acceptedCpty": 19,
+            "participatingCpty": 19
+          },
+          {
+            "operationId": "RP 113026 26",
+            "operationDate": "2026-11-30",
+            "operationType": "Repo",
+            "operationMethod": "Full Allotment",
+            "term": "Overnight",
+            "settlementDate": "2026-11-30",
+            "maturityDate": "2026-12-01",
+            "releaseTime": "13:30",
+            "closeTime": "13:45",
+            "lastUpdated": "2026-11-30 13:45:32",
+            "totalAmtAccepted": 16918000000,
+            "note": "",
+            "acceptedCpty": null,
+            "participatingCpty": null
+          },
+          {
+            "operationId": "RP 112726 25",
+            "operationDate": "2026-11-27",
+            "operationType": "Repo",
+            "operationMethod": "Full Allotment",
+            "term": "Overnight",
+            "settlementDate": "2026-11-27",
+            "maturityDate": "2026-11-30",
+            "releaseTime": "08:15",
+            "closeTime": "08:30",
+            "lastUpdated": "2026-11-27 08:30:47",
+            "totalAmtAccepted": 23150000000,
+            "note": "",
+            "acceptedCpty": null,
+            "participatingCpty": null
+          },
+          {
+            "operationId": "RP 112726 27",
+            "operationDate": "2026-11-27",
+            "operationType": "Reverse Repo",
+            "operationMethod": "Fixed Rate",
+            "term": "Overnight",
+            "settlementDate": "2026-11-27",
+            "maturityDate": "2026-11-30",
+            "releaseTime": "12:45",
+            "closeTime": "13:15",
+            "lastUpdated": "2026-11-27 13:15:31",
+            "totalAmtAccepted": 350000000,
+            "note": "",
+            "acceptedCpty": 1,
+            "participatingCpty": 1
+          },
+          {
+            "operationId": "RP 112726 26",
+            "operationDate": "2026-11-27",
+            "operationType": "Repo",
+            "operationMethod": "Full Allotment",
+            "term": "Overnight",
+            "settlementDate": "2026-11-27",
+            "maturityDate": "2026-11-30",
+            "releaseTime": "13:30",
+            "closeTime": "13:45",
+            "lastUpdated": "2026-11-27 13:45:28",
+            "totalAmtAccepted": 0,
+            "note": "",
+            "acceptedCpty": null,
+            "participatingCpty": null
+          }
+        ],
+        "latest_operations": [
+          {
+            "operationId": "RP 121026 1",
+            "operationDate": "2026-12-10",
+            "operationType": "Repo",
+            "operationMethod": "Full Allotment",
+            "term": "Overnight",
+            "settlementDate": "2026-12-10",
+            "maturityDate": "2026-12-11",
+            "releaseTime": "08:15",
+            "closeTime": "08:30",
+            "lastUpdated": "2026-12-10 08:30:43",
+            "totalAmtAccepted": 2000000,
+            "note": "",
+            "acceptedCpty": null,
+            "participatingCpty": null
+          }
+        ],
+        "totals_usd": {
+          "Repo": 2000000,
+          "Reverse Repo": 0
+        },
+        "classification": "all_reported_operations_not_srf_only",
+        "full_day_completeness": "not_asserted",
+        "note": "운영 결과 합계. 소액 시험 포함 가능. SRF 전용 수치·수요 압력·위기 여부로 자동 해석하지 않음."
+      }
+    ],
+    "counts": {
+      "connected": 2,
+      "error": 0
+    }
+  },
+  "edition_date": "2026-12-11",
+  "edition_kind": "morning",
+  "cutoff": "2026-12-11T08:20:00+09:00",
+  "frozen_at": "2026-12-11T08:25:55+00:00",
+  "clock_policy_version": "2026-10-01.2",
+  "content_sha256": "de8740253ee1a8ec7213d8b783e3df273e4e4a9ab58522c03b19ce574a1d560b"
+}
