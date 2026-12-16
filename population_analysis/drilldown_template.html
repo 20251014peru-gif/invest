@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="ko"><head><meta charset="utf-8">
+<title>시군구·읍면동 연령 구조 (2026.11, 제주 제외)</title>
+<style>
+ body{font-family:-apple-system,"Malgun Gothic",sans-serif;margin:24px;color:#222;max-width:1000px}
+ h1{font-size:20px;margin:0 0 4px} .desc{color:#666;font-size:13px;margin-bottom:12px}
+ select{font-size:15px;padding:6px 8px;margin-right:8px;min-width:180px}
+ .sum{margin:14px 0 6px;font-size:15px} .legend{font-size:13px;margin:8px 0 14px}
+ .lg{margin-right:12px;white-space:nowrap} .lg i{display:inline-block;width:12px;height:12px;margin-right:4px;vertical-align:middle}
+ .row{display:flex;align-items:center;margin:5px 0}
+ .name{width:150px;font-size:14px;font-weight:600} .sub{font-size:11px;color:#888;font-weight:400}
+ .bar{flex:1;display:flex;height:28px;border-radius:3px;overflow:hidden;background:#f5f5f5}
+ .seg{height:100%;font-size:11px;display:flex;align-items:center;justify-content:center;white-space:nowrap;overflow:hidden}
+ .note{margin-top:18px;font-size:12px;color:#666;line-height:1.6;border-top:1px solid #ddd;padding-top:10px}
+</style></head><body>
+<h1>시군구·읍면동 연령 구조 (2026년 11월, 제주 제외)</h1>
+<div class="desc">시도 → 시군구 → 읍면동 순서로 고르세요. 시군구를 '전체'로 두면 시군구별 막대가 나옵니다.</div>
+<div>
+ <select id="sido"></select>
+ <select id="sgg"></select>
+ <select id="emd"></select>
+</div>
+<div class="sum" id="sum"></div>
+<div class="legend" id="legend"></div>
+<div id="bars"></div>
+<div class="note">
+ 자료: 행정안전부 주민등록 인구 (법정동 CSV, 기준 2026-11-30). 읍면동 단위는 리 행을 합산.<br>
+ 주의: 주민등록 기준이며 실제 거주와 차이가 있을 수 있음. 6~12세는 초등 연령 근사치.
+ 전남광주통합특별시는 2026.7.1 신설 통합 지역이라 과거 연도와 직접 비교하지 말 것.
+</div>
+<script>
+const DATA = __DATA__;
+const COLORS = ["#cfd8dc","#90a4ae","#b0bec5","#78909c","#1e88e5","#43a047","#fb8c00","#bdbdbd"];
+const KEY = new Set([4,5,6,1]); // 30~39, 40~49, 50~59, 6~12 강조
+const sidoSel = document.getElementById("sido"), sggSel = document.getElementById("sgg"), emdSel = document.getElementById("emd");
+const fmt = n => n.toLocaleString("ko-KR");
+
+function fill(sel, items, allLabel){
+  sel.innerHTML = "";
+  if (allLabel) { const o = document.createElement("option"); o.value = "__all__"; o.textContent = allLabel; sel.appendChild(o); }
+  items.forEach(([v, t]) => { const o = document.createElement("option"); o.value = v; o.textContent = t; sel.appendChild(o); });
+}
+function sidoKeys(){ return Object.keys(DATA.tree); }
+function sggKeys(sido){ return Object.entries(DATA.tree[sido]).map(([k,v]) => [k, v.name]); }
+
+function segs(counts, total){
+  return counts.map((c, i) => {
+    const p = total ? c / total * 100 : 0;
+    const label = p >= 4 ? p.toFixed(1) + "%" : "";
+    const w = KEY.has(i) ? "700" : "400";
+    return `<div class="seg" style="width:${p.toFixed(2)}%;background:${COLORS[i]};font-weight:${w};color:${i>=4&&i<=6||i===1?"#fff":"#222"}" title="${DATA.groups[i]} ${p.toFixed(2)}%">${label}</div>`;
+  }).join("");
+}
+function bar(name, total, groupCounts, sub){
+  return `<div class="row"><div class="name">${name}<div class="sub">${sub}</div></div><div class="bar">${segs(groupCounts, total)}</div></div>`;
+}
+function legend(){
+  document.getElementById("legend").innerHTML = DATA.groups.map((g,i) =>
+    `<span class="lg"><i style="background:${COLORS[i]}"></i>${g}${KEY.has(i)?" ★":""}</span>`).join("");
+}
+function render(){
+  const sido = sidoSel.value, sgg = sggSel.value, emd = emdSel.value;
+  const bars = document.getElementById("bars");
+  if (sgg === "__all__") {
+    // 시군구 전체: 시군구별 합계 막대
+    const rows = Object.entries(DATA.tree[sido]).map(([code, v]) => {
+      const tot = v.dongs.reduce((s,d)=>s+d[1],0);
+      const gc = DATA.groups.map((_,i)=>v.dongs.reduce((s,d)=>s+d[2+i],0));
+      return [v.name, tot, gc];
+    }).sort((a,b)=>b[1]-a[1]);
+    const sumTot = rows.reduce((s,r)=>s+r[1],0);
+    document.getElementById("sum").textContent = `${sido} 총인구 ${fmt(sumTot)}명 · 시군구 ${rows.length}곳`;
+    bars.innerHTML = rows.map(([n,t,gc]) => bar(n, t, gc, fmt(t)+"명")).join("");
+    return;
+  }
+  const g = DATA.tree[sido][sgg];
+  if (emd === "__all__") {
+    const tot = g.dongs.reduce((s,d)=>s+d[1],0);
+    const gc = DATA.groups.map((_,i)=>g.dongs.reduce((s,d)=>s+d[2+i],0));
+    document.getElementById("sum").textContent = `${sido} ${g.name} 총인구 ${fmt(tot)}명 · 읍면동 ${g.dongs.length}곳`;
+    bars.innerHTML = bar(g.name, tot, gc, fmt(tot)+"명");
+    return;
+  }
+  const d = g.dongs.find(x => x[0] === emd);
+  const tot = d[1], gc = d.slice(2);
+  document.getElementById("sum").textContent = `${sido} ${g.name} ${d[0]} 총인구 ${fmt(tot)}명`;
+  bars.innerHTML = bar(d[0], tot, gc, fmt(tot)+"명");
+}
+function onSido(){
+  fill(sggSel, sggKeys(sidoSel.value), "전체");
+  sggSel.value = "__all__"; onSgg();
+}
+function onSgg(){
+  if (sggSel.value === "__all__") { fill(emdSel, [], null); emdSel.style.display = "none"; }
+  else {
+    emdSel.style.display = "";
+    const g = DATA.tree[sidoSel.value][sggSel.value];
+    fill(emdSel, g.dongs.map(d => [d[0], d[0]]), "전체");
+    emdSel.value = "__all__";
+  }
+  render();
+}
+fill(sidoSel, sidoKeys().map(s => [s, s]));
+sidoSel.addEventListener("change", onSido);
+sggSel.addEventListener("change", onSgg);
+emdSel.addEventListener("change", render);
+legend();
+onSido();
+</script>
+</body></html>
