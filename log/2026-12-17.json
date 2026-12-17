@@ -2,7 +2,7 @@
   "schema": "journal_day/1",
   "version": "v 20260907-2000",
   "date": "2026-12-17",
-  "generated_at": "2026-12-17T14:09:56+09:00",
+  "generated_at": "2026-12-17T21:41:11+09:00",
   "brief": [
     {
       "k": "레짐",
@@ -10,7 +10,7 @@
     },
     {
       "k": "바뀐 것",
-      "t": "미 비농업고용 증감 -6 천명(-104.2%) · VIX 23.77 pt(-6.4%) · SOX 반도체 9,370 pt(+5.4%) · 투자자예탁금 87.7 조원(-2.8%)"
+      "t": "미 비농업고용 증감 -6 천명(-104.2%) · VIX 21.93 pt(-13.7%) · SOX 반도체 9,370 pt(+5.4%) · 유가 WTI 79.87 $(+4.5%)"
     },
     {
       "k": "오늘 발표",
@@ -18,7 +18,7 @@
     },
     {
       "k": "산업·종목",
-      "t": "DART 65건(수주·공급계약 11) · 토론실 근거글 +0(적중 0)"
+      "t": "DART 77건(수주·공급계약 13) · 토론실 근거글 +0(적중 0)"
     },
     {
       "k": "미입력",
@@ -36,9 +36,9 @@
     {
       "key": "credit_spread",
       "label": "신용 스프레드",
-      "value": "없음",
-      "sub": "— · ",
-      "tone": "green"
+      "value": "0.69%p",
+      "sub": "주의 · 2026-12-17",
+      "tone": "yellow"
     },
     {
       "key": "kospi",
@@ -73,15 +73,15 @@
     {
       "id": "vix",
       "name": "VIX",
-      "value": 23.77,
+      "value": 21.93,
       "unit": "pt",
       "prev": 25.4,
-      "delta": -1.63,
-      "delta_text": "-6.4%",
+      "delta": -3.47,
+      "delta_text": "-13.7%",
       "judge": "주의",
-      "as_of": "2026-12-16",
+      "as_of": "2026-12-17",
       "cycle": "D",
-      "score": 6.417322834645665,
+      "score": 13.661417322834643,
       "group": "us"
     },
     {
@@ -97,6 +97,20 @@
       "cycle": "D",
       "score": 5.44502856777086,
       "group": "us"
+    },
+    {
+      "id": "wti",
+      "name": "유가 WTI",
+      "value": 79.87,
+      "unit": "$",
+      "prev": 76.44,
+      "delta": 3.43,
+      "delta_text": "+4.5%",
+      "judge": "",
+      "as_of": "2026-12-17",
+      "cycle": "D",
+      "score": 4.487179487179496,
+      "group": "world"
     },
     {
       "id": "kr_deposit",
@@ -127,34 +141,6 @@
       "group": "world"
     },
     {
-      "id": "wti",
-      "name": "유가 WTI",
-      "value": 78.34,
-      "unit": "$",
-      "prev": 76.44,
-      "delta": 1.9,
-      "delta_text": "+2.5%",
-      "judge": "",
-      "as_of": "2026-12-16",
-      "cycle": "D",
-      "score": 2.485609628466779,
-      "group": "world"
-    },
-    {
-      "id": "copper",
-      "name": "구리",
-      "value": 5.2225,
-      "unit": "$/lb",
-      "prev": 5.3535,
-      "delta": -0.131,
-      "delta_text": "-2.4%",
-      "judge": "",
-      "as_of": "2026-12-16",
-      "cycle": "D",
-      "score": 2.446997291491552,
-      "group": "world"
-    },
-    {
       "id": "kr_export_yoy",
       "name": "수출금액지수 전년비",
       "value": 105.62,
@@ -167,6 +153,20 @@
       "cycle": "M",
       "score": 2.239999999999995,
       "group": "kr"
+    },
+    {
+      "id": "copper",
+      "name": "구리",
+      "value": 5.4615,
+      "unit": "$/lb",
+      "prev": 5.3535,
+      "delta": 0.108,
+      "delta_text": "+2.0%",
+      "judge": "",
+      "as_of": "2026-12-17",
+      "cycle": "D",
+      "score": 2.0173718128327196,
+      "group": "world"
     }
   ],
   "releases": {
@@ -312,15 +312,15 @@
         {
           "id": "vix",
           "name": "VIX",
-          "value": 23.77,
+          "value": 21.93,
           "unit": "pt",
           "prev": 25.4,
-          "delta": -1.63,
-          "delta_text": "-6.4%",
+          "delta": -3.47,
+          "delta_text": "-13.7%",
           "judge": "주의",
-          "as_of": "2026-12-16",
+          "as_of": "2026-12-17",
           "cycle": "D",
-          "score": 6.417322834645665,
+          "score": 13.661417322834643,
           "group": "us"
         },
         {
@@ -336,6 +336,20 @@
           "cycle": "D",
           "score": 5.44502856777086,
           "group": "us"
+        },
+        {
+          "id": "wti",
+          "name": "유가 WTI",
+          "value": 79.87,
+          "unit": "$",
+          "prev": 76.44,
+          "delta": 3.43,
+          "delta_text": "+4.5%",
+          "judge": "",
+          "as_of": "2026-12-17",
+          "cycle": "D",
+          "score": 4.487179487179496,
+          "group": "world"
         },
         {
           "id": "kr_deposit",
@@ -366,34 +380,6 @@
           "group": "world"
         },
         {
-          "id": "wti",
-          "name": "유가 WTI",
-          "value": 78.34,
-          "unit": "$",
-          "prev": 76.44,
-          "delta": 1.9,
-          "delta_text": "+2.5%",
-          "judge": "",
-          "as_of": "2026-12-16",
-          "cycle": "D",
-          "score": 2.485609628466779,
-          "group": "world"
-        },
-        {
-          "id": "copper",
-          "name": "구리",
-          "value": 5.2225,
-          "unit": "$/lb",
-          "prev": 5.3535,
-          "delta": -0.131,
-          "delta_text": "-2.4%",
-          "judge": "",
-          "as_of": "2026-12-16",
-          "cycle": "D",
-          "score": 2.446997291491552,
-          "group": "world"
-        },
-        {
           "id": "kr_export_yoy",
           "name": "수출금액지수 전년비",
           "value": 105.62,
@@ -406,24 +392,38 @@
           "cycle": "M",
           "score": 2.239999999999995,
           "group": "kr"
+        },
+        {
+          "id": "copper",
+          "name": "구리",
+          "value": 5.4615,
+          "unit": "$/lb",
+          "prev": 5.3535,
+          "delta": 0.108,
+          "delta_text": "+2.0%",
+          "judge": "",
+          "as_of": "2026-12-17",
+          "cycle": "D",
+          "score": 2.0173718128327196,
+          "group": "world"
         }
       ]
     },
     {
       "id": "2026-12-17/auto/flow",
-      "time": "12:29",
+      "time": "19:21",
       "who": "auto",
       "kind": "flow",
-      "title": "공시·토론실 — 근거글 +0, 수주·공급계약 11",
+      "title": "공시·토론실 — 근거글 +0, 수주·공급계약 13",
       "text": "새 근거글 없음"
     },
     {
       "id": "2026-12-17/auto/macro",
-      "time": "14:08",
+      "time": "21:39",
       "who": "auto",
       "kind": "macro",
-      "title": "지표 갱신 — 32/34 수집",
-      "text": "실패: 회사채 AA- 3년, 신용 스프레드 AA-−국고3년"
+      "title": "지표 갱신 — 34/34 수집",
+      "text": "전부 정상"
     }
   ],
   "_정직": "자동 초안. 달님 기록(결론·헤드라인·시나리오·보고서 판정·종목 판단)은 Firestore invest_journal/<date>, invest_records 에 있음"
