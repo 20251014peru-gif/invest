@@ -1,8 +1,8 @@
 {
   "schema": "macro_extra/1",
   "version": "2026-09-30",
-  "collected_at": "2026-12-19T04:37:21+09:00",
-  "ok": 8,
+  "collected_at": "2026-12-19T08:29:03+09:00",
+  "ok": 5,
   "total": 8,
   "items": [
     {
@@ -21,14 +21,14 @@
       "source": "fred",
       "symbol": "CPILFESL",
       "access_status": "D",
-      "value": 2.927,
-      "prev": 2.566,
-      "change": 0.361,
-      "as_of": "2026-11-01",
-      "collected_at": "2026-12-19T04:36:10+09:00",
-      "age_days": 48,
-      "freshness": "stale",
-      "error": ""
+      "value": null,
+      "prev": null,
+      "change": null,
+      "as_of": "",
+      "collected_at": "2026-12-19T08:27:52+09:00",
+      "age_days": null,
+      "freshness": "unknown",
+      "error": "HTTPError: HTTP Error 403: Forbidden"
     },
     {
       "id": "initial_claims",
@@ -49,7 +49,7 @@
       "prev": 195000.0,
       "change": -14000.0,
       "as_of": "2026-12-12",
-      "collected_at": "2026-12-19T04:36:21+09:00",
+      "collected_at": "2026-12-19T08:28:02+09:00",
       "age_days": 7,
       "freshness": "available",
       "error": "",
@@ -76,7 +76,7 @@
       "prev": 0.287,
       "change": -0.281,
       "as_of": "2026-11-01",
-      "collected_at": "2026-12-19T04:36:29+09:00",
+      "collected_at": "2026-12-19T08:28:11+09:00",
       "age_days": 48,
       "freshness": "stale",
       "error": ""
@@ -100,7 +100,7 @@
       "prev": 1.831,
       "change": 0.01,
       "as_of": "2026-11-01",
-      "collected_at": "2026-12-19T04:36:37+09:00",
+      "collected_at": "2026-12-19T08:28:20+09:00",
       "age_days": 48,
       "freshness": "stale",
       "error": ""
@@ -120,12 +120,12 @@
       "source": "fred",
       "symbol": "DGS30",
       "access_status": "D",
-      "value": 5.3,
-      "prev": 5.24,
-      "change": 0.05999999999999961,
-      "as_of": "2026-12-16",
-      "collected_at": "2026-12-19T04:36:45+09:00",
-      "age_days": 3,
+      "value": 5.38,
+      "prev": 5.3,
+      "change": 0.08000000000000007,
+      "as_of": "2026-12-17",
+      "collected_at": "2026-12-19T08:28:28+09:00",
+      "age_days": 2,
       "freshness": "available",
       "error": ""
     },
@@ -148,7 +148,7 @@
       "prev": 3.89,
       "change": -0.18000000000000016,
       "as_of": "2026-12-17",
-      "collected_at": "2026-12-19T04:36:55+09:00",
+      "collected_at": "2026-12-19T08:28:36+09:00",
       "age_days": 2,
       "freshness": "available",
       "error": ""
@@ -168,14 +168,14 @@
       "source": "fred",
       "symbol": "BAMLH0A3HYC",
       "access_status": "D",
-      "value": 13.54,
-      "prev": 13.7,
-      "change": -0.16000000000000014,
-      "as_of": "2026-12-17",
-      "collected_at": "2026-12-19T04:37:03+09:00",
-      "age_days": 2,
-      "freshness": "available",
-      "error": ""
+      "value": null,
+      "prev": null,
+      "change": null,
+      "as_of": "",
+      "collected_at": "2026-12-19T08:28:46+09:00",
+      "age_days": null,
+      "freshness": "unknown",
+      "error": "HTTPError: HTTP Error 403: Forbidden"
     },
     {
       "id": "sofr",
@@ -192,15 +192,19 @@
       "source": "fred",
       "symbol": "SOFR",
       "access_status": "D",
-      "value": 4.17,
-      "prev": 4.18,
-      "change": -0.009999999999999787,
-      "as_of": "2026-12-17",
-      "collected_at": "2026-12-19T04:37:11+09:00",
-      "age_days": 2,
-      "freshness": "available",
-      "error": ""
+      "value": null,
+      "prev": null,
+      "change": null,
+      "as_of": "",
+      "collected_at": "2026-12-19T08:28:55+09:00",
+      "age_days": null,
+      "freshness": "unknown",
+      "error": "HTTPError: HTTP Error 403: Forbidden"
     }
   ],
-  "errors": []
+  "errors": [
+    "core_cpi_yoy: HTTPError: HTTP Error 403: Forbidden",
+    "us_ccc_oas: HTTPError: HTTP Error 403: Forbidden",
+    "sofr: HTTPError: HTTP Error 403: Forbidden"
+  ]
 }
