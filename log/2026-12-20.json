@@ -2,7 +2,7 @@
   "schema": "journal_day/1",
   "version": "v 20260907-2000",
   "date": "2026-12-20",
-  "generated_at": "2026-12-20T00:47:20+09:00",
+  "generated_at": "2026-12-20T04:40:09+09:00",
   "brief": [
     {
       "k": "레짐",
@@ -10,7 +10,7 @@
     },
     {
       "k": "바뀐 것",
-      "t": "미 비농업고용 증감 -6 천명(-104.2%) · 투자자예탁금 87.7 조원(-2.8%) · 수출금액지수 전년비 105.62%(-2.24%p) · 미 M2 23,533 십억$(+0.5%)"
+      "t": "투자자예탁금 87.7 조원(-2.8%) · 수출금액지수 전년비 105.62%(-2.24%p) · 선행지수순환변동치 103.7 pt(-0.4%) · 한은 기준금리 3.25%(+0.25%p)"
     },
     {
       "k": "오늘 발표",
@@ -57,20 +57,6 @@
   ],
   "changed": [
     {
-      "id": "payems_chg",
-      "name": "미 비농업고용 증감",
-      "value": -6.0,
-      "unit": "천명",
-      "prev": 144.0,
-      "delta": -150.0,
-      "delta_text": "-104.2%",
-      "judge": "수축",
-      "as_of": "2026-11-01",
-      "cycle": "M",
-      "score": 104.16666666666667,
-      "group": "us"
-    },
-    {
       "id": "kr_deposit",
       "name": "투자자예탁금",
       "value": 87.7,
@@ -97,20 +83,6 @@
       "cycle": "M",
       "score": 2.239999999999995,
       "group": "kr"
-    },
-    {
-      "id": "m2",
-      "name": "미 M2",
-      "value": 23532.8,
-      "unit": "십억$",
-      "prev": 23414.3,
-      "delta": 118.5,
-      "delta_text": "+0.5%",
-      "judge": "",
-      "as_of": "2026-10-01",
-      "cycle": "M",
-      "score": 0.5061009724826282,
-      "group": "us"
     },
     {
       "id": "kr_lead",
@@ -141,20 +113,6 @@
       "group": "kr"
     },
     {
-      "id": "core_pce_yoy",
-      "name": "미국 근원 PCE 전년비",
-      "value": 3.26,
-      "unit": "%",
-      "prev": 3.14,
-      "delta": 0.12,
-      "delta_text": "+0.12%p",
-      "judge": "부담",
-      "as_of": "2026-10-01",
-      "cycle": "M",
-      "score": 0.11999999999999966,
-      "group": "us"
-    },
-    {
       "id": "unrate",
       "name": "미 실업률",
       "value": 4.0,
@@ -166,6 +124,34 @@
       "as_of": "2026-11-01",
       "cycle": "M",
       "score": 0.09999999999999964,
+      "group": "us"
+    },
+    {
+      "id": "kr_cpi_yoy",
+      "name": "한국 CPI 전년비",
+      "value": 2.73,
+      "unit": "%",
+      "prev": 2.82,
+      "delta": -0.09,
+      "delta_text": "-0.09%p",
+      "judge": "중립",
+      "as_of": "2026-11",
+      "cycle": "M",
+      "score": 0.08999999999999986,
+      "group": "kr"
+    },
+    {
+      "id": "cpi_yoy",
+      "name": "미국 CPI 전년비",
+      "value": 3.73,
+      "unit": "%",
+      "prev": 3.72,
+      "delta": 0.01,
+      "delta_text": "+0.01%p",
+      "judge": "부담",
+      "as_of": "2026-11-01",
+      "cycle": "M",
+      "score": 0.009999999999999787,
       "group": "us"
     }
   ],
@@ -293,22 +279,8 @@
       "time": "08:00",
       "who": "auto",
       "kind": "brief",
-      "title": "아침 초안 — 바뀐 지표 8개",
+      "title": "아침 초안 — 바뀐 지표 7개",
       "items": [
-        {
-          "id": "payems_chg",
-          "name": "미 비농업고용 증감",
-          "value": -6.0,
-          "unit": "천명",
-          "prev": 144.0,
-          "delta": -150.0,
-          "delta_text": "-104.2%",
-          "judge": "수축",
-          "as_of": "2026-11-01",
-          "cycle": "M",
-          "score": 104.16666666666667,
-          "group": "us"
-        },
         {
           "id": "kr_deposit",
           "name": "투자자예탁금",
@@ -336,20 +308,6 @@
           "cycle": "M",
           "score": 2.239999999999995,
           "group": "kr"
-        },
-        {
-          "id": "m2",
-          "name": "미 M2",
-          "value": 23532.8,
-          "unit": "십억$",
-          "prev": 23414.3,
-          "delta": 118.5,
-          "delta_text": "+0.5%",
-          "judge": "",
-          "as_of": "2026-10-01",
-          "cycle": "M",
-          "score": 0.5061009724826282,
-          "group": "us"
         },
         {
           "id": "kr_lead",
@@ -380,20 +338,6 @@
           "group": "kr"
         },
         {
-          "id": "core_pce_yoy",
-          "name": "미국 근원 PCE 전년비",
-          "value": 3.26,
-          "unit": "%",
-          "prev": 3.14,
-          "delta": 0.12,
-          "delta_text": "+0.12%p",
-          "judge": "부담",
-          "as_of": "2026-10-01",
-          "cycle": "M",
-          "score": 0.11999999999999966,
-          "group": "us"
-        },
-        {
           "id": "unrate",
           "name": "미 실업률",
           "value": 4.0,
@@ -405,6 +349,34 @@
           "as_of": "2026-11-01",
           "cycle": "M",
           "score": 0.09999999999999964,
+          "group": "us"
+        },
+        {
+          "id": "kr_cpi_yoy",
+          "name": "한국 CPI 전년비",
+          "value": 2.73,
+          "unit": "%",
+          "prev": 2.82,
+          "delta": -0.09,
+          "delta_text": "-0.09%p",
+          "judge": "중립",
+          "as_of": "2026-11",
+          "cycle": "M",
+          "score": 0.08999999999999986,
+          "group": "kr"
+        },
+        {
+          "id": "cpi_yoy",
+          "name": "미국 CPI 전년비",
+          "value": 3.73,
+          "unit": "%",
+          "prev": 3.72,
+          "delta": 0.01,
+          "delta_text": "+0.01%p",
+          "judge": "부담",
+          "as_of": "2026-11-01",
+          "cycle": "M",
+          "score": 0.009999999999999787,
           "group": "us"
         }
       ]
@@ -419,11 +391,11 @@
     },
     {
       "id": "2026-12-20/auto/macro",
-      "time": "00:45",
+      "time": "04:38",
       "who": "auto",
       "kind": "macro",
-      "title": "지표 갱신 — 29/33 수집",
-      "text": "실패: 미 10년물, 미국 CPI 전년비, 연준 자산, 미 시간당 임금 전년비"
+      "title": "지표 갱신 — 25/33 수집",
+      "text": "실패: 미 10년물, 미 2년물, 연준 실효금리 FFR, 미국 근원 PCE 전년비, 미 M2, 연준 자산, 미 비농업고용 증감, 미 시간당 임금 전년비"
     }
   ],
   "_정직": "자동 초안. 달님 기록(결론·헤드라인·시나리오·보고서 판정·종목 판단)은 Firestore invest_journal/<date>, invest_records 에 있음"
