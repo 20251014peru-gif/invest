@@ -1,7 +1,7 @@
 {
   "schema": "status/1",
   "_설명": "워크플로가 쓰는 파일. jobs[] 한 줄 = 작업 하나. status: ok | fail | stale | stopped. due 가 지나면 앱이 '늦음' 경고. 시각은 KST(+09:00) ISO.",
-  "updated": "2026-12-20T04:48:35+09:00",
+  "updated": "2026-12-20T07:54:39+09:00",
   "jobs": [
     {
       "id": "hub",
@@ -36,50 +36,6 @@
       "note": "훑음 34종목 · 새 글 0 · 근거글 +0(누적 0) · 적중 0"
     },
     {
-      "id": "macro",
-      "name": "매크로 수집",
-      "status": "ok",
-      "ran": "2026-12-20T04:38:39+09:00",
-      "due": "2026-12-21T10:38:39+09:00",
-      "cause": "us10y: HTTPError: HTTP Error 403: Forbidden; us2y: HTTPError: HTTP Error 403: Forbidden; fedfunds: HTTPError: HTTP Error 403: Forbidden; core_pce_yoy: HTTPError: HTTP Error 403: Forbidden; m2: HTTPError: HTTP Error 403: Forbidden; fed_bs: HTTPError: HTTP Error 403: Forbidden; payems_chg: HTTPError: ",
-      "fix": "출처 주소·심볼(data/indicators.json) 확인. 전부 실패면 FRED/Yahoo 접속 문제",
-      "link": "regime-lite-v1.html",
-      "note": "25/33 지표"
-    },
-    {
-      "id": "regime",
-      "name": "레짐 판정",
-      "status": "ok",
-      "ran": "2026-12-20T04:39:49+09:00",
-      "due": "2026-12-21T10:39:49+09:00",
-      "cause": "",
-      "fix": "",
-      "link": "regime-lite-v1.html",
-      "note": "성장 혼조(확인) · 물가 높음·올라오는 중(확인) · 유동성 긴축적(확인) → 4분면 보류"
-    },
-    {
-      "id": "calendar",
-      "name": "발표 달력",
-      "status": "stale",
-      "ran": "2026-12-20T04:39:49+09:00",
-      "due": "2026-12-21T10:39:49+09:00",
-      "cause": "미입력 관세청 1~20일 수출 2026-11, 한국은행 경제전망 2026Q4, 중국 NBS 제조업 PMI 2026-11",
-      "fix": "manual.html 보고서 탭에서 입력",
-      "link": "manual.html#reports",
-      "note": "오늘 0건 · 14일 내 7건 · 미입력 5건"
-    },
-    {
-      "id": "kr_investor",
-      "name": "외국인 수급",
-      "status": "fail",
-      "ran": "2026-12-20T04:39:59+09:00",
-      "due": "2026-10-09T06:00:00+09:00",
-      "cause": "KeyError: '거래대금'",
-      "fix": "Actions 로그와 KRX_ID·KRX_PW Secrets 확인. 막히면 수동 입력으로 대체",
-      "link": "",
-      "note": "기준일 2026-10-07"
-    },
-    {
       "id": "dart",
       "name": "공시 수집",
       "status": "ok",
@@ -89,6 +45,50 @@
       "fix": "",
       "link": "events.html",
       "note": "85건(7일, 55쪽) · 신규 Event 0 · 중대성갱신 0 · push 0"
+    },
+    {
+      "id": "macro",
+      "name": "매크로 수집",
+      "status": "ok",
+      "ran": "2026-12-20T07:53:18+09:00",
+      "due": "2026-12-21T13:53:18+09:00",
+      "cause": "us10y: HTTPError: HTTP Error 403: Forbidden; us2y: HTTPError: HTTP Error 403: Forbidden; fedfunds: HTTPError: HTTP Error 403: Forbidden; cpi_yoy: HTTPError: HTTP Error 403: Forbidden; core_pce_yoy: HTTPError: HTTP Error 403: Forbidden; m2: HTTPError: HTTP Error 403: Forbidden; fed_bs: HTTPError: HTT",
+      "fix": "출처 주소·심볼(data/indicators.json) 확인. 전부 실패면 FRED/Yahoo 접속 문제",
+      "link": "regime-lite-v1.html",
+      "note": "23/33 지표"
+    },
+    {
+      "id": "regime",
+      "name": "레짐 판정",
+      "status": "ok",
+      "ran": "2026-12-20T07:54:30+09:00",
+      "due": "2026-12-21T13:54:30+09:00",
+      "cause": "",
+      "fix": "",
+      "link": "regime-lite-v1.html",
+      "note": "성장 혼조(확인) · 물가 중립(확인) · 유동성 긴축적(확인) → 4분면 보류"
+    },
+    {
+      "id": "calendar",
+      "name": "발표 달력",
+      "status": "stale",
+      "ran": "2026-12-20T07:54:30+09:00",
+      "due": "2026-12-21T13:54:30+09:00",
+      "cause": "미입력 관세청 1~20일 수출 2026-11, 한국은행 경제전망 2026Q4, 중국 NBS 제조업 PMI 2026-11",
+      "fix": "manual.html 보고서 탭에서 입력",
+      "link": "manual.html#reports",
+      "note": "오늘 0건 · 14일 내 7건 · 미입력 5건"
+    },
+    {
+      "id": "kr_investor",
+      "name": "외국인 수급",
+      "status": "fail",
+      "ran": "2026-12-20T07:54:39+09:00",
+      "due": "2026-10-09T06:00:00+09:00",
+      "cause": "KeyError: '거래대금'",
+      "fix": "Actions 로그와 KRX_ID·KRX_PW Secrets 확인. 막히면 수동 입력으로 대체",
+      "link": "",
+      "note": "기준일 2026-10-07"
     }
   ]
 }
