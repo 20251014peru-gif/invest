@@ -2,7 +2,7 @@
   "schema": "journal_day/1",
   "version": "v 20260907-2000",
   "date": "2026-12-20",
-  "generated_at": "2026-12-20T10:47:17+09:00",
+  "generated_at": "2026-12-20T16:48:04+09:00",
   "brief": [
     {
       "k": "레짐",
@@ -10,7 +10,7 @@
     },
     {
       "k": "바뀐 것",
-      "t": "투자자예탁금 87.7 조원(-2.8%) · 수출금액지수 전년비 105.62%(-2.24%p) · 선행지수순환변동치 103.7 pt(-0.4%) · 한은 기준금리 3.25%(+0.25%p)"
+      "t": "투자자예탁금 87.7 조원(-2.8%) · 수출금액지수 전년비 105.62%(-2.24%p) · 구리 5.45 $/lb(+1.2%) · 유가 WTI 80.69 $(-0.7%)"
     },
     {
       "k": "오늘 발표",
@@ -50,8 +50,8 @@
     {
       "key": "us10y",
       "label": "미 10년물",
-      "value": "없음",
-      "sub": "— · ",
+      "value": "4.99%",
+      "sub": "부담 · 2026-12-17",
       "tone": "green"
     }
   ],
@@ -85,6 +85,48 @@
       "group": "kr"
     },
     {
+      "id": "copper",
+      "name": "구리",
+      "value": 5.45,
+      "unit": "$/lb",
+      "prev": 5.383,
+      "delta": 0.067,
+      "delta_text": "+1.2%",
+      "judge": "",
+      "as_of": "2026-12-18",
+      "cycle": "D",
+      "score": 1.244659112019323,
+      "group": "world"
+    },
+    {
+      "id": "wti",
+      "name": "유가 WTI",
+      "value": 80.69,
+      "unit": "$",
+      "prev": 81.25,
+      "delta": -0.56,
+      "delta_text": "-0.7%",
+      "judge": "",
+      "as_of": "2026-12-18",
+      "cycle": "D",
+      "score": 0.689230769230772,
+      "group": "world"
+    },
+    {
+      "id": "m2",
+      "name": "미 M2",
+      "value": 23532.8,
+      "unit": "십억$",
+      "prev": 23414.3,
+      "delta": 118.5,
+      "delta_text": "+0.5%",
+      "judge": "",
+      "as_of": "2026-10-01",
+      "cycle": "M",
+      "score": 0.5061009724826282,
+      "group": "us"
+    },
+    {
       "id": "kr_lead",
       "name": "선행지수순환변동치",
       "value": 103.7,
@@ -113,31 +155,17 @@
       "group": "kr"
     },
     {
-      "id": "kr_cpi_yoy",
-      "name": "한국 CPI 전년비",
-      "value": 2.73,
+      "id": "core_pce_yoy",
+      "name": "미국 근원 PCE 전년비",
+      "value": 3.26,
       "unit": "%",
-      "prev": 2.82,
-      "delta": -0.09,
-      "delta_text": "-0.09%p",
-      "judge": "중립",
-      "as_of": "2026-11",
-      "cycle": "M",
-      "score": 0.08999999999999986,
-      "group": "kr"
-    },
-    {
-      "id": "cpi_yoy",
-      "name": "미국 CPI 전년비",
-      "value": 3.73,
-      "unit": "%",
-      "prev": 3.72,
-      "delta": 0.01,
-      "delta_text": "+0.01%p",
+      "prev": 3.14,
+      "delta": 0.12,
+      "delta_text": "+0.12%p",
       "judge": "부담",
-      "as_of": "2026-11-01",
+      "as_of": "2026-10-01",
       "cycle": "M",
-      "score": 0.009999999999999787,
+      "score": 0.11999999999999966,
       "group": "us"
     }
   ],
@@ -265,7 +293,7 @@
       "time": "08:00",
       "who": "auto",
       "kind": "brief",
-      "title": "아침 초안 — 바뀐 지표 6개",
+      "title": "아침 초안 — 바뀐 지표 8개",
       "items": [
         {
           "id": "kr_deposit",
@@ -296,6 +324,48 @@
           "group": "kr"
         },
         {
+          "id": "copper",
+          "name": "구리",
+          "value": 5.45,
+          "unit": "$/lb",
+          "prev": 5.383,
+          "delta": 0.067,
+          "delta_text": "+1.2%",
+          "judge": "",
+          "as_of": "2026-12-18",
+          "cycle": "D",
+          "score": 1.244659112019323,
+          "group": "world"
+        },
+        {
+          "id": "wti",
+          "name": "유가 WTI",
+          "value": 80.69,
+          "unit": "$",
+          "prev": 81.25,
+          "delta": -0.56,
+          "delta_text": "-0.7%",
+          "judge": "",
+          "as_of": "2026-12-18",
+          "cycle": "D",
+          "score": 0.689230769230772,
+          "group": "world"
+        },
+        {
+          "id": "m2",
+          "name": "미 M2",
+          "value": 23532.8,
+          "unit": "십억$",
+          "prev": 23414.3,
+          "delta": 118.5,
+          "delta_text": "+0.5%",
+          "judge": "",
+          "as_of": "2026-10-01",
+          "cycle": "M",
+          "score": 0.5061009724826282,
+          "group": "us"
+        },
+        {
           "id": "kr_lead",
           "name": "선행지수순환변동치",
           "value": 103.7,
@@ -324,38 +394,24 @@
           "group": "kr"
         },
         {
-          "id": "kr_cpi_yoy",
-          "name": "한국 CPI 전년비",
-          "value": 2.73,
+          "id": "core_pce_yoy",
+          "name": "미국 근원 PCE 전년비",
+          "value": 3.26,
           "unit": "%",
-          "prev": 2.82,
-          "delta": -0.09,
-          "delta_text": "-0.09%p",
-          "judge": "중립",
-          "as_of": "2026-11",
-          "cycle": "M",
-          "score": 0.08999999999999986,
-          "group": "kr"
-        },
-        {
-          "id": "cpi_yoy",
-          "name": "미국 CPI 전년비",
-          "value": 3.73,
-          "unit": "%",
-          "prev": 3.72,
-          "delta": 0.01,
-          "delta_text": "+0.01%p",
+          "prev": 3.14,
+          "delta": 0.12,
+          "delta_text": "+0.12%p",
           "judge": "부담",
-          "as_of": "2026-11-01",
+          "as_of": "2026-10-01",
           "cycle": "M",
-          "score": 0.009999999999999787,
+          "score": 0.11999999999999966,
           "group": "us"
         }
       ]
     },
     {
       "id": "2026-12-20/auto/flow",
-      "time": "00:02",
+      "time": "11:18",
       "who": "auto",
       "kind": "flow",
       "title": "공시·토론실 — 근거글 +0, 수주·공급계약 19",
@@ -363,11 +419,11 @@
     },
     {
       "id": "2026-12-20/auto/macro",
-      "time": "10:45",
+      "time": "16:46",
       "who": "auto",
       "kind": "macro",
-      "title": "지표 갱신 — 24/33 수집",
-      "text": "실패: 미 10년물, 미 2년물, 연준 실효금리 FFR, 미국 근원 PCE 전년비, 미 M2, 연준 자산, 미 비농업고용 증감, 미 실업률, 미 시간당 임금 전년비"
+      "title": "지표 갱신 — 29/34 수집",
+      "text": "실패: 연준 실효금리 FFR, 미국 CPI 전년비, 연준 자산, 미 비농업고용 증감, 미 시간당 임금 전년비"
     }
   ],
   "_정직": "자동 초안. 달님 기록(결론·헤드라인·시나리오·보고서 판정·종목 판단)은 Firestore invest_journal/<date>, invest_records 에 있음"
