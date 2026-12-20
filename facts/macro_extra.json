@@ -1,8 +1,8 @@
 {
   "schema": "macro_extra/1",
   "version": "2026-09-30",
-  "collected_at": "2026-12-20T23:12:52+09:00",
-  "ok": 3,
+  "collected_at": "2026-12-21T04:10:56+09:00",
+  "ok": 1,
   "total": 8,
   "items": [
     {
@@ -25,7 +25,7 @@
       "prev": null,
       "change": null,
       "as_of": "",
-      "collected_at": "2026-12-20T23:11:41+09:00",
+      "collected_at": "2026-12-21T04:09:42+09:00",
       "age_days": null,
       "freshness": "unknown",
       "error": "HTTPError: HTTP Error 403: Forbidden"
@@ -45,17 +45,14 @@
       "source": "fred",
       "symbol": "ICSA",
       "access_status": "D",
-      "value": 181000.0,
-      "prev": 195000.0,
-      "change": -14000.0,
-      "as_of": "2026-12-12",
-      "collected_at": "2026-12-20T23:11:49+09:00",
-      "age_days": 8,
-      "freshness": "available",
-      "error": "",
-      "avg4": 187000.0,
-      "prev_avg4": 192250.0,
-      "avg4_change": -5250.0
+      "value": null,
+      "prev": null,
+      "change": null,
+      "as_of": "",
+      "collected_at": "2026-12-21T04:09:51+09:00",
+      "age_days": null,
+      "freshness": "unknown",
+      "error": "HTTPError: HTTP Error 403: Forbidden"
     },
     {
       "id": "retail_sales_mom",
@@ -76,7 +73,7 @@
       "prev": null,
       "change": null,
       "as_of": "",
-      "collected_at": "2026-12-20T23:11:58+09:00",
+      "collected_at": "2026-12-21T04:10:01+09:00",
       "age_days": null,
       "freshness": "unknown",
       "error": "HTTPError: HTTP Error 403: Forbidden"
@@ -96,14 +93,14 @@
       "source": "fred",
       "symbol": "INDPRO",
       "access_status": "D",
-      "value": null,
-      "prev": null,
-      "change": null,
-      "as_of": "",
-      "collected_at": "2026-12-20T23:12:06+09:00",
-      "age_days": null,
-      "freshness": "unknown",
-      "error": "HTTPError: HTTP Error 403: Forbidden"
+      "value": 1.841,
+      "prev": 1.831,
+      "change": 0.01,
+      "as_of": "2026-11-01",
+      "collected_at": "2026-12-21T04:10:12+09:00",
+      "age_days": 50,
+      "freshness": "stale",
+      "error": ""
     },
     {
       "id": "us30y",
@@ -124,7 +121,7 @@
       "prev": null,
       "change": null,
       "as_of": "",
-      "collected_at": "2026-12-20T23:12:16+09:00",
+      "collected_at": "2026-12-21T04:10:21+09:00",
       "age_days": null,
       "freshness": "unknown",
       "error": "HTTPError: HTTP Error 403: Forbidden"
@@ -144,14 +141,14 @@
       "source": "fred",
       "symbol": "BAMLH0A0HYM2",
       "access_status": "D",
-      "value": 3.71,
-      "prev": 3.89,
-      "change": -0.18000000000000016,
-      "as_of": "2026-12-17",
-      "collected_at": "2026-12-20T23:12:24+09:00",
-      "age_days": 3,
-      "freshness": "available",
-      "error": ""
+      "value": null,
+      "prev": null,
+      "change": null,
+      "as_of": "",
+      "collected_at": "2026-12-21T04:10:31+09:00",
+      "age_days": null,
+      "freshness": "unknown",
+      "error": "HTTPError: HTTP Error 403: Forbidden"
     },
     {
       "id": "us_ccc_oas",
@@ -172,7 +169,7 @@
       "prev": null,
       "change": null,
       "as_of": "",
-      "collected_at": "2026-12-20T23:12:34+09:00",
+      "collected_at": "2026-12-21T04:10:39+09:00",
       "age_days": null,
       "freshness": "unknown",
       "error": "HTTPError: HTTP Error 403: Forbidden"
@@ -192,21 +189,23 @@
       "source": "fred",
       "symbol": "SOFR",
       "access_status": "D",
-      "value": 4.17,
-      "prev": 4.18,
-      "change": -0.009999999999999787,
-      "as_of": "2026-12-17",
-      "collected_at": "2026-12-20T23:12:43+09:00",
-      "age_days": 3,
-      "freshness": "available",
-      "error": ""
+      "value": null,
+      "prev": null,
+      "change": null,
+      "as_of": "",
+      "collected_at": "2026-12-21T04:10:47+09:00",
+      "age_days": null,
+      "freshness": "unknown",
+      "error": "HTTPError: HTTP Error 403: Forbidden"
     }
   ],
   "errors": [
     "core_cpi_yoy: HTTPError: HTTP Error 403: Forbidden",
+    "initial_claims: HTTPError: HTTP Error 403: Forbidden",
     "retail_sales_mom: HTTPError: HTTP Error 403: Forbidden",
-    "industrial_prod_yoy: HTTPError: HTTP Error 403: Forbidden",
     "us30y: HTTPError: HTTP Error 403: Forbidden",
-    "us_ccc_oas: HTTPError: HTTP Error 403: Forbidden"
+    "us_hy_oas: HTTPError: HTTP Error 403: Forbidden",
+    "us_ccc_oas: HTTPError: HTTP Error 403: Forbidden",
+    "sofr: HTTPError: HTTP Error 403: Forbidden"
   ]
 }
