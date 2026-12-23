@@ -2,7 +2,7 @@
   "schema": "journal_day/1",
   "version": "v 20260907-2000",
   "date": "2026-12-23",
-  "generated_at": "2026-12-23T14:19:18+09:00",
+  "generated_at": "2026-12-23T22:20:59+09:00",
   "brief": [
     {
       "k": "레짐",
@@ -10,7 +10,7 @@
     },
     {
       "k": "바뀐 것",
-      "t": "미 비농업고용 증감 -6 천명(-104.2%) · 투자자예탁금 87.7 조원(-2.8%) · 수출금액지수 전년비 105.62%(-2.24%p) · KOSPI 5,173 pt(-2.2%)"
+      "t": "미 비농업고용 증감 -6 천명(-104.2%) · VIX 17.14 pt(-3.2%) · 투자자예탁금 87.7 조원(-2.8%) · 수출금액지수 전년비 105.62%(-2.24%p)"
     },
     {
       "k": "오늘 발표",
@@ -18,7 +18,7 @@
     },
     {
       "k": "산업·종목",
-      "t": "DART 104건(수주·공급계약 21) · 토론실 근거글 +0(적중 0)"
+      "t": "DART 122건(수주·공급계약 26) · 토론실 근거글 +0(적중 0)"
     },
     {
       "k": "미입력",
@@ -37,7 +37,7 @@
       "key": "credit_spread",
       "label": "신용 스프레드",
       "value": "0.69%p",
-      "sub": "주의 · 2026-12-22",
+      "sub": "주의 · 2026-12-23",
       "tone": "yellow"
     },
     {
@@ -68,6 +68,20 @@
       "as_of": "2026-11-01",
       "cycle": "M",
       "score": 104.16666666666667,
+      "group": "us"
+    },
+    {
+      "id": "vix",
+      "name": "VIX",
+      "value": 17.14,
+      "unit": "pt",
+      "prev": 17.7,
+      "delta": -0.56,
+      "delta_text": "-3.2%",
+      "judge": "중립",
+      "as_of": "2026-12-23",
+      "cycle": "D",
+      "score": 3.1638418079095976,
       "group": "us"
     },
     {
@@ -113,34 +127,6 @@
       "group": "kr"
     },
     {
-      "id": "hsi",
-      "name": "항셍지수",
-      "value": 22688.5391,
-      "unit": "pt",
-      "prev": 22230.6797,
-      "delta": 457.859,
-      "delta_text": "+2.1%",
-      "judge": "강",
-      "as_of": "2026-12-23",
-      "cycle": "D",
-      "score": 2.0595834503431814,
-      "group": "world"
-    },
-    {
-      "id": "vix",
-      "name": "VIX",
-      "value": 17.35,
-      "unit": "pt",
-      "prev": 17.7,
-      "delta": -0.35,
-      "delta_text": "-2.0%",
-      "judge": "중립",
-      "as_of": "2026-12-22",
-      "cycle": "D",
-      "score": 1.9774011299434908,
-      "group": "us"
-    },
-    {
       "id": "kosdaq",
       "name": "KOSDAQ",
       "value": 744.27,
@@ -155,17 +141,31 @@
       "group": "kr"
     },
     {
+      "id": "hsi",
+      "name": "항셍지수",
+      "value": 22593.4902,
+      "unit": "pt",
+      "prev": 22230.6797,
+      "delta": 362.81,
+      "delta_text": "+1.6%",
+      "judge": "강",
+      "as_of": "2026-12-23",
+      "cycle": "D",
+      "score": 1.6320261228899786,
+      "group": "world"
+    },
+    {
       "id": "wti",
       "name": "유가 WTI",
-      "value": 83.72,
+      "value": 81.87,
       "unit": "$",
       "prev": 82.69,
-      "delta": 1.03,
-      "delta_text": "+1.2%",
+      "delta": -0.82,
+      "delta_text": "-1.0%",
       "judge": "",
       "as_of": "2026-12-23",
       "cycle": "D",
-      "score": 1.2456161567299566,
+      "score": 0.9916555810859756,
       "group": "world"
     }
   ],
@@ -322,6 +322,20 @@
           "group": "us"
         },
         {
+          "id": "vix",
+          "name": "VIX",
+          "value": 17.14,
+          "unit": "pt",
+          "prev": 17.7,
+          "delta": -0.56,
+          "delta_text": "-3.2%",
+          "judge": "중립",
+          "as_of": "2026-12-23",
+          "cycle": "D",
+          "score": 3.1638418079095976,
+          "group": "us"
+        },
+        {
           "id": "kr_deposit",
           "name": "투자자예탁금",
           "value": 87.7,
@@ -364,34 +378,6 @@
           "group": "kr"
         },
         {
-          "id": "hsi",
-          "name": "항셍지수",
-          "value": 22688.5391,
-          "unit": "pt",
-          "prev": 22230.6797,
-          "delta": 457.859,
-          "delta_text": "+2.1%",
-          "judge": "강",
-          "as_of": "2026-12-23",
-          "cycle": "D",
-          "score": 2.0595834503431814,
-          "group": "world"
-        },
-        {
-          "id": "vix",
-          "name": "VIX",
-          "value": 17.35,
-          "unit": "pt",
-          "prev": 17.7,
-          "delta": -0.35,
-          "delta_text": "-2.0%",
-          "judge": "중립",
-          "as_of": "2026-12-22",
-          "cycle": "D",
-          "score": 1.9774011299434908,
-          "group": "us"
-        },
-        {
           "id": "kosdaq",
           "name": "KOSDAQ",
           "value": 744.27,
@@ -406,32 +392,46 @@
           "group": "kr"
         },
         {
+          "id": "hsi",
+          "name": "항셍지수",
+          "value": 22593.4902,
+          "unit": "pt",
+          "prev": 22230.6797,
+          "delta": 362.81,
+          "delta_text": "+1.6%",
+          "judge": "강",
+          "as_of": "2026-12-23",
+          "cycle": "D",
+          "score": 1.6320261228899786,
+          "group": "world"
+        },
+        {
           "id": "wti",
           "name": "유가 WTI",
-          "value": 83.72,
+          "value": 81.87,
           "unit": "$",
           "prev": 82.69,
-          "delta": 1.03,
-          "delta_text": "+1.2%",
+          "delta": -0.82,
+          "delta_text": "-1.0%",
           "judge": "",
           "as_of": "2026-12-23",
           "cycle": "D",
-          "score": 1.2456161567299566,
+          "score": 0.9916555810859756,
           "group": "world"
         }
       ]
     },
     {
       "id": "2026-12-23/auto/flow",
-      "time": "12:36",
+      "time": "19:42",
       "who": "auto",
       "kind": "flow",
-      "title": "공시·토론실 — 근거글 +0, 수주·공급계약 21",
+      "title": "공시·토론실 — 근거글 +0, 수주·공급계약 26",
       "text": "새 근거글 없음"
     },
     {
       "id": "2026-12-23/auto/macro",
-      "time": "14:18",
+      "time": "22:20",
       "who": "auto",
       "kind": "macro",
       "title": "지표 갱신 — 34/34 수집",
