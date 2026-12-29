@@ -1,8 +1,8 @@
 {
   "schema": "market_report_feeds/1",
   "version": "2026-10-01.2",
-  "started_at": "2026-12-29T10:37:29+00:00",
-  "completed_at": "2026-12-29T10:37:32+00:00",
+  "started_at": "2026-12-29T18:39:19+00:00",
+  "completed_at": "2026-12-29T18:39:23+00:00",
   "status": "partial",
   "collector_health": "ok",
   "counts": {
@@ -11,8 +11,8 @@
     "blocked": 6,
     "error": 0
   },
-  "run_url": "https://github.com/20251014peru-gif/invest/actions/runs/52502319947",
-  "commit": "8fa7b99c4abb06506751cb24d687035c26116977",
+  "run_url": "https://github.com/20251014peru-gif/invest/actions/runs/52587579757",
+  "commit": "33f3ea07d741e6fe87981c254a6087ac2f2dc427",
   "point_in_time_note": "이번 조회에서 처음 보존한 자료. 과거 08:17 판의 당시 이용 가능 자료로 소급하지 않음.",
   "items": [
     {
@@ -53,7 +53,7 @@
         }
       ],
       "published_at": null,
-      "retrieved_at": "2026-12-29T10:37:30+00:00",
+      "retrieved_at": "2026-12-29T18:39:20+00:00",
       "signal_eligible": false,
       "signal_note": "자료 적격과 매매 판단은 별개. 매매 신호 자동 생성 없음.",
       "error": null,
@@ -63,7 +63,7 @@
       "provider": "nasdaq_eod",
       "series": "COMP",
       "transport": "fred_api_fallback",
-      "request_url_redacted": "https://api.stlouisfed.org/fred/series/observations?series_id=NASDAQCOM&file_type=json&observation_start=2026-11-14",
+      "request_url_redacted": "https://api.stlouisfed.org/fred/series/observations?series_id=NASDAQCOM&file_type=json&observation_start=2026-11-15",
       "recent_observations": [
         {
           "date": "2026-11-16",
@@ -183,17 +183,17 @@
         }
       ],
       "observation_count": 29,
-      "first_proven_available_at": "2026-12-29T10:37:30+00:00",
+      "first_proven_available_at": "2026-12-29T18:39:20+00:00",
       "source_quality": "official_or_official_redistribution",
-      "raw_sha256": "16e8dcfc8bf4412d3866e8a92fa5b55a3da21daed8b4544fce6237b968d3e613",
+      "raw_sha256": "61dd5d79c2c1d632c3b008301a96c93c20684e74a899cfe253052bf962c67c8b",
       "raw_file": "US_COMP_CLOSE.json",
-      "age_calendar_days": 1,
+      "age_calendar_days": 2,
       "freshness_status": "calendar_review_due",
       "source_comparison": {
         "status": "primary_unavailable_using_registered_fred",
         "independent_origin": false
       },
-      "asof": "2026-12-29T10:37:32+00:00",
+      "asof": "2026-12-29T18:39:23+00:00",
       "data_eligible": false,
       "comparison_eligible": false,
       "display_change": null,
@@ -214,17 +214,13 @@
       "price_type": "regular_session_close",
       "source_url": "https://fred.stlouisfed.org/series/SP500",
       "connection_status": "connected",
-      "value": 7430.93,
-      "previous_value": 7378.44,
-      "observation_date": "2026-12-24",
-      "previous_observation_date": "2026-12-23",
-      "change": 0.71139699,
+      "value": 7418.97,
+      "previous_value": 7430.93,
+      "observation_date": "2026-12-28",
+      "previous_observation_date": "2026-12-24",
+      "change": -0.1609489,
       "change_unit": "%",
       "last_five": [
-        {
-          "date": "2026-12-18",
-          "value": 7301.33
-        },
         {
           "date": "2026-12-21",
           "value": 7349.16
@@ -240,10 +236,14 @@
         {
           "date": "2026-12-24",
           "value": 7430.93
+        },
+        {
+          "date": "2026-12-28",
+          "value": 7418.97
         }
       ],
       "published_at": null,
-      "retrieved_at": "2026-12-29T10:37:29+00:00",
+      "retrieved_at": "2026-12-29T18:39:20+00:00",
       "signal_eligible": false,
       "signal_note": "자료 적격과 매매 판단은 별개. 매매 신호 자동 생성 없음.",
       "error": null,
@@ -251,7 +251,7 @@
       "provider": "fred",
       "series": "SP500",
       "transport": "fred_api",
-      "request_url_redacted": "https://api.stlouisfed.org/fred/series/observations?series_id=SP500&file_type=json&observation_start=2026-11-14",
+      "request_url_redacted": "https://api.stlouisfed.org/fred/series/observations?series_id=SP500&file_type=json&observation_start=2026-11-15",
       "recent_observations": [
         {
           "date": "2026-11-16",
@@ -364,16 +364,20 @@
         {
           "date": "2026-12-24",
           "value": 7430.93
+        },
+        {
+          "date": "2026-12-28",
+          "value": 7418.97
         }
       ],
-      "observation_count": 28,
-      "first_proven_available_at": "2026-12-29T10:37:29+00:00",
+      "observation_count": 29,
+      "first_proven_available_at": "2026-12-29T18:39:20+00:00",
       "source_quality": "official_or_official_redistribution",
-      "raw_sha256": "5b91d495c555d534e148187b9b8bc7ff66e38f3f6171687b96ff568a69e769b3",
+      "raw_sha256": "2da1f8d40870d0814d820c471e675f10ccedd99b25cea62b7ec204b1759ebf5e",
       "raw_file": "US_SPX_CLOSE.json",
-      "age_calendar_days": 5,
+      "age_calendar_days": 2,
       "freshness_status": "calendar_review_due",
-      "asof": "2026-12-29T10:37:32+00:00",
+      "asof": "2026-12-29T18:39:23+00:00",
       "data_eligible": false,
       "comparison_eligible": false,
       "display_change": null,
@@ -423,7 +427,7 @@
         }
       ],
       "published_at": null,
-      "retrieved_at": "2026-12-29T10:37:29+00:00",
+      "retrieved_at": "2026-12-29T18:39:20+00:00",
       "signal_eligible": false,
       "signal_note": "자료 적격과 매매 판단은 별개. 매매 신호 자동 생성 없음.",
       "error": null,
@@ -431,7 +435,7 @@
       "provider": "fred",
       "series": "DJIA",
       "transport": "fred_api",
-      "request_url_redacted": "https://api.stlouisfed.org/fred/series/observations?series_id=DJIA&file_type=json&observation_start=2026-11-14",
+      "request_url_redacted": "https://api.stlouisfed.org/fred/series/observations?series_id=DJIA&file_type=json&observation_start=2026-11-15",
       "recent_observations": [
         {
           "date": "2026-11-16",
@@ -551,13 +555,13 @@
         }
       ],
       "observation_count": 29,
-      "first_proven_available_at": "2026-12-29T10:37:29+00:00",
+      "first_proven_available_at": "2026-12-29T18:39:20+00:00",
       "source_quality": "official_or_official_redistribution",
-      "raw_sha256": "7c94fbd395b2ce010aee54055a68e30bfa77466ad6fefa1096489425a1039f9c",
+      "raw_sha256": "4435b60b82dccffbe4d4142f685d94bba48e6296db88431dea4c6c5996606857",
       "raw_file": "US_DJI_CLOSE.json",
-      "age_calendar_days": 1,
+      "age_calendar_days": 2,
       "freshness_status": "calendar_review_due",
-      "asof": "2026-12-29T10:37:32+00:00",
+      "asof": "2026-12-29T18:39:23+00:00",
       "data_eligible": false,
       "comparison_eligible": false,
       "display_change": null,
@@ -607,7 +611,7 @@
         }
       ],
       "published_at": null,
-      "retrieved_at": "2026-12-29T10:37:30+00:00",
+      "retrieved_at": "2026-12-29T18:39:20+00:00",
       "signal_eligible": false,
       "signal_note": "자료 적격과 매매 판단은 별개. 매매 신호 자동 생성 없음.",
       "error": null,
@@ -617,7 +621,7 @@
       "provider": "nasdaq_eod",
       "series": "SOX",
       "transport": "fred_api_fallback",
-      "request_url_redacted": "https://api.stlouisfed.org/fred/series/observations?series_id=NASDAQSOX&file_type=json&observation_start=2026-11-14",
+      "request_url_redacted": "https://api.stlouisfed.org/fred/series/observations?series_id=NASDAQSOX&file_type=json&observation_start=2026-11-15",
       "recent_observations": [
         {
           "date": "2026-11-16",
@@ -737,17 +741,17 @@
         }
       ],
       "observation_count": 29,
-      "first_proven_available_at": "2026-12-29T10:37:30+00:00",
+      "first_proven_available_at": "2026-12-29T18:39:20+00:00",
       "source_quality": "official_or_official_redistribution",
-      "raw_sha256": "233a9fb6c8ff003d388e214a1a11d9c6dbe6b4e8f79b7fc339efe36604cbb26a",
+      "raw_sha256": "fd993d3a5aed1f3789907b768363bd6ba5b363668d09f184b1f26118c8ce8df2",
       "raw_file": "US_SOX_CLOSE.json",
-      "age_calendar_days": 1,
+      "age_calendar_days": 2,
       "freshness_status": "calendar_review_due",
       "source_comparison": {
         "status": "primary_unavailable_using_registered_fred",
         "independent_origin": false
       },
-      "asof": "2026-12-29T10:37:32+00:00",
+      "asof": "2026-12-29T18:39:23+00:00",
       "data_eligible": false,
       "comparison_eligible": false,
       "display_change": null,
@@ -768,17 +772,13 @@
       "price_type": "regular_session_close",
       "source_url": "https://ecos.bok.or.kr/",
       "connection_status": "connected",
-      "value": 5139.09,
-      "previous_value": 5246.43,
-      "observation_date": "2026-12-28",
-      "previous_observation_date": "2026-12-24",
-      "change": -2.04596268,
+      "value": 5238.44,
+      "previous_value": 5139.09,
+      "observation_date": "2026-12-29",
+      "previous_observation_date": "2026-12-28",
+      "change": 1.93322164,
       "change_unit": "%",
       "last_five": [
-        {
-          "date": "2026-12-21",
-          "value": 5290.34
-        },
         {
           "date": "2026-12-22",
           "value": 5173.41
@@ -794,10 +794,14 @@
         {
           "date": "2026-12-28",
           "value": 5139.09
+        },
+        {
+          "date": "2026-12-29",
+          "value": 5238.44
         }
       ],
       "published_at": null,
-      "retrieved_at": "2026-12-29T10:37:30+00:00",
+      "retrieved_at": "2026-12-29T18:39:21+00:00",
       "signal_eligible": false,
       "signal_note": "자료 적격과 매매 판단은 별개. 매매 신호 자동 생성 없음.",
       "error": null,
@@ -805,7 +809,7 @@
       "provider": "ecos",
       "series": "802Y001/0001000",
       "transport": "ecos_direct",
-      "request_url_redacted": "https://ecos.bok.or.kr/api/StatisticSearch/{ECOS_KEY}/json/kr/1/100/802Y001/D/20261114/20261229/0001000",
+      "request_url_redacted": "https://ecos.bok.or.kr/api/StatisticSearch/{ECOS_KEY}/json/kr/1/100/802Y001/D/20261115/20261230/0001000",
       "recent_observations": [
         {
           "date": "2026-11-16",
@@ -926,16 +930,20 @@
         {
           "date": "2026-12-28",
           "value": 5139.09
+        },
+        {
+          "date": "2026-12-29",
+          "value": 5238.44
         }
       ],
-      "observation_count": 30,
-      "first_proven_available_at": "2026-12-29T10:37:30+00:00",
+      "observation_count": 31,
+      "first_proven_available_at": "2026-12-29T18:39:21+00:00",
       "source_quality": "official_or_official_redistribution",
-      "raw_sha256": "2a6257c704c9396d003dce842b40bbf320006c20af2028b163d944e482d2a5ee",
+      "raw_sha256": "48a17f05a3cb84f802c34153b9c4eaef7e54629531d623ad682824970d687bca",
       "raw_file": "KR_KOSPI_CLOSE.json",
       "age_calendar_days": 1,
       "freshness_status": "calendar_review_due",
-      "asof": "2026-12-29T10:37:32+00:00",
+      "asof": "2026-12-29T18:39:23+00:00",
       "data_eligible": false,
       "comparison_eligible": false,
       "display_change": null,
@@ -956,17 +964,13 @@
       "price_type": "regular_session_close",
       "source_url": "https://ecos.bok.or.kr/",
       "connection_status": "connected",
-      "value": 737.7,
-      "previous_value": 737.23,
-      "observation_date": "2026-12-28",
-      "previous_observation_date": "2026-12-24",
-      "change": 0.06375215,
+      "value": 761.8,
+      "previous_value": 737.7,
+      "observation_date": "2026-12-29",
+      "previous_observation_date": "2026-12-28",
+      "change": 3.26691067,
       "change_unit": "%",
       "last_five": [
-        {
-          "date": "2026-12-21",
-          "value": 759.19
-        },
         {
           "date": "2026-12-22",
           "value": 744.27
@@ -982,10 +986,14 @@
         {
           "date": "2026-12-28",
           "value": 737.7
+        },
+        {
+          "date": "2026-12-29",
+          "value": 761.8
         }
       ],
       "published_at": null,
-      "retrieved_at": "2026-12-29T10:37:30+00:00",
+      "retrieved_at": "2026-12-29T18:39:21+00:00",
       "signal_eligible": false,
       "signal_note": "자료 적격과 매매 판단은 별개. 매매 신호 자동 생성 없음.",
       "error": null,
@@ -993,7 +1001,7 @@
       "provider": "ecos",
       "series": "802Y001/0089000",
       "transport": "ecos_direct",
-      "request_url_redacted": "https://ecos.bok.or.kr/api/StatisticSearch/{ECOS_KEY}/json/kr/1/100/802Y001/D/20261114/20261229/0089000",
+      "request_url_redacted": "https://ecos.bok.or.kr/api/StatisticSearch/{ECOS_KEY}/json/kr/1/100/802Y001/D/20261115/20261230/0089000",
       "recent_observations": [
         {
           "date": "2026-11-16",
@@ -1114,16 +1122,20 @@
         {
           "date": "2026-12-28",
           "value": 737.7
+        },
+        {
+          "date": "2026-12-29",
+          "value": 761.8
         }
       ],
-      "observation_count": 30,
-      "first_proven_available_at": "2026-12-29T10:37:30+00:00",
+      "observation_count": 31,
+      "first_proven_available_at": "2026-12-29T18:39:21+00:00",
       "source_quality": "official_or_official_redistribution",
-      "raw_sha256": "0efefaf67d894c6c621cc0adae2594afbb3b7b11753cf608d325e514953c7f03",
+      "raw_sha256": "85375233924b75ce8609540b434f80a3adb7122f660a5df09a1fd0091f5cbc74",
       "raw_file": "KR_KOSDAQ_CLOSE.json",
       "age_calendar_days": 1,
       "freshness_status": "calendar_review_due",
-      "asof": "2026-12-29T10:37:32+00:00",
+      "asof": "2026-12-29T18:39:23+00:00",
       "data_eligible": false,
       "comparison_eligible": false,
       "display_change": null,
@@ -1173,7 +1185,7 @@
         }
       ],
       "published_at": null,
-      "retrieved_at": "2026-12-29T10:37:30+00:00",
+      "retrieved_at": "2026-12-29T18:39:21+00:00",
       "signal_eligible": false,
       "signal_note": "자료 적격과 매매 판단은 별개. 매매 신호 자동 생성 없음.",
       "error": null,
@@ -1181,7 +1193,7 @@
       "provider": "ecos",
       "series": "731Y003/0000003",
       "transport": "ecos_direct",
-      "request_url_redacted": "https://ecos.bok.or.kr/api/StatisticSearch/{ECOS_KEY}/json/kr/1/100/731Y003/D/20261114/20261229/0000003",
+      "request_url_redacted": "https://ecos.bok.or.kr/api/StatisticSearch/{ECOS_KEY}/json/kr/1/100/731Y003/D/20261115/20261230/0000003",
       "recent_observations": [
         {
           "date": "2026-11-16",
@@ -1313,13 +1325,13 @@
         }
       ],
       "observation_count": 32,
-      "first_proven_available_at": "2026-12-29T10:37:30+00:00",
+      "first_proven_available_at": "2026-12-29T18:39:21+00:00",
       "source_quality": "official_or_official_redistribution",
       "raw_sha256": "114797a02f0e67e8567b30964e65455c9b00982647a7b97cc37627bb1fddfd52",
       "raw_file": "FX_USDKRW_DAY1530.json",
-      "age_calendar_days": 0,
+      "age_calendar_days": 1,
       "freshness_status": "calendar_review_due",
-      "asof": "2026-12-29T10:37:32+00:00",
+      "asof": "2026-12-29T18:39:23+00:00",
       "data_eligible": false,
       "comparison_eligible": false,
       "display_change": null,
@@ -1354,7 +1366,7 @@
       "error": "exact_timestamp_history_feed_not_registered",
       "warnings": [],
       "next_action": "ICE 현물 DXY의 고정 관측시각·역사자료 경로 등록 필요. FRED 광의달러지수로 대체하지 않음.",
-      "asof": "2026-12-29T10:37:32+00:00",
+      "asof": "2026-12-29T18:39:23+00:00",
       "freshness_status": "not_connected",
       "data_eligible": false,
       "comparison_eligible": false,
@@ -1405,7 +1417,7 @@
         }
       ],
       "published_at": null,
-      "retrieved_at": "2026-12-29T10:37:30+00:00",
+      "retrieved_at": "2026-12-29T18:39:21+00:00",
       "signal_eligible": false,
       "signal_note": "자료 적격과 매매 판단은 별개. 매매 신호 자동 생성 없음.",
       "error": null,
@@ -1597,11 +1609,11 @@
         }
       ],
       "observation_count": 247,
-      "first_proven_available_at": "2026-12-29T10:37:30+00:00",
+      "first_proven_available_at": "2026-12-29T18:39:21+00:00",
       "source_quality": "official_or_official_redistribution",
       "raw_sha256": "89b6a9e1c780056d3626ce42b5aedb15ce5486322a81dd4e164bf8bfee800632",
       "raw_file": "US_CMT_2Y.xml",
-      "age_calendar_days": 1,
+      "age_calendar_days": 2,
       "freshness_status": "calendar_review_due",
       "source_comparison": {
         "status": "matched_overlap_primary_newer",
@@ -1643,11 +1655,11 @@
         "secondary_latest": "2026-12-24",
         "independent_origin": false,
         "note": "원작성자와 FRED 재배포 경로 대조. 독립된 가격 산출기관 두 곳의 검증은 아님.",
-        "source_url": "https://api.stlouisfed.org/fred/series/observations?series_id=DGS2&file_type=json&observation_start=2026-11-14",
-        "retrieved_at": "2026-12-29T10:37:30+00:00",
-        "raw_sha256": "9a2d4b8cd581927e15792ff7bf27f0b0c9feb5907216556a1c487237d18a99e6"
+        "source_url": "https://api.stlouisfed.org/fred/series/observations?series_id=DGS2&file_type=json&observation_start=2026-11-15",
+        "retrieved_at": "2026-12-29T18:39:21+00:00",
+        "raw_sha256": "3ed1cb0b33ce65f968ed0118cee51d715158931266b7b48fcef03f4871a89fa3"
       },
-      "asof": "2026-12-29T10:37:32+00:00",
+      "asof": "2026-12-29T18:39:23+00:00",
       "data_eligible": false,
       "comparison_eligible": false,
       "display_change": null,
@@ -1697,7 +1709,7 @@
         }
       ],
       "published_at": null,
-      "retrieved_at": "2026-12-29T10:37:30+00:00",
+      "retrieved_at": "2026-12-29T18:39:21+00:00",
       "signal_eligible": false,
       "signal_note": "자료 적격과 매매 판단은 별개. 매매 신호 자동 생성 없음.",
       "error": null,
@@ -1889,11 +1901,11 @@
         }
       ],
       "observation_count": 247,
-      "first_proven_available_at": "2026-12-29T10:37:30+00:00",
+      "first_proven_available_at": "2026-12-29T18:39:21+00:00",
       "source_quality": "official_or_official_redistribution",
       "raw_sha256": "89b6a9e1c780056d3626ce42b5aedb15ce5486322a81dd4e164bf8bfee800632",
       "raw_file": "US_CMT_10Y.xml",
-      "age_calendar_days": 1,
+      "age_calendar_days": 2,
       "freshness_status": "calendar_review_due",
       "source_comparison": {
         "status": "matched_overlap_primary_newer",
@@ -1935,11 +1947,11 @@
         "secondary_latest": "2026-12-24",
         "independent_origin": false,
         "note": "원작성자와 FRED 재배포 경로 대조. 독립된 가격 산출기관 두 곳의 검증은 아님.",
-        "source_url": "https://api.stlouisfed.org/fred/series/observations?series_id=DGS10&file_type=json&observation_start=2026-11-14",
-        "retrieved_at": "2026-12-29T10:37:31+00:00",
-        "raw_sha256": "6ce62b3b594c4fe17f98b7c8c7c942fe84aed4c92bf2d1c1c686e035ef6f29d8"
+        "source_url": "https://api.stlouisfed.org/fred/series/observations?series_id=DGS10&file_type=json&observation_start=2026-11-15",
+        "retrieved_at": "2026-12-29T18:39:21+00:00",
+        "raw_sha256": "fbb13db0407f7c73b2d0308a6ad983f590f323645f7d06305ba77c911b5749f5"
       },
-      "asof": "2026-12-29T10:37:32+00:00",
+      "asof": "2026-12-29T18:39:23+00:00",
       "data_eligible": false,
       "comparison_eligible": false,
       "display_change": null,
@@ -1989,7 +2001,7 @@
         }
       ],
       "published_at": null,
-      "retrieved_at": "2026-12-29T10:37:30+00:00",
+      "retrieved_at": "2026-12-29T18:39:21+00:00",
       "signal_eligible": false,
       "signal_note": "자료 적격과 매매 판단은 별개. 매매 신호 자동 생성 없음.",
       "error": null,
@@ -2181,11 +2193,11 @@
         }
       ],
       "observation_count": 247,
-      "first_proven_available_at": "2026-12-29T10:37:30+00:00",
+      "first_proven_available_at": "2026-12-29T18:39:21+00:00",
       "source_quality": "official_or_official_redistribution",
       "raw_sha256": "89b6a9e1c780056d3626ce42b5aedb15ce5486322a81dd4e164bf8bfee800632",
       "raw_file": "US_CMT_30Y.xml",
-      "age_calendar_days": 1,
+      "age_calendar_days": 2,
       "freshness_status": "calendar_review_due",
       "source_comparison": {
         "status": "matched_overlap_primary_newer",
@@ -2227,11 +2239,11 @@
         "secondary_latest": "2026-12-24",
         "independent_origin": false,
         "note": "원작성자와 FRED 재배포 경로 대조. 독립된 가격 산출기관 두 곳의 검증은 아님.",
-        "source_url": "https://api.stlouisfed.org/fred/series/observations?series_id=DGS30&file_type=json&observation_start=2026-11-14",
-        "retrieved_at": "2026-12-29T10:37:30+00:00",
-        "raw_sha256": "d3745e86044fe4abccaf2554ed7ef060c6895ed34aa6ed8e779c2c7045e7047f"
+        "source_url": "https://api.stlouisfed.org/fred/series/observations?series_id=DGS30&file_type=json&observation_start=2026-11-15",
+        "retrieved_at": "2026-12-29T18:39:21+00:00",
+        "raw_sha256": "737ec069d9b2c080a9174074f8a3a9293d2b37fee4ecf09c1b3864518bfcdef5"
       },
-      "asof": "2026-12-29T10:37:32+00:00",
+      "asof": "2026-12-29T18:39:23+00:00",
       "data_eligible": false,
       "comparison_eligible": false,
       "display_change": null,
@@ -2281,7 +2293,7 @@
         }
       ],
       "published_at": null,
-      "retrieved_at": "2026-12-29T10:37:31+00:00",
+      "retrieved_at": "2026-12-29T18:39:21+00:00",
       "signal_eligible": false,
       "signal_note": "자료 적격과 매매 판단은 별개. 매매 신호 자동 생성 없음.",
       "error": null,
@@ -2289,7 +2301,7 @@
       "provider": "ecos",
       "series": "817Y002/010200000",
       "transport": "ecos_direct",
-      "request_url_redacted": "https://ecos.bok.or.kr/api/StatisticSearch/{ECOS_KEY}/json/kr/1/100/817Y002/D/20261114/20261229/010200000",
+      "request_url_redacted": "https://ecos.bok.or.kr/api/StatisticSearch/{ECOS_KEY}/json/kr/1/100/817Y002/D/20261115/20261230/010200000",
       "recent_observations": [
         {
           "date": "2026-11-16",
@@ -2417,13 +2429,13 @@
         }
       ],
       "observation_count": 31,
-      "first_proven_available_at": "2026-12-29T10:37:31+00:00",
+      "first_proven_available_at": "2026-12-29T18:39:21+00:00",
       "source_quality": "official_or_official_redistribution",
       "raw_sha256": "5d4c79c02edc8e97867e4dc0f71a957fb621cff600de396a6867a50b0eea4ed5",
       "raw_file": "KR_KTB3_FINAL.json",
-      "age_calendar_days": 0,
+      "age_calendar_days": 1,
       "freshness_status": "calendar_review_due",
-      "asof": "2026-12-29T10:37:32+00:00",
+      "asof": "2026-12-29T18:39:23+00:00",
       "data_eligible": false,
       "comparison_eligible": false,
       "display_change": null,
@@ -2473,7 +2485,7 @@
         }
       ],
       "published_at": null,
-      "retrieved_at": "2026-12-29T10:37:31+00:00",
+      "retrieved_at": "2026-12-29T18:39:22+00:00",
       "signal_eligible": false,
       "signal_note": "자료 적격과 매매 판단은 별개. 매매 신호 자동 생성 없음.",
       "error": null,
@@ -2481,7 +2493,7 @@
       "provider": "ecos",
       "series": "817Y002/010210000",
       "transport": "ecos_direct",
-      "request_url_redacted": "https://ecos.bok.or.kr/api/StatisticSearch/{ECOS_KEY}/json/kr/1/100/817Y002/D/20261114/20261229/010210000",
+      "request_url_redacted": "https://ecos.bok.or.kr/api/StatisticSearch/{ECOS_KEY}/json/kr/1/100/817Y002/D/20261115/20261230/010210000",
       "recent_observations": [
         {
           "date": "2026-11-16",
@@ -2609,13 +2621,13 @@
         }
       ],
       "observation_count": 31,
-      "first_proven_available_at": "2026-12-29T10:37:31+00:00",
+      "first_proven_available_at": "2026-12-29T18:39:22+00:00",
       "source_quality": "official_or_official_redistribution",
       "raw_sha256": "f9ecb92ecb6cc389a0e9f602a27f32da9468ee90f9b5ceb088e756b60c83deba",
       "raw_file": "KR_KTB10_FINAL.json",
-      "age_calendar_days": 0,
+      "age_calendar_days": 1,
       "freshness_status": "calendar_review_due",
-      "asof": "2026-12-29T10:37:32+00:00",
+      "asof": "2026-12-29T18:39:23+00:00",
       "data_eligible": false,
       "comparison_eligible": false,
       "display_change": null,
@@ -2636,17 +2648,13 @@
       "price_type": "option_adjusted_spread",
       "source_url": "https://fred.stlouisfed.org/series/BAMLH0A0HYM2",
       "connection_status": "connected",
-      "value": 3.53,
-      "previous_value": 3.55,
-      "observation_date": "2026-12-24",
-      "previous_observation_date": "2026-12-23",
-      "change": -2.0,
+      "value": 3.52,
+      "previous_value": 3.53,
+      "observation_date": "2026-12-28",
+      "previous_observation_date": "2026-12-24",
+      "change": -1.0,
       "change_unit": "bp",
       "last_five": [
-        {
-          "date": "2026-12-18",
-          "value": 3.65
-        },
         {
           "date": "2026-12-21",
           "value": 3.57
@@ -2662,10 +2670,14 @@
         {
           "date": "2026-12-24",
           "value": 3.53
+        },
+        {
+          "date": "2026-12-28",
+          "value": 3.52
         }
       ],
       "published_at": null,
-      "retrieved_at": "2026-12-29T10:37:31+00:00",
+      "retrieved_at": "2026-12-29T18:39:21+00:00",
       "signal_eligible": false,
       "signal_note": "자료 적격과 매매 판단은 별개. 매매 신호 자동 생성 없음.",
       "error": null,
@@ -2673,7 +2685,7 @@
       "provider": "fred",
       "series": "BAMLH0A0HYM2",
       "transport": "fred_api",
-      "request_url_redacted": "https://api.stlouisfed.org/fred/series/observations?series_id=BAMLH0A0HYM2&file_type=json&observation_start=2026-11-14",
+      "request_url_redacted": "https://api.stlouisfed.org/fred/series/observations?series_id=BAMLH0A0HYM2&file_type=json&observation_start=2026-11-15",
       "recent_observations": [
         {
           "date": "2026-11-16",
@@ -2790,16 +2802,20 @@
         {
           "date": "2026-12-24",
           "value": 3.53
+        },
+        {
+          "date": "2026-12-28",
+          "value": 3.52
         }
       ],
-      "observation_count": 29,
-      "first_proven_available_at": "2026-12-29T10:37:31+00:00",
+      "observation_count": 30,
+      "first_proven_available_at": "2026-12-29T18:39:21+00:00",
       "source_quality": "official_or_official_redistribution",
-      "raw_sha256": "0dc045f29711d9b18cb173b75bb401070e58416154a39c9c32498d3ad950718c",
+      "raw_sha256": "5dd8c4e54a80c2bb2471159767649c16492f27b842de2047ac5d11eacb366148",
       "raw_file": "CREDIT_HY_OAS.json",
-      "age_calendar_days": 5,
+      "age_calendar_days": 2,
       "freshness_status": "calendar_review_due",
-      "asof": "2026-12-29T10:37:32+00:00",
+      "asof": "2026-12-29T18:39:23+00:00",
       "data_eligible": false,
       "comparison_eligible": false,
       "display_change": null,
@@ -2822,15 +2838,11 @@
       "connection_status": "connected",
       "value": 0.96,
       "previous_value": 0.96,
-      "observation_date": "2026-12-24",
-      "previous_observation_date": "2026-12-23",
+      "observation_date": "2026-12-28",
+      "previous_observation_date": "2026-12-24",
       "change": 0.0,
       "change_unit": "bp",
       "last_five": [
-        {
-          "date": "2026-12-18",
-          "value": 0.97
-        },
         {
           "date": "2026-12-21",
           "value": 0.96
@@ -2846,10 +2858,14 @@
         {
           "date": "2026-12-24",
           "value": 0.96
+        },
+        {
+          "date": "2026-12-28",
+          "value": 0.96
         }
       ],
       "published_at": null,
-      "retrieved_at": "2026-12-29T10:37:31+00:00",
+      "retrieved_at": "2026-12-29T18:39:22+00:00",
       "signal_eligible": false,
       "signal_note": "자료 적격과 매매 판단은 별개. 매매 신호 자동 생성 없음.",
       "error": null,
@@ -2857,7 +2873,7 @@
       "provider": "fred",
       "series": "BAMLC0A0CM",
       "transport": "fred_api",
-      "request_url_redacted": "https://api.stlouisfed.org/fred/series/observations?series_id=BAMLC0A0CM&file_type=json&observation_start=2026-11-14",
+      "request_url_redacted": "https://api.stlouisfed.org/fred/series/observations?series_id=BAMLC0A0CM&file_type=json&observation_start=2026-11-15",
       "recent_observations": [
         {
           "date": "2026-11-16",
@@ -2974,16 +2990,20 @@
         {
           "date": "2026-12-24",
           "value": 0.96
+        },
+        {
+          "date": "2026-12-28",
+          "value": 0.96
         }
       ],
-      "observation_count": 29,
-      "first_proven_available_at": "2026-12-29T10:37:31+00:00",
+      "observation_count": 30,
+      "first_proven_available_at": "2026-12-29T18:39:22+00:00",
       "source_quality": "official_or_official_redistribution",
-      "raw_sha256": "fecf35bbe5fe8e5e0b74b58f21d070ac65cda5ee56fcdf0c111d1d128a80d69d",
+      "raw_sha256": "16a5858180367aa87a678494b23f3e9c979faa10b0300099597a93d84c01e6d7",
       "raw_file": "CREDIT_IG_OAS.json",
-      "age_calendar_days": 5,
+      "age_calendar_days": 2,
       "freshness_status": "calendar_review_due",
-      "asof": "2026-12-29T10:37:32+00:00",
+      "asof": "2026-12-29T18:39:23+00:00",
       "data_eligible": false,
       "comparison_eligible": false,
       "display_change": null,
@@ -3004,17 +3024,13 @@
       "price_type": "option_adjusted_spread",
       "source_url": "https://fred.stlouisfed.org/series/BAMLH0A3HYC",
       "connection_status": "connected",
-      "value": 13.36,
-      "previous_value": 13.32,
-      "observation_date": "2026-12-24",
-      "previous_observation_date": "2026-12-23",
-      "change": 4.0,
+      "value": 13.39,
+      "previous_value": 13.36,
+      "observation_date": "2026-12-28",
+      "previous_observation_date": "2026-12-24",
+      "change": 3.0,
       "change_unit": "bp",
       "last_five": [
-        {
-          "date": "2026-12-18",
-          "value": 13.49
-        },
         {
           "date": "2026-12-21",
           "value": 13.42
@@ -3030,10 +3046,14 @@
         {
           "date": "2026-12-24",
           "value": 13.36
+        },
+        {
+          "date": "2026-12-28",
+          "value": 13.39
         }
       ],
       "published_at": null,
-      "retrieved_at": "2026-12-29T10:37:31+00:00",
+      "retrieved_at": "2026-12-29T18:39:22+00:00",
       "signal_eligible": false,
       "signal_note": "자료 적격과 매매 판단은 별개. 매매 신호 자동 생성 없음.",
       "error": null,
@@ -3041,7 +3061,7 @@
       "provider": "fred",
       "series": "BAMLH0A3HYC",
       "transport": "fred_api",
-      "request_url_redacted": "https://api.stlouisfed.org/fred/series/observations?series_id=BAMLH0A3HYC&file_type=json&observation_start=2026-11-14",
+      "request_url_redacted": "https://api.stlouisfed.org/fred/series/observations?series_id=BAMLH0A3HYC&file_type=json&observation_start=2026-11-15",
       "recent_observations": [
         {
           "date": "2026-11-16",
@@ -3158,16 +3178,20 @@
         {
           "date": "2026-12-24",
           "value": 13.36
+        },
+        {
+          "date": "2026-12-28",
+          "value": 13.39
         }
       ],
-      "observation_count": 29,
-      "first_proven_available_at": "2026-12-29T10:37:31+00:00",
+      "observation_count": 30,
+      "first_proven_available_at": "2026-12-29T18:39:22+00:00",
       "source_quality": "official_or_official_redistribution",
-      "raw_sha256": "f44d5ffdf1565bb60b473612acc36cc891ea76ef7bfa056cfa42f5f59b70c4cd",
+      "raw_sha256": "4ed7ddd3a6fbafdb9aefc99e87f70cbd6c524ef12eb02d4c003f139713389624",
       "raw_file": "CREDIT_CCC_OAS.json",
-      "age_calendar_days": 5,
+      "age_calendar_days": 2,
       "freshness_status": "calendar_review_due",
-      "asof": "2026-12-29T10:37:32+00:00",
+      "asof": "2026-12-29T18:39:23+00:00",
       "data_eligible": false,
       "comparison_eligible": false,
       "display_change": null,
@@ -3189,16 +3213,12 @@
       "source_url": "https://www.newyorkfed.org/markets/reference-rates/sofr",
       "connection_status": "connected",
       "value": 4.22,
-      "previous_value": 4.19,
-      "observation_date": "2026-12-24",
-      "previous_observation_date": "2026-12-23",
-      "change": 3.0,
+      "previous_value": 4.22,
+      "observation_date": "2026-12-28",
+      "previous_observation_date": "2026-12-24",
+      "change": 0.0,
       "change_unit": "bp",
       "last_five": [
-        {
-          "date": "2026-12-18",
-          "value": 4.18
-        },
         {
           "date": "2026-12-21",
           "value": 4.17
@@ -3214,10 +3234,14 @@
         {
           "date": "2026-12-24",
           "value": 4.22
+        },
+        {
+          "date": "2026-12-28",
+          "value": 4.22
         }
       ],
       "published_at": null,
-      "retrieved_at": "2026-12-29T10:37:31+00:00",
+      "retrieved_at": "2026-12-29T18:39:22+00:00",
       "signal_eligible": false,
       "signal_note": "자료 적격과 매매 판단은 별개. 매매 신호 자동 생성 없음.",
       "error": null,
@@ -3227,10 +3251,6 @@
       "transport": "nyfed_api",
       "request_url_redacted": "https://markets.newyorkfed.org/api/rates/secured/sofr/last/30.json",
       "recent_observations": [
-        {
-          "date": "2026-11-12",
-          "value": 3.9
-        },
         {
           "date": "2026-11-13",
           "value": 3.9
@@ -3346,26 +3366,30 @@
         {
           "date": "2026-12-24",
           "value": 4.22
+        },
+        {
+          "date": "2026-12-28",
+          "value": 4.22
         }
       ],
       "observation_count": 30,
-      "first_proven_available_at": "2026-12-29T10:37:31+00:00",
+      "first_proven_available_at": "2026-12-29T18:39:22+00:00",
       "source_quality": "official_or_official_redistribution",
-      "raw_sha256": "7bf40330166df9a48ba50a36909ebcb652a0d005dc0c4fcc8def1724795a3634",
+      "raw_sha256": "d24e5e619d794fc76f1efd2d2d0a5d1a80260a11addd9011e213fd9ab34eca7a",
       "raw_file": "FUND_SOFR.json",
-      "age_calendar_days": 5,
+      "age_calendar_days": 2,
       "freshness_status": "calendar_review_due",
       "rate_context": {
-        "percentPercentile1": 4.12,
+        "percentPercentile1": 4.15,
         "percentPercentile25": 4.2,
-        "percentPercentile75": 4.27,
+        "percentPercentile75": 4.28,
         "percentPercentile99": 4.3,
-        "volumeInBillions": 3244,
+        "volumeInBillions": 3246,
         "targetRateFrom": null,
         "targetRateTo": null,
         "revisionIndicator": ""
       },
-      "asof": "2026-12-29T10:37:32+00:00",
+      "asof": "2026-12-29T18:39:23+00:00",
       "data_eligible": false,
       "comparison_eligible": false,
       "display_change": null,
@@ -3388,15 +3412,11 @@
       "connection_status": "connected",
       "value": 4.14,
       "previous_value": 4.14,
-      "observation_date": "2026-12-24",
-      "previous_observation_date": "2026-12-23",
+      "observation_date": "2026-12-28",
+      "previous_observation_date": "2026-12-24",
       "change": 0.0,
       "change_unit": "bp",
       "last_five": [
-        {
-          "date": "2026-12-18",
-          "value": 4.14
-        },
         {
           "date": "2026-12-21",
           "value": 4.14
@@ -3412,10 +3432,14 @@
         {
           "date": "2026-12-24",
           "value": 4.14
+        },
+        {
+          "date": "2026-12-28",
+          "value": 4.14
         }
       ],
       "published_at": null,
-      "retrieved_at": "2026-12-29T10:37:31+00:00",
+      "retrieved_at": "2026-12-29T18:39:22+00:00",
       "signal_eligible": false,
       "signal_note": "자료 적격과 매매 판단은 별개. 매매 신호 자동 생성 없음.",
       "error": null,
@@ -3425,10 +3449,6 @@
       "transport": "nyfed_api",
       "request_url_redacted": "https://markets.newyorkfed.org/api/rates/unsecured/effr/last/30.json",
       "recent_observations": [
-        {
-          "date": "2026-11-12",
-          "value": 3.88
-        },
         {
           "date": "2026-11-13",
           "value": 3.88
@@ -3544,26 +3564,30 @@
         {
           "date": "2026-12-24",
           "value": 4.14
+        },
+        {
+          "date": "2026-12-28",
+          "value": 4.14
         }
       ],
       "observation_count": 30,
-      "first_proven_available_at": "2026-12-29T10:37:31+00:00",
+      "first_proven_available_at": "2026-12-29T18:39:22+00:00",
       "source_quality": "official_or_official_redistribution",
-      "raw_sha256": "d94a0e1268ffc8e502c047a8e40f042534ba871f04b5813b55a6636f92a7d0f0",
+      "raw_sha256": "f16fda18c1ed6db02422013fb2f11daa611ab5c9ef2006121febdb3b3770fa38",
       "raw_file": "FUND_EFFR.json",
-      "age_calendar_days": 5,
+      "age_calendar_days": 2,
       "freshness_status": "calendar_review_due",
       "rate_context": {
         "percentPercentile1": 4.11,
         "percentPercentile25": 4.13,
         "percentPercentile75": 4.15,
         "percentPercentile99": 4.2,
-        "volumeInBillions": 101,
+        "volumeInBillions": 98,
         "targetRateFrom": 4.0,
         "targetRateTo": 4.25,
         "revisionIndicator": ""
       },
-      "asof": "2026-12-29T10:37:32+00:00",
+      "asof": "2026-12-29T18:39:23+00:00",
       "data_eligible": false,
       "comparison_eligible": false,
       "display_change": null,
@@ -3598,7 +3622,7 @@
       "error": "contract_settlement_feed_not_registered",
       "warnings": [],
       "next_action": "CME 계약월별 정산가 공급 경로 필요. 공개 자료의 자정 CT 공표는 아침 마감보다 늦을 수 있음. FRED 현물 WTI로 대체하지 않음.",
-      "asof": "2026-12-29T10:37:32+00:00",
+      "asof": "2026-12-29T18:39:23+00:00",
       "freshness_status": "not_connected",
       "data_eligible": false,
       "comparison_eligible": false,
@@ -3634,7 +3658,7 @@
       "error": "contract_settlement_feed_not_registered",
       "warnings": [],
       "next_action": "ICE Brent 계약월별 정산가·만기표 경로 필요. 현물 Brent/연속선물 최근가는 별개.",
-      "asof": "2026-12-29T10:37:32+00:00",
+      "asof": "2026-12-29T18:39:23+00:00",
       "freshness_status": "not_connected",
       "data_eligible": false,
       "comparison_eligible": false,
@@ -3670,7 +3694,7 @@
       "error": "intraday_contract_feed_not_registered",
       "warnings": [],
       "next_action": "계약월과 11:00 KST 관측·비교시각이 보존되는 시세 경로 필요. Nasdaq Composite로 대체하지 않음.",
-      "asof": "2026-12-29T10:37:32+00:00",
+      "asof": "2026-12-29T18:39:23+00:00",
       "freshness_status": "not_connected",
       "data_eligible": false,
       "comparison_eligible": false,
@@ -3706,7 +3730,7 @@
       "error": "krx_investor_flow_feed_not_registered",
       "warnings": [],
       "next_action": "KRX 외국인 현물 순매수 원표의 시장 범위·단위·접근 경로 등록 필요.",
-      "asof": "2026-12-29T10:37:32+00:00",
+      "asof": "2026-12-29T18:39:23+00:00",
       "freshness_status": "not_connected",
       "data_eligible": false,
       "comparison_eligible": false,
@@ -3742,7 +3766,7 @@
       "error": "krx_investor_flow_feed_not_registered",
       "warnings": [],
       "next_action": "KRX 외국인 선물 순매수 원표의 상품·계약월 합산 범위·단위·접근 경로 등록 필요.",
-      "asof": "2026-12-29T10:37:32+00:00",
+      "asof": "2026-12-29T18:39:23+00:00",
       "freshness_status": "not_connected",
       "data_eligible": false,
       "comparison_eligible": false,
@@ -3761,16 +3785,12 @@
     "sources": [
       {
         "id": "IORB",
-        "source_url": "https://api.stlouisfed.org/fred/series/observations?series_id=IORB&file_type=json&observation_start=2026-11-14",
+        "source_url": "https://api.stlouisfed.org/fred/series/observations?series_id=IORB&file_type=json&observation_start=2026-11-15",
         "status": "connected",
-        "retrieved_at": "2026-12-29T10:37:31.969088+00:00",
-        "raw_sha256": "a1ead13a2a72747a40dcb6426afebf6e4c71c48c5449b44123dcee6e5978c110",
+        "retrieved_at": "2026-12-29T18:39:22.891015+00:00",
+        "raw_sha256": "56940cf82de48ea7d0284a738572fdaf6b65c454b7f25af16790089516b505bd",
         "raw_file": "funding_IORB.json",
         "observations": [
-          {
-            "date": "2026-11-14",
-            "value": 3.9
-          },
           {
             "date": "2026-11-15",
             "value": 3.9
@@ -3957,11 +3977,43 @@
         "id": "NYFED_OPERATIONS",
         "source_url": "https://markets.newyorkfed.org/api/rp/all/all/results/lastTwoWeeks.json",
         "status": "connected",
-        "retrieved_at": "2026-12-29T10:37:32.100675+00:00",
-        "raw_sha256": "331d7bd23729632814f2b2e2eeb52d5e08c2dd29e9f3acf7ba1ed2445acafe96",
+        "retrieved_at": "2026-12-29T18:39:23.439493+00:00",
+        "raw_sha256": "ffc56a454ff858b4ed1561dd3b83a7397ee0d7f311b3d48560c495c44a17c368",
         "raw_file": "funding_NYFED_OPERATIONS.json",
-        "observation_date": "2026-12-28",
+        "observation_date": "2026-12-29",
         "operations": [
+          {
+            "operationId": "RP 122926 1",
+            "operationDate": "2026-12-29",
+            "operationType": "Repo",
+            "operationMethod": "Full Allotment",
+            "term": "Overnight",
+            "settlementDate": "2026-12-29",
+            "maturityDate": "2026-12-30",
+            "releaseTime": "08:15",
+            "closeTime": "08:30",
+            "lastUpdated": "2026-12-29 08:30:23",
+            "totalAmtAccepted": 0,
+            "note": "",
+            "acceptedCpty": null,
+            "participatingCpty": null
+          },
+          {
+            "operationId": "RP 122926 2",
+            "operationDate": "2026-12-29",
+            "operationType": "Reverse Repo",
+            "operationMethod": "Fixed Rate",
+            "term": "Overnight",
+            "settlementDate": "2026-12-29",
+            "maturityDate": "2026-12-30",
+            "releaseTime": "12:45",
+            "closeTime": "13:15",
+            "lastUpdated": "2026-12-29 13:15:25",
+            "totalAmtAccepted": 725000000,
+            "note": "",
+            "acceptedCpty": 1,
+            "participatingCpty": 1
+          },
           {
             "operationId": "RP 122826 1",
             "operationDate": "2026-12-28",
@@ -4397,57 +4449,41 @@
         ],
         "latest_operations": [
           {
-            "operationId": "RP 122826 1",
-            "operationDate": "2026-12-28",
+            "operationId": "RP 122926 1",
+            "operationDate": "2026-12-29",
             "operationType": "Repo",
             "operationMethod": "Full Allotment",
             "term": "Overnight",
-            "settlementDate": "2026-12-28",
-            "maturityDate": "2026-12-29",
+            "settlementDate": "2026-12-29",
+            "maturityDate": "2026-12-30",
             "releaseTime": "08:15",
             "closeTime": "08:30",
-            "lastUpdated": "2026-12-28 08:30:31",
+            "lastUpdated": "2026-12-29 08:30:23",
             "totalAmtAccepted": 0,
             "note": "",
             "acceptedCpty": null,
             "participatingCpty": null
           },
           {
-            "operationId": "RP 122826 2",
-            "operationDate": "2026-12-28",
+            "operationId": "RP 122926 2",
+            "operationDate": "2026-12-29",
             "operationType": "Reverse Repo",
             "operationMethod": "Fixed Rate",
             "term": "Overnight",
-            "settlementDate": "2026-12-28",
-            "maturityDate": "2026-12-29",
+            "settlementDate": "2026-12-29",
+            "maturityDate": "2026-12-30",
             "releaseTime": "12:45",
             "closeTime": "13:15",
-            "lastUpdated": "2026-12-28 13:15:22",
-            "totalAmtAccepted": 850000000,
+            "lastUpdated": "2026-12-29 13:15:25",
+            "totalAmtAccepted": 725000000,
             "note": "",
             "acceptedCpty": 1,
             "participatingCpty": 1
-          },
-          {
-            "operationId": "RP 122826 3",
-            "operationDate": "2026-12-28",
-            "operationType": "Repo",
-            "operationMethod": "Full Allotment",
-            "term": "Overnight",
-            "settlementDate": "2026-12-28",
-            "maturityDate": "2026-12-29",
-            "releaseTime": "13:30",
-            "closeTime": "13:45",
-            "lastUpdated": "2026-12-28 13:45:21",
-            "totalAmtAccepted": 0,
-            "note": "",
-            "acceptedCpty": null,
-            "participatingCpty": null
           }
         ],
         "totals_usd": {
           "Repo": 0,
-          "Reverse Repo": 850000000
+          "Reverse Repo": 725000000
         },
         "classification": "all_reported_operations_not_srf_only",
         "full_day_completeness": "not_asserted",
