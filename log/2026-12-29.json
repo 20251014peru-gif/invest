@@ -2,7 +2,7 @@
   "schema": "journal_day/1",
   "version": "v 20260907-2000",
   "date": "2026-12-29",
-  "generated_at": "2026-12-29T11:15:36+09:00",
+  "generated_at": "2026-12-29T19:37:48+09:00",
   "brief": [
     {
       "k": "레짐",
@@ -10,7 +10,7 @@
     },
     {
       "k": "바뀐 것",
-      "t": "미 비농업고용 증감 -6 천명(-104.2%) · VIX 15.43 pt(+4.1%) · 투자자예탁금 87.7 조원(-2.8%) · 수출금액지수 전년비 105.62%(-2.24%p)"
+      "t": "미 비농업고용 증감 -6 천명(-104.2%) · VIX 15.93 pt(+7.5%) · 해운 BDRY 14.41 $(-3.0%) · 투자자예탁금 87.7 조원(-2.8%)"
     },
     {
       "k": "오늘 발표",
@@ -18,7 +18,7 @@
     },
     {
       "k": "산업·종목",
-      "t": "DART 81건(수주·공급계약 16) · 토론실 근거글 +0(적중 0)"
+      "t": "DART 90건(수주·공급계약 19) · 토론실 근거글 +0(적중 0)"
     },
     {
       "k": "미입력",
@@ -36,8 +36,8 @@
     {
       "key": "credit_spread",
       "label": "신용 스프레드",
-      "value": "0.67%p",
-      "sub": "주의 · 2026-12-28",
+      "value": "0.66%p",
+      "sub": "주의 · 2026-12-29",
       "tone": "yellow"
     },
     {
@@ -73,16 +73,30 @@
     {
       "id": "vix",
       "name": "VIX",
-      "value": 15.43,
+      "value": 15.93,
       "unit": "pt",
       "prev": 14.82,
-      "delta": 0.61,
-      "delta_text": "+4.1%",
+      "delta": 1.11,
+      "delta_text": "+7.5%",
       "judge": "안정",
+      "as_of": "2026-12-29",
+      "cycle": "D",
+      "score": 7.489878542510117,
+      "group": "us"
+    },
+    {
+      "id": "bdry",
+      "name": "해운 BDRY",
+      "value": 14.41,
+      "unit": "$",
+      "prev": 14.86,
+      "delta": -0.45,
+      "delta_text": "-3.0%",
+      "judge": "",
       "as_of": "2026-12-28",
       "cycle": "D",
-      "score": 4.11605937921727,
-      "group": "us"
+      "score": 3.0282637954239524,
+      "group": "world"
     },
     {
       "id": "kr_deposit",
@@ -127,46 +141,32 @@
       "group": "kr"
     },
     {
-      "id": "wti",
-      "name": "유가 WTI",
-      "value": 80.47,
-      "unit": "$",
-      "prev": 81.31,
-      "delta": -0.84,
-      "delta_text": "-1.0%",
-      "judge": "",
-      "as_of": "2026-12-28",
-      "cycle": "D",
-      "score": 1.0330832615914443,
-      "group": "world"
-    },
-    {
-      "id": "hsi",
-      "name": "항셍지수",
-      "value": 22566.1504,
-      "unit": "pt",
-      "prev": 22355.1191,
-      "delta": 211.031,
-      "delta_text": "+0.9%",
-      "judge": "중립",
-      "as_of": "2026-12-29",
-      "cycle": "D",
-      "score": 0.9439954180337995,
-      "group": "world"
-    },
-    {
       "id": "sox",
       "name": "SOX 반도체",
-      "value": 9825.0742,
+      "value": 9825.0703,
       "unit": "pt",
       "prev": 9743.25,
-      "delta": 81.824,
+      "delta": 81.82,
       "delta_text": "+0.8%",
       "judge": "중립",
       "as_of": "2026-12-28",
       "cycle": "D",
-      "score": 0.839803966848835,
+      "score": 0.8397639391373455,
       "group": "us"
+    },
+    {
+      "id": "copper",
+      "name": "구리",
+      "value": 5.492,
+      "unit": "$/lb",
+      "prev": 5.4495,
+      "delta": 0.043,
+      "delta_text": "+0.8%",
+      "judge": "",
+      "as_of": "2026-12-29",
+      "cycle": "D",
+      "score": 0.7798880631250653,
+      "group": "world"
     }
   ],
   "releases": {
@@ -336,16 +336,30 @@
         {
           "id": "vix",
           "name": "VIX",
-          "value": 15.43,
+          "value": 15.93,
           "unit": "pt",
           "prev": 14.82,
-          "delta": 0.61,
-          "delta_text": "+4.1%",
+          "delta": 1.11,
+          "delta_text": "+7.5%",
           "judge": "안정",
+          "as_of": "2026-12-29",
+          "cycle": "D",
+          "score": 7.489878542510117,
+          "group": "us"
+        },
+        {
+          "id": "bdry",
+          "name": "해운 BDRY",
+          "value": 14.41,
+          "unit": "$",
+          "prev": 14.86,
+          "delta": -0.45,
+          "delta_text": "-3.0%",
+          "judge": "",
           "as_of": "2026-12-28",
           "cycle": "D",
-          "score": 4.11605937921727,
-          "group": "us"
+          "score": 3.0282637954239524,
+          "group": "world"
         },
         {
           "id": "kr_deposit",
@@ -390,60 +404,46 @@
           "group": "kr"
         },
         {
-          "id": "wti",
-          "name": "유가 WTI",
-          "value": 80.47,
-          "unit": "$",
-          "prev": 81.31,
-          "delta": -0.84,
-          "delta_text": "-1.0%",
-          "judge": "",
-          "as_of": "2026-12-28",
-          "cycle": "D",
-          "score": 1.0330832615914443,
-          "group": "world"
-        },
-        {
-          "id": "hsi",
-          "name": "항셍지수",
-          "value": 22566.1504,
-          "unit": "pt",
-          "prev": 22355.1191,
-          "delta": 211.031,
-          "delta_text": "+0.9%",
-          "judge": "중립",
-          "as_of": "2026-12-29",
-          "cycle": "D",
-          "score": 0.9439954180337995,
-          "group": "world"
-        },
-        {
           "id": "sox",
           "name": "SOX 반도체",
-          "value": 9825.0742,
+          "value": 9825.0703,
           "unit": "pt",
           "prev": 9743.25,
-          "delta": 81.824,
+          "delta": 81.82,
           "delta_text": "+0.8%",
           "judge": "중립",
           "as_of": "2026-12-28",
           "cycle": "D",
-          "score": 0.839803966848835,
+          "score": 0.8397639391373455,
           "group": "us"
+        },
+        {
+          "id": "copper",
+          "name": "구리",
+          "value": 5.492,
+          "unit": "$/lb",
+          "prev": 5.4495,
+          "delta": 0.043,
+          "delta_text": "+0.8%",
+          "judge": "",
+          "as_of": "2026-12-29",
+          "cycle": "D",
+          "score": 0.7798880631250653,
+          "group": "world"
         }
       ]
     },
     {
       "id": "2026-12-29/auto/flow",
-      "time": "05:09",
+      "time": "13:52",
       "who": "auto",
       "kind": "flow",
-      "title": "공시·토론실 — 근거글 +0, 수주·공급계약 16",
+      "title": "공시·토론실 — 근거글 +0, 수주·공급계약 19",
       "text": "새 근거글 없음"
     },
     {
       "id": "2026-12-29/auto/macro",
-      "time": "11:15",
+      "time": "19:37",
       "who": "auto",
       "kind": "macro",
       "title": "지표 갱신 — 34/34 수집",
