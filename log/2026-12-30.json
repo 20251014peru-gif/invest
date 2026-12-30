@@ -2,15 +2,15 @@
   "schema": "journal_day/1",
   "version": "v 20260907-2000",
   "date": "2026-12-30",
-  "generated_at": "2026-12-30T03:39:28+09:00",
+  "generated_at": "2026-12-30T09:16:22+09:00",
   "brief": [
     {
       "k": "레짐",
-      "t": "성장 혼조(확인) · 물가 높음·올라오는 중(확인) · 유동성 긴축적(확인) → 4분면 보류"
+      "t": "성장 둔화(확인) · 물가 높음·올라오는 중(확인) · 유동성 긴축적(확인) → 4분면 성장↓물가↑ → 현금·실물·방어 우위"
     },
     {
       "k": "바뀐 것",
-      "t": "미 비농업고용 증감 -6 천명(-104.2%) · 해운 BDRY 15.49 $(+7.5%) · KOSDAQ 761.8 pt(+3.3%) · 투자자예탁금 87.7 조원(-2.8%)"
+      "t": "미 비농업고용 증감 -6 천명(-104.2%) · 해운 BDRY 15.4 $(+6.9%) · KOSDAQ 761.8 pt(+3.3%) · 유가 WTI 78.63 $(-2.8%)"
     },
     {
       "k": "오늘 발표",
@@ -29,16 +29,16 @@
     {
       "key": "regime",
       "label": "레짐",
-      "value": "혼조·높음",
-      "sub": "보류 · 확인",
+      "value": "둔화·높음",
+      "sub": "현금·실물·방어 · 확인",
       "tone": "blue"
     },
     {
       "key": "credit_spread",
       "label": "신용 스프레드",
-      "value": "없음",
-      "sub": "— · ",
-      "tone": "green"
+      "value": "0.66%p",
+      "sub": "주의 · 2026-12-29",
+      "tone": "yellow"
     },
     {
       "key": "kospi",
@@ -51,7 +51,7 @@
       "key": "us10y",
       "label": "미 10년물",
       "value": "5.04%",
-      "sub": "부담 · 2026-12-24",
+      "sub": "부담 · 2026-12-28",
       "tone": "green"
     }
   ],
@@ -73,15 +73,15 @@
     {
       "id": "bdry",
       "name": "해운 BDRY",
-      "value": 15.49,
+      "value": 15.4,
       "unit": "$",
       "prev": 14.41,
-      "delta": 1.08,
-      "delta_text": "+7.5%",
+      "delta": 0.99,
+      "delta_text": "+6.9%",
       "judge": "",
       "as_of": "2026-12-29",
       "cycle": "D",
-      "score": 7.494795281054824,
+      "score": 6.87022900763359,
       "group": "world"
     },
     {
@@ -99,6 +99,20 @@
       "group": "kr"
     },
     {
+      "id": "wti",
+      "name": "유가 WTI",
+      "value": 78.63,
+      "unit": "$",
+      "prev": 80.9,
+      "delta": -2.27,
+      "delta_text": "-2.8%",
+      "judge": "",
+      "as_of": "2026-12-29",
+      "cycle": "D",
+      "score": 2.805933250927083,
+      "group": "world"
+    },
+    {
       "id": "kr_deposit",
       "name": "투자자예탁금",
       "value": 87.7,
@@ -113,18 +127,18 @@
       "group": "kr"
     },
     {
-      "id": "wti",
-      "name": "유가 WTI",
-      "value": 79.01,
-      "unit": "$",
-      "prev": 80.9,
-      "delta": -1.89,
-      "delta_text": "-2.3%",
-      "judge": "",
+      "id": "vix",
+      "name": "VIX",
+      "value": 15.55,
+      "unit": "pt",
+      "prev": 15.93,
+      "delta": -0.38,
+      "delta_text": "-2.4%",
+      "judge": "안정",
       "as_of": "2026-12-29",
       "cycle": "D",
-      "score": 2.336217552533993,
-      "group": "world"
+      "score": 2.3854362837413623,
+      "group": "us"
     },
     {
       "id": "kr_export_yoy",
@@ -141,31 +155,17 @@
       "group": "kr"
     },
     {
-      "id": "kospi",
-      "name": "KOSPI",
-      "value": 5238.44,
-      "unit": "pt",
-      "prev": 5139.09,
-      "delta": 99.35,
-      "delta_text": "+1.9%",
-      "judge": "강",
-      "as_of": "2026-12-29",
-      "cycle": "D",
-      "score": 1.9332216404071432,
-      "group": "kr"
-    },
-    {
       "id": "sox",
       "name": "SOX 반도체",
-      "value": 9638.293,
+      "value": 9634.7969,
       "unit": "pt",
       "prev": 9825.0703,
-      "delta": -186.777,
+      "delta": -190.273,
       "delta_text": "-1.9%",
       "judge": "중립",
       "as_of": "2026-12-29",
       "cycle": "D",
-      "score": 1.9010276191102646,
+      "score": 1.9366110795156353,
       "group": "us"
     }
   ],
@@ -336,15 +336,15 @@
         {
           "id": "bdry",
           "name": "해운 BDRY",
-          "value": 15.49,
+          "value": 15.4,
           "unit": "$",
           "prev": 14.41,
-          "delta": 1.08,
-          "delta_text": "+7.5%",
+          "delta": 0.99,
+          "delta_text": "+6.9%",
           "judge": "",
           "as_of": "2026-12-29",
           "cycle": "D",
-          "score": 7.494795281054824,
+          "score": 6.87022900763359,
           "group": "world"
         },
         {
@@ -362,6 +362,20 @@
           "group": "kr"
         },
         {
+          "id": "wti",
+          "name": "유가 WTI",
+          "value": 78.63,
+          "unit": "$",
+          "prev": 80.9,
+          "delta": -2.27,
+          "delta_text": "-2.8%",
+          "judge": "",
+          "as_of": "2026-12-29",
+          "cycle": "D",
+          "score": 2.805933250927083,
+          "group": "world"
+        },
+        {
           "id": "kr_deposit",
           "name": "투자자예탁금",
           "value": 87.7,
@@ -376,18 +390,18 @@
           "group": "kr"
         },
         {
-          "id": "wti",
-          "name": "유가 WTI",
-          "value": 79.01,
-          "unit": "$",
-          "prev": 80.9,
-          "delta": -1.89,
-          "delta_text": "-2.3%",
-          "judge": "",
+          "id": "vix",
+          "name": "VIX",
+          "value": 15.55,
+          "unit": "pt",
+          "prev": 15.93,
+          "delta": -0.38,
+          "delta_text": "-2.4%",
+          "judge": "안정",
           "as_of": "2026-12-29",
           "cycle": "D",
-          "score": 2.336217552533993,
-          "group": "world"
+          "score": 2.3854362837413623,
+          "group": "us"
         },
         {
           "id": "kr_export_yoy",
@@ -404,31 +418,17 @@
           "group": "kr"
         },
         {
-          "id": "kospi",
-          "name": "KOSPI",
-          "value": 5238.44,
-          "unit": "pt",
-          "prev": 5139.09,
-          "delta": 99.35,
-          "delta_text": "+1.9%",
-          "judge": "강",
-          "as_of": "2026-12-29",
-          "cycle": "D",
-          "score": 1.9332216404071432,
-          "group": "kr"
-        },
-        {
           "id": "sox",
           "name": "SOX 반도체",
-          "value": 9638.293,
+          "value": 9634.7969,
           "unit": "pt",
           "prev": 9825.0703,
-          "delta": -186.777,
+          "delta": -190.273,
           "delta_text": "-1.9%",
           "judge": "중립",
           "as_of": "2026-12-29",
           "cycle": "D",
-          "score": 1.9010276191102646,
+          "score": 1.9366110795156353,
           "group": "us"
         }
       ]
@@ -443,11 +443,11 @@
     },
     {
       "id": "2026-12-30/auto/macro",
-      "time": "03:38",
+      "time": "09:15",
       "who": "auto",
       "kind": "macro",
-      "title": "지표 갱신 — 32/34 수집",
-      "text": "실패: 한국 국고채 3년, 신용 스프레드 AA-−국고3년"
+      "title": "지표 갱신 — 34/34 수집",
+      "text": "전부 정상"
     }
   ],
   "_정직": "자동 초안. 달님 기록(결론·헤드라인·시나리오·보고서 판정·종목 판단)은 Firestore invest_journal/<date>, invest_records 에 있음"
