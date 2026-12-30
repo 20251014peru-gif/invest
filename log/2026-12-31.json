@@ -2,7 +2,7 @@
   "schema": "journal_day/1",
   "version": "v 20260907-2000",
   "date": "2026-12-31",
-  "generated_at": "2026-12-31T00:54:16+09:00",
+  "generated_at": "2026-12-31T06:54:45+09:00",
   "brief": [
     {
       "k": "레짐",
@@ -10,7 +10,7 @@
     },
     {
       "k": "바뀐 것",
-      "t": "미 비농업고용 증감 -6 천명(-104.2%) · VIX 16.02 pt(+3.0%) · 투자자예탁금 87.7 조원(-2.8%) · 수출금액지수 전년비 105.62%(-2.24%p)"
+      "t": "미 비농업고용 증감 -6 천명(-104.2%) · VIX 16.82 pt(+8.2%) · 투자자예탁금 87.7 조원(-2.8%) · KOSDAQ 779.11 pt(+2.3%)"
     },
     {
       "k": "오늘 발표",
@@ -18,7 +18,7 @@
     },
     {
       "k": "산업·종목",
-      "t": "DART 84건(수주·공급계약 21) · 토론실 근거글 +0(적중 0)"
+      "t": "DART 65건(수주·공급계약 15) · 토론실 근거글 +0(적중 0)"
     },
     {
       "k": "미입력",
@@ -43,15 +43,15 @@
     {
       "key": "kospi",
       "label": "코스피",
-      "value": "5,238",
-      "sub": "1.93% · 2026-12-29",
-      "tone": "green"
+      "value": "5,178",
+      "sub": "-1.16% · 2026-12-30",
+      "tone": "red"
     },
     {
       "key": "us10y",
       "label": "미 10년물",
-      "value": "5.04%",
-      "sub": "부담 · 2026-12-28",
+      "value": "5.07%",
+      "sub": "부담 · 2026-12-29",
       "tone": "green"
     }
   ],
@@ -73,15 +73,15 @@
     {
       "id": "vix",
       "name": "VIX",
-      "value": 16.02,
+      "value": 16.82,
       "unit": "pt",
       "prev": 15.55,
-      "delta": 0.47,
-      "delta_text": "+3.0%",
+      "delta": 1.27,
+      "delta_text": "+8.2%",
       "judge": "안정",
       "as_of": "2026-12-30",
       "cycle": "D",
-      "score": 3.0225080385852015,
+      "score": 8.167202572347264,
       "group": "us"
     },
     {
@@ -99,6 +99,20 @@
       "group": "kr"
     },
     {
+      "id": "kosdaq",
+      "name": "KOSDAQ",
+      "value": 779.11,
+      "unit": "pt",
+      "prev": 761.8,
+      "delta": 17.31,
+      "delta_text": "+2.3%",
+      "judge": "강",
+      "as_of": "2026-12-30",
+      "cycle": "D",
+      "score": 2.272249934365983,
+      "group": "kr"
+    },
+    {
       "id": "kr_export_yoy",
       "name": "수출금액지수 전년비",
       "value": 105.62,
@@ -113,60 +127,46 @@
       "group": "kr"
     },
     {
-      "id": "wti",
-      "name": "유가 WTI",
-      "value": 76.89,
-      "unit": "$",
-      "prev": 78.06,
-      "delta": -1.17,
-      "delta_text": "-1.5%",
-      "judge": "",
-      "as_of": "2026-12-30",
-      "cycle": "D",
-      "score": 1.498847040737896,
-      "group": "world"
-    },
-    {
-      "id": "bdry",
-      "name": "해운 BDRY",
-      "value": 15.585,
-      "unit": "$",
-      "prev": 15.4,
-      "delta": 0.185,
-      "delta_text": "+1.2%",
-      "judge": "",
-      "as_of": "2026-12-30",
-      "cycle": "D",
-      "score": 1.2012987012987044,
-      "group": "world"
-    },
-    {
       "id": "sox",
       "name": "SOX 반도체",
-      "value": 9569.041,
+      "value": 9491.3506,
       "unit": "pt",
       "prev": 9634.7998,
-      "delta": -65.759,
-      "delta_text": "-0.7%",
+      "delta": -143.449,
+      "delta_text": "-1.5%",
       "judge": "중립",
       "as_of": "2026-12-30",
       "cycle": "D",
-      "score": 0.682513403132688,
+      "score": 1.4888653939649157,
       "group": "us"
     },
     {
-      "id": "gold",
-      "name": "금",
-      "value": 3552.3999,
-      "unit": "$/oz",
-      "prev": 3570.2,
-      "delta": -17.8,
-      "delta_text": "-0.5%",
+      "id": "wti",
+      "name": "유가 WTI",
+      "value": 77.07,
+      "unit": "$",
+      "prev": 78.06,
+      "delta": -0.99,
+      "delta_text": "-1.3%",
       "judge": "",
       "as_of": "2026-12-30",
       "cycle": "D",
-      "score": 0.4985743095624875,
+      "score": 1.268255188316691,
       "group": "world"
+    },
+    {
+      "id": "kospi",
+      "name": "KOSPI",
+      "value": 5177.8,
+      "unit": "pt",
+      "prev": 5238.44,
+      "delta": -60.64,
+      "delta_text": "-1.2%",
+      "judge": "중립",
+      "as_of": "2026-12-30",
+      "cycle": "D",
+      "score": 1.157596536373413,
+      "group": "kr"
     }
   ],
   "releases": {
@@ -348,15 +348,15 @@
         {
           "id": "vix",
           "name": "VIX",
-          "value": 16.02,
+          "value": 16.82,
           "unit": "pt",
           "prev": 15.55,
-          "delta": 0.47,
-          "delta_text": "+3.0%",
+          "delta": 1.27,
+          "delta_text": "+8.2%",
           "judge": "안정",
           "as_of": "2026-12-30",
           "cycle": "D",
-          "score": 3.0225080385852015,
+          "score": 8.167202572347264,
           "group": "us"
         },
         {
@@ -374,6 +374,20 @@
           "group": "kr"
         },
         {
+          "id": "kosdaq",
+          "name": "KOSDAQ",
+          "value": 779.11,
+          "unit": "pt",
+          "prev": 761.8,
+          "delta": 17.31,
+          "delta_text": "+2.3%",
+          "judge": "강",
+          "as_of": "2026-12-30",
+          "cycle": "D",
+          "score": 2.272249934365983,
+          "group": "kr"
+        },
+        {
           "id": "kr_export_yoy",
           "name": "수출금액지수 전년비",
           "value": 105.62,
@@ -388,74 +402,60 @@
           "group": "kr"
         },
         {
-          "id": "wti",
-          "name": "유가 WTI",
-          "value": 76.89,
-          "unit": "$",
-          "prev": 78.06,
-          "delta": -1.17,
-          "delta_text": "-1.5%",
-          "judge": "",
-          "as_of": "2026-12-30",
-          "cycle": "D",
-          "score": 1.498847040737896,
-          "group": "world"
-        },
-        {
-          "id": "bdry",
-          "name": "해운 BDRY",
-          "value": 15.585,
-          "unit": "$",
-          "prev": 15.4,
-          "delta": 0.185,
-          "delta_text": "+1.2%",
-          "judge": "",
-          "as_of": "2026-12-30",
-          "cycle": "D",
-          "score": 1.2012987012987044,
-          "group": "world"
-        },
-        {
           "id": "sox",
           "name": "SOX 반도체",
-          "value": 9569.041,
+          "value": 9491.3506,
           "unit": "pt",
           "prev": 9634.7998,
-          "delta": -65.759,
-          "delta_text": "-0.7%",
+          "delta": -143.449,
+          "delta_text": "-1.5%",
           "judge": "중립",
           "as_of": "2026-12-30",
           "cycle": "D",
-          "score": 0.682513403132688,
+          "score": 1.4888653939649157,
           "group": "us"
         },
         {
-          "id": "gold",
-          "name": "금",
-          "value": 3552.3999,
-          "unit": "$/oz",
-          "prev": 3570.2,
-          "delta": -17.8,
-          "delta_text": "-0.5%",
+          "id": "wti",
+          "name": "유가 WTI",
+          "value": 77.07,
+          "unit": "$",
+          "prev": 78.06,
+          "delta": -0.99,
+          "delta_text": "-1.3%",
           "judge": "",
           "as_of": "2026-12-30",
           "cycle": "D",
-          "score": 0.4985743095624875,
+          "score": 1.268255188316691,
           "group": "world"
+        },
+        {
+          "id": "kospi",
+          "name": "KOSPI",
+          "value": 5177.8,
+          "unit": "pt",
+          "prev": 5238.44,
+          "delta": -60.64,
+          "delta_text": "-1.2%",
+          "judge": "중립",
+          "as_of": "2026-12-30",
+          "cycle": "D",
+          "score": 1.157596536373413,
+          "group": "kr"
         }
       ]
     },
     {
       "id": "2026-12-31/auto/flow",
-      "time": "08:40",
+      "time": "02:07",
       "who": "auto",
       "kind": "flow",
-      "title": "공시·토론실 — 근거글 +0, 수주·공급계약 21",
+      "title": "공시·토론실 — 근거글 +0, 수주·공급계약 15",
       "text": "새 근거글 없음"
     },
     {
       "id": "2026-12-31/auto/macro",
-      "time": "00:53",
+      "time": "06:54",
       "who": "auto",
       "kind": "macro",
       "title": "지표 갱신 — 34/34 수집",
