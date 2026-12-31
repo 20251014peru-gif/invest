@@ -2,7 +2,7 @@
   "schema": "journal_day/1",
   "version": "v 20260907-2000",
   "date": "2026-12-31",
-  "generated_at": "2026-12-31T11:18:42+09:00",
+  "generated_at": "2026-12-31T19:24:08+09:00",
   "brief": [
     {
       "k": "레짐",
@@ -10,7 +10,7 @@
     },
     {
       "k": "바뀐 것",
-      "t": "미 비농업고용 증감 -6 천명(-104.2%) · VIX 16.82 pt(+8.2%) · 투자자예탁금 87.7 조원(-2.8%) · KOSDAQ 779.11 pt(+2.3%)"
+      "t": "미 비농업고용 증감 -6 천명(-104.2%) · VIX 17.62 pt(+13.3%) · 구리 6.09 $/lb(+11.1%) · 유가 WTI 80.55 $(+3.2%)"
     },
     {
       "k": "오늘 발표",
@@ -18,7 +18,7 @@
     },
     {
       "k": "산업·종목",
-      "t": "DART 65건(수주·공급계약 15) · 토론실 근거글 +0(적중 0)"
+      "t": "DART 78건(수주·공급계약 15) · 토론실 근거글 +0(적중 0)"
     },
     {
       "k": "미입력",
@@ -37,7 +37,7 @@
       "key": "credit_spread",
       "label": "신용 스프레드",
       "value": "0.65%p",
-      "sub": "주의 · 2026-12-30",
+      "sub": "주의 · 2026-12-31",
       "tone": "yellow"
     },
     {
@@ -73,16 +73,44 @@
     {
       "id": "vix",
       "name": "VIX",
-      "value": 16.82,
+      "value": 17.62,
       "unit": "pt",
       "prev": 15.55,
-      "delta": 1.27,
-      "delta_text": "+8.2%",
-      "judge": "안정",
-      "as_of": "2026-12-30",
+      "delta": 2.07,
+      "delta_text": "+13.3%",
+      "judge": "중립",
+      "as_of": "2026-12-31",
       "cycle": "D",
-      "score": 8.167202572347264,
+      "score": 13.311897106109328,
       "group": "us"
+    },
+    {
+      "id": "copper",
+      "name": "구리",
+      "value": 6.0875,
+      "unit": "$/lb",
+      "prev": 5.4815,
+      "delta": 0.606,
+      "delta_text": "+11.1%",
+      "judge": "",
+      "as_of": "2026-12-31",
+      "cycle": "D",
+      "score": 11.055368056189014,
+      "group": "world"
+    },
+    {
+      "id": "wti",
+      "name": "유가 WTI",
+      "value": 80.55,
+      "unit": "$",
+      "prev": 78.06,
+      "delta": 2.49,
+      "delta_text": "+3.2%",
+      "judge": "",
+      "as_of": "2026-12-31",
+      "cycle": "D",
+      "score": 3.1898539584934595,
+      "group": "world"
     },
     {
       "id": "kr_deposit",
@@ -129,43 +157,15 @@
     {
       "id": "sox",
       "name": "SOX 반도체",
-      "value": 9491.3506,
+      "value": 9491.3496,
       "unit": "pt",
       "prev": 9634.7998,
-      "delta": -143.449,
+      "delta": -143.45,
       "delta_text": "-1.5%",
       "judge": "중립",
       "as_of": "2026-12-30",
       "cycle": "D",
-      "score": 1.4888653939649157,
-      "group": "us"
-    },
-    {
-      "id": "kospi",
-      "name": "KOSPI",
-      "value": 5177.8,
-      "unit": "pt",
-      "prev": 5238.44,
-      "delta": -60.64,
-      "delta_text": "-1.2%",
-      "judge": "중립",
-      "as_of": "2026-12-30",
-      "cycle": "D",
-      "score": 1.157596536373413,
-      "group": "kr"
-    },
-    {
-      "id": "sp500",
-      "name": "S&P500",
-      "value": 7331.4399,
-      "unit": "pt",
-      "prev": 7393.3999,
-      "delta": -61.96,
-      "delta_text": "-0.8%",
-      "judge": "중립",
-      "as_of": "2026-12-30",
-      "cycle": "D",
-      "score": 0.8380447539433113,
+      "score": 1.4888757730077704,
       "group": "us"
     }
   ],
@@ -348,16 +348,44 @@
         {
           "id": "vix",
           "name": "VIX",
-          "value": 16.82,
+          "value": 17.62,
           "unit": "pt",
           "prev": 15.55,
-          "delta": 1.27,
-          "delta_text": "+8.2%",
-          "judge": "안정",
-          "as_of": "2026-12-30",
+          "delta": 2.07,
+          "delta_text": "+13.3%",
+          "judge": "중립",
+          "as_of": "2026-12-31",
           "cycle": "D",
-          "score": 8.167202572347264,
+          "score": 13.311897106109328,
           "group": "us"
+        },
+        {
+          "id": "copper",
+          "name": "구리",
+          "value": 6.0875,
+          "unit": "$/lb",
+          "prev": 5.4815,
+          "delta": 0.606,
+          "delta_text": "+11.1%",
+          "judge": "",
+          "as_of": "2026-12-31",
+          "cycle": "D",
+          "score": 11.055368056189014,
+          "group": "world"
+        },
+        {
+          "id": "wti",
+          "name": "유가 WTI",
+          "value": 80.55,
+          "unit": "$",
+          "prev": 78.06,
+          "delta": 2.49,
+          "delta_text": "+3.2%",
+          "judge": "",
+          "as_of": "2026-12-31",
+          "cycle": "D",
+          "score": 3.1898539584934595,
+          "group": "world"
         },
         {
           "id": "kr_deposit",
@@ -404,50 +432,22 @@
         {
           "id": "sox",
           "name": "SOX 반도체",
-          "value": 9491.3506,
+          "value": 9491.3496,
           "unit": "pt",
           "prev": 9634.7998,
-          "delta": -143.449,
+          "delta": -143.45,
           "delta_text": "-1.5%",
           "judge": "중립",
           "as_of": "2026-12-30",
           "cycle": "D",
-          "score": 1.4888653939649157,
-          "group": "us"
-        },
-        {
-          "id": "kospi",
-          "name": "KOSPI",
-          "value": 5177.8,
-          "unit": "pt",
-          "prev": 5238.44,
-          "delta": -60.64,
-          "delta_text": "-1.2%",
-          "judge": "중립",
-          "as_of": "2026-12-30",
-          "cycle": "D",
-          "score": 1.157596536373413,
-          "group": "kr"
-        },
-        {
-          "id": "sp500",
-          "name": "S&P500",
-          "value": 7331.4399,
-          "unit": "pt",
-          "prev": 7393.3999,
-          "delta": -61.96,
-          "delta_text": "-0.8%",
-          "judge": "중립",
-          "as_of": "2026-12-30",
-          "cycle": "D",
-          "score": 0.8380447539433113,
+          "score": 1.4888757730077704,
           "group": "us"
         }
       ]
     },
     {
       "id": "2026-12-31/auto/flow",
-      "time": "02:07",
+      "time": "12:50",
       "who": "auto",
       "kind": "flow",
       "title": "공시·토론실 — 근거글 +0, 수주·공급계약 15",
@@ -455,7 +455,7 @@
     },
     {
       "id": "2026-12-31/auto/macro",
-      "time": "11:18",
+      "time": "19:23",
       "who": "auto",
       "kind": "macro",
       "title": "지표 갱신 — 34/34 수집",
